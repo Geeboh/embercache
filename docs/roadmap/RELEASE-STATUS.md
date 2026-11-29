@@ -12,10 +12,10 @@
 - `scripts/fingerprint.py` records source, lockfile, allowlisted environment, toolchain, platform, and policy inputs.
 - `scripts/store.py` provides offline content-addressed objects, manifests, integrity checks, and explicit garbage collection.
 - `scripts/memo.py` provides explicit read-only deterministic tool-result memoization with provenance.
-- `scripts/omp.py` provides explicit-agent-directory read-only OMP discovery without config scanning.
-- `scripts/dashboard.py` and `dashboard/index.html` provide a local dashboard with status cards, timing graph, refresh options, and one-way SSE updates.
+- `scripts/omp.py` provides explicit-agent-directory read-only OMP discovery without scanning configuration.
+- `scripts/report.py` and `scripts/correctness.py` provide append-only local history, summaries, explicit no-data status, escaped HTML reports, and clean-versus-cached output comparison.
+- `scripts/dashboard.py` and `dashboard/index.html` provide a local dashboard with status cards, a timing graph, refresh options, and one-way SSE updates.
 - `scripts/share.py` provides an opt-in bearer-authenticated object boundary that binds to localhost by default.
-- Standalone installation packages every listed module and the dashboard page.
 
 ## Current evidence
 
@@ -35,12 +35,12 @@ These results prove local behavior only. They do not prove hosted CI, cross-plat
 | G06 Performance | UNKNOWN | Benchmark measurement exists. Repeated workload baselines, overhead, uncertainty, and cache savings are not recorded. |
 | G07 Compatibility | UNKNOWN | Python 3.10 and 3.12 are declared in CI. Hosted runs and OS, filesystem, OMP, and plugin matrix evidence are unavailable. |
 | G08 Operations | UNKNOWN | Local install, rollback, uninstall, and dry-run tests pass. Release update, backup retention, migration, and restore qualification are incomplete. |
-| G09 Documentation | FAIL | Existing roadmap documentation still describes a proposed pack. `./documenter` now exists, but no replacement was performed. |
+| G09 Documentation | FAIL | Existing roadmap documentation still describes a proposed pack. `./documenter` exists, but no replacement was performed. |
 | G10 Publication | FAIL | No final approval, release artifact set, signed release, or publication evidence exists. Do not tag, push, or publish this state as final. |
 
 ## Roadmap gaps
 
-The current code provides foundations, not the entire roadmap. Missing or incomplete work includes dependency-closure invalidation, production quota and concurrent-writer policy, OMP lifecycle integration, trace replay, full adaptive A/B evaluation, migrations, support-matrix qualification, complete documentation reconciliation, and release publication.
+The current code provides foundations, not the entire roadmap. Missing or incomplete work includes dependency-closure invalidation, production quota and concurrent-writer policy, OMP lifecycle integration beyond read-only discovery, trace replay, full adaptive A/B evaluation, migrations, support-matrix qualification, complete documentation reconciliation, and release publication.
 
 Remote sharing is a local opt-in boundary only. It is not a qualified LAN service. The dashboard uses SSE because the local data flow is one-way. WebRTC is not needed for this use case.
 
@@ -54,4 +54,4 @@ Remote sharing is a local opt-in boundary only. It is not a qualified LAN servic
 
 The local implementation commits are small and ordered. Revert the feature commit that introduced an unwanted foundation, then run `python3 -m unittest discover -s tests -q`. Do not remove user-owned untracked roadmap files or `.codegraph/` state as part of rollback.
 
-The next safe action is to review the generated documentation draft. Replacing the existing roadmap pack remains destructive and requires explicit approval. Keep the release blocked until G04 through G10 have trusted evidence.
+The next safe action is to review the generated documentation draft and resolve the remaining release gates. Replacing the existing roadmap pack remains destructive and requires explicit approval. Keep the release blocked until G04 through G10 have trusted evidence.

@@ -1,7 +1,7 @@
 # Embercache baseline audit
 
-**Observed:** 2026-11-29T03:16:45Z
-**Worktree:** `main`, 13 commits ahead of `origin/main`
+**Observed:** 2026-11-29T04:29:55Z
+**Worktree:** `main`, 23 commits ahead of `origin/main`
 
 ## Scope
 
@@ -12,13 +12,13 @@ This audit compares the proposed roadmap pack with the repository code present a
 | Area | Evidence | Observed capability |
 | --- | --- | --- |
 | Installer | `install.py`, `tests/test_install.py` | `install`, `status`, `uninstall`, and explicit `rollback` commands. Staged writes, backups, dry-run, path confinement, edited-file refusal, symlink checks, and rollback recovery are tested. |
-| Standalone artifact | `tools/build_installer.py`, `tests/test_build.py` | Deterministic source-checkout-free installer. The payload includes cachectl, benchmark, fingerprint, store, memo, policy, report, correctness, OMP, dashboard, and share modules. |
+| Standalone artifact | `tools/build_installer.py`, `tests/test_build.py` | A deterministic source-checkout-free installer. The payload includes cachectl, benchmark, fingerprint, store, memo, policy, report, correctness, OMP, dashboard, and share modules. |
 | Detection and reporting | `scripts/cachectl.py`, `scripts/benchmark.py`, `scripts/report.py`, `scripts/correctness.py`, related tests | Schema 0.2 detection and doctor results. Schema 0.3 local timing, append-only history, summaries, escaped HTML reports, and clean-versus-cached output comparison. |
 | Correctness and storage | `scripts/fingerprint.py`, `scripts/store.py`, `tests/test_fingerprint.py`, `tests/test_store.py` | Schema 0.4 input fingerprints and reason codes. Schema 0.5 offline content-addressed storage includes integrity checks, manifests, and explicit GC. |
 | Agent efficiency and policy | `scripts/memo.py`, `scripts/policy.py`, `tests/test_memo.py`, `tests/test_policy.py` | Schema 0.6 explicit read-only memoization with provenance. Schema 0.7 opt-in adaptive policy with a measured net-benefit gate. |
-| UI and sharing | `scripts/dashboard.py`, `dashboard/index.html`, `scripts/share.py`, related tests | Local dashboard with SSE and an SVG graph. Optional bearer-authenticated object server bound to localhost by default. |
+| UI and sharing | `scripts/dashboard.py`, `dashboard/index.html`, `scripts/share.py`, related tests | A local dashboard with SSE and an SVG graph. An optional bearer-authenticated object server binds to localhost by default. |
 | Tests | `tests/` | `python3 -m unittest discover -s tests -q` passed 68 tests in the current run. |
-| Dependencies | source imports, `SKILL.md` | Python standard library only. No package manifest or lockfile exists. |
+| Dependencies | source imports, `SKILL.md` | The code uses the Python standard library only. No package manifest or lockfile exists. |
 
 ## Repository state
 
@@ -39,10 +39,10 @@ The roadmap pack is untracked, and `README.md` is modified. This audit does not 
 
 ## Metadata discrepancies
 
-- `README.md:1-5` describes a proposed roadmap and says the repository state must be verified. The repository now contains the v0.2 implementation and later roadmap foundations.
+- `README.md:1-5` describes a proposed roadmap and says that the repository state must be verified. The repository now contains the v0.2 implementation and later roadmap foundations.
 - `CHANGELOG.md` remains an untracked roadmap-pack document and does not describe the current implementation commits.
 - `VERSION` is the source release value `0.2.0`. The product has not completed final 1.0 qualification.
-- `SHA256SUMS` covers roadmap-pack files, but does not cover current source, tests, generated artifacts, or new modules.
+- `SHA256SUMS` covers roadmap-pack files, but does not cover the current source, tests, generated artifacts, or new modules.
 - `dist/install_embercache.py` is generated and absent from `git status`. Rebuild it with `python3 tools/build_installer.py`.
 - `.github/workflows/test.yml` defines Python 3.10 and 3.12 jobs, but hosted execution remains unobserved.
 
@@ -52,7 +52,7 @@ The repository implements the v0.2 contract, metadata reconciliation, rollback, 
 
 Remaining work includes dependency-closure invalidation, production quota and concurrent-writer policy, OMP lifecycle actions beyond read-only discovery, trace replay, full adaptive A/B evaluation, migrations, support-matrix qualification, complete documentation reconciliation, and release publication.
 
-The `documenter` command is now available. No replacement of existing roadmap documentation has been performed.
+The `documenter` command is now available. Existing roadmap documentation has not been replaced.
 
 ## Smallest safe v0.2 slice
 
@@ -67,8 +67,8 @@ Acceptance checks:
 
 ## Release-gate status
 
-G01 inventory, G02 unit tests, and local-scope G03 integration have current evidence in `docs/roadmap/RELEASE-STATUS.md`. G04 through G08 remain UNKNOWN. G09 documentation is FAIL because existing roadmap documentation has not been reconciled or replaced. G10 publication is FAIL because no final approval or release artifact set exists.
+G01 inventory, G02 unit tests, and local-scope G03 integration have current evidence in `docs/roadmap/RELEASE-STATUS.md`. G04 through G08 remain UNKNOWN. G09 documentation is FAIL because the existing roadmap documentation has not been fully reconciled. G10 publication is FAIL because no final approval or release artifact set exists.
 
 ## Next action
 
-The next action is to review the documentation draft generated by `./documenter`. Replacing the existing roadmap pack remains destructive and requires explicit approval. Do not tag, push, or publish the current state as a final release.
+The next action is to review the documentation draft generated by `./documenter` and resolve the remaining release gates. Replacing the existing roadmap pack remains destructive and requires explicit approval. Do not tag, push, or publish the current state as a final release.
