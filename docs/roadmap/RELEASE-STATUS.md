@@ -37,7 +37,7 @@ These results prove local behavior only. They do not prove hosted CI, cross-plat
 | G07 Compatibility | EXCEPTION APPROVED | Hosted Python 3.10 and 3.12 jobs passed. OS, filesystem, OMP version, and plugin matrix evidence is unavailable. Maintainer approved this documented exception. |
 | G08 Operations | EXCEPTION APPROVED | Local install, rollback, uninstall, dry-run, configuration migration, and release-bundle tests pass. Update retention and restore qualification remain incomplete. Maintainer approved this documented exception. |
 | G09 Documentation | PASS, local scope | `./documenter` generated and `docs/generated` was merged without deleting existing roadmap and governance files. |
-| G10 Publication | FAIL | Checksumed local release preparation exists. Final tag and publication are pending. |
+| G10 Publication | READY | Maintainer approved exceptions and checksum-only artifacts. Local release preparation passes. Tag and GitHub release publication are the remaining commands. |
 
 ## Maintainer approval
 
@@ -47,11 +47,9 @@ The current code provides foundations, not the entire roadmap. Missing or incomp
 
 Remote sharing is a local opt-in boundary only. It is not a qualified LAN service. The dashboard uses SSE because the local data flow is one-way. WebRTC is not needed for this use case.
 
-## External blockers
-
 - Hosted GitHub Actions run `46230741393` passed Python 3.10 and 3.12 jobs.
 - The `documenter` command is available and generated merged reference docs.
-- G06-G08 exceptions are recorded above. Final publication remains pending the release bundle, tag, and GitHub release commands.
+- G06-G08 exceptions are recorded above. G10 is ready for the authorized tag and GitHub release publication.
 
 ## Rollback
 
