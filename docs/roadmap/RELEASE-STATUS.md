@@ -12,14 +12,14 @@
 - `scripts/fingerprint.py` records source, lockfile, allowlisted environment, toolchain, platform, and policy inputs.
 - `scripts/store.py` provides offline content-addressed objects, manifests, integrity checks, and explicit garbage collection.
 - `scripts/memo.py` provides explicit read-only deterministic tool-result memoization with provenance.
-- `scripts/report.py` provides append-only local history, summaries, explicit no-data status, and escaped HTML reports.
+- `scripts/omp.py` provides explicit-agent-directory read-only OMP discovery without config scanning.
 - `scripts/dashboard.py` and `dashboard/index.html` provide a local dashboard with status cards, timing graph, refresh options, and one-way SSE updates.
 - `scripts/share.py` provides an opt-in bearer-authenticated object boundary that binds to localhost by default.
 - Standalone installation packages every listed module and the dashboard page.
 
 ## Current evidence
 
-`python3 -m unittest discover -s tests -q` passed 66 tests. `python3 tools/build_installer.py` generated `dist/install_embercache.py`. The generated installer help command passed. A temporary standalone install reported version `0.2.0`. The dashboard rendered in a real local browser with no page errors. `./documenter` generated fresh draft reference docs in a temporary directory.
+`python3 -m unittest discover -s tests -q` passed 68 tests. `python3 tools/build_installer.py` generated `dist/install_embercache.py`. The generated installer help command passed. A temporary standalone install reported version `0.2.0`. The dashboard rendered in a real local browser with no page errors. `./documenter` generated fresh draft reference docs in a temporary directory.
 
 These results prove local behavior only. They do not prove hosted CI, cross-platform compatibility, release safety, cache savings, or final roadmap completion.
 
@@ -28,8 +28,8 @@ These results prove local behavior only. They do not prove hosted CI, cross-plat
 | Gate | Decision | Evidence or blocker |
 | --- | --- | --- |
 | G01 Inventory | PASS | `docs/roadmap/BASELINE-AUDIT.md` and this report record current modules and gaps. |
-| G02 Unit tests | PASS | 66 tests passed in the final local run. |
-| G03 Integration | PASS, local scope | Installer, standalone artifact, cachectl, benchmark, report, correctness, dashboard, store, memo, policy, and share tests passed locally. Hosted integration is not observed. |
+| G02 Unit tests | PASS | 68 tests passed in the final local run. |
+| G03 Integration | PASS, local scope | Installer, standalone artifact, cachectl, benchmark, report, correctness, OMP discovery, dashboard, store, memo, policy, and share tests passed locally. Hosted integration is not observed. |
 | G04 Correctness | UNKNOWN | No clean-build versus cached-output fixture matrix exists. |
 | G05 Security | UNKNOWN | Local path, auth, digest, symlink, and rollback tests exist. The complete threat-model matrix is not complete. |
 | G06 Performance | UNKNOWN | Benchmark measurement exists. Repeated workload baselines, overhead, uncertainty, and cache savings are not recorded. |
