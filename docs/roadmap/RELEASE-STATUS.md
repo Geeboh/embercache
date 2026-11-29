@@ -1,0 +1,59 @@
+# Embercache release status
+
+**Observed:** 2026-11-29
+**Current version:** `0.2.0`
+**Release decision:** BLOCKED. This repository is not a final roadmap release.
+
+## Implemented foundations
+
+- `scripts/cachectl.py` emits additive schema `0.2` results and stable project errors.
+- `install.py` supports explicit rollback with backup confinement, edit checks, dry-run, and staged restore.
+- `scripts/benchmark.py` records local command timing, output digests, failures, and timeouts without cache-savings claims.
+- `scripts/fingerprint.py` records source, lockfile, allowlisted environment, toolchain, platform, and policy inputs.
+- `scripts/store.py` provides offline content-addressed objects, manifests, integrity checks, and explicit garbage collection.
+- `scripts/memo.py` provides explicit read-only deterministic tool-result memoization with provenance.
+- `scripts/policy.py` keeps fixed policy as the default and gates adaptive decisions on measured positive net benefit.
+- `scripts/dashboard.py` and `dashboard/index.html` provide a local dashboard with status cards, timing graph, refresh options, and one-way SSE updates.
+- `scripts/share.py` provides an opt-in bearer-authenticated object boundary that binds to localhost by default.
+- Standalone installation packages every listed module and the dashboard page.
+
+## Current evidence
+
+`python3 -m unittest discover -s tests -q` passed 57 tests. `python3 tools/build_installer.py` generated `dist/install_embercache.py`. The generated installer help command passed. A temporary standalone install reported version `0.2.0`. The dashboard rendered in a real local browser with no page errors.
+
+These results prove local behavior only. They do not prove hosted CI, cross-platform compatibility, release safety, cache savings, or final roadmap completion.
+
+## Gate decisions
+
+| Gate | Decision | Evidence or blocker |
+| --- | --- | --- |
+| G01 Inventory | PASS | `docs/roadmap/BASELINE-AUDIT.md` and this report record current modules and gaps. |
+| G02 Unit tests | PASS | 57 tests passed in the final local run. |
+| G03 Integration | PASS, local scope | Installer, standalone artifact, cachectl, benchmark, dashboard, store, memo, policy, and share tests passed locally. Hosted integration is not observed. |
+| G04 Correctness | UNKNOWN | No clean-build versus cached-output fixture matrix exists. |
+| G05 Security | UNKNOWN | Local path, auth, digest, symlink, and rollback tests exist. The complete threat-model matrix is not complete. |
+| G06 Performance | UNKNOWN | Benchmark measurement exists. Repeated workload baselines, overhead, uncertainty, and cache savings are not recorded. |
+| G07 Compatibility | UNKNOWN | Python 3.10 and 3.12 are declared in CI. Hosted runs and OS, filesystem, OMP, and plugin matrix evidence are unavailable. |
+| G08 Operations | UNKNOWN | Local install, rollback, uninstall, and dry-run tests pass. Release update, backup retention, migration, and restore qualification are incomplete. |
+| G09 Documentation | FAIL | Existing roadmap documentation still describes a proposed pack. The requested `documenter` command is not installed. |
+| G10 Publication | FAIL | No final approval, release artifact set, signed release, or publication evidence exists. Do not tag, push, or publish this state as final. |
+
+## Roadmap gaps
+
+The current code provides foundations, not the entire roadmap. Missing or incomplete work includes dependency-closure invalidation, clean-build correctness comparisons, durable measurement history and reports, production quota and concurrent-writer policy, OMP lifecycle integration, trace replay, full adaptive A/B evaluation, migrations, support-matrix qualification, and release engineering.
+
+Remote sharing is a local opt-in boundary only. It is not a qualified LAN service. The dashboard uses SSE because the local data flow is one-way. WebRTC is not needed for this use case.
+
+## External blockers
+
+- `documenter` is not installed. The command lookup returned `documenter: missing`.
+- Hosted GitHub Actions results are unavailable from this worktree.
+- Publishing, pushing, and final release approval require an explicit release decision after the UNKNOWN and FAIL gates are resolved.
+
+## Rollback
+
+The local implementation commits are small and ordered. Revert the feature commit that introduced an unwanted foundation, then run `python3 -m unittest discover -s tests -q`. Do not remove user-owned untracked roadmap files or `.codegraph/` state as part of rollback.
+
+## Next safe action
+
+Install or provide the requested documenter command, reconcile all user-facing documentation against verified code, then rerun every applicable gate. Keep the release blocked until G04 through G10 have trusted evidence.
