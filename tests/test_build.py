@@ -29,6 +29,12 @@ class StandaloneBuildTests(unittest.TestCase):
             skill = agent / "skills/embercache"
             self.assertTrue((skill / "references/install-tooling.md").is_file())
             self.assertFalse((skill / "integrations").exists())
+            self.assertTrue((skill / "scripts/benchmark.py").is_file())
+            benchmark = subprocess.run(
+                [sys.executable, str(skill / "scripts/benchmark.py"), "--project", str(root),
+                 "--timeout", "5", "--", sys.executable, "-c", "print('ok')"],
+                cwd=root, check=True, text=True, capture_output=True)
+            self.assertEqual(json.loads(benchmark.stdout)["schema_version"], "0.3")
             detect = subprocess.run([sys.executable, str(skill / "scripts/cachectl.py"), "detect", "--project", str(root)],
                                     cwd=root, check=True, text=True, capture_output=True)
             self.assertEqual(json.loads(detect.stdout)["project"], str(root))
