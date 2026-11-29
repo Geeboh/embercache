@@ -37,6 +37,7 @@ class StandaloneBuildTests(unittest.TestCase):
             self.assertTrue((skill / "scripts/dashboard.py").is_file())
             self.assertTrue((skill / "dashboard/index.html").is_file())
             self.assertTrue((skill / "scripts/share.py").is_file())
+            self.assertTrue((skill / "scripts/report.py").is_file())
             benchmark = subprocess.run(
                 [sys.executable, str(skill / "scripts/benchmark.py"), "--project", str(root),
                  "--timeout", "5", "--", sys.executable, "-c", "print('ok')"],

@@ -44,7 +44,7 @@ def payload() -> dict[str, str]:
     if EMBEDDED_FILES is not None:
         return dict(EMBEDDED_FILES)
     root = Path(__file__).resolve().parent
-    paths = [root / "SKILL.md", root / "LICENSE", root / "scripts/cachectl.py", root / "scripts/benchmark.py", root / "scripts/fingerprint.py", root / "scripts/store.py", root / "scripts/memo.py", root / "scripts/policy.py", root / "scripts/dashboard.py", root / "scripts/share.py", root / "dashboard/index.html"]
+    paths = [root / "SKILL.md", root / "LICENSE", root / "scripts/cachectl.py", root / "scripts/benchmark.py", root / "scripts/fingerprint.py", root / "scripts/store.py", root / "scripts/memo.py", root / "scripts/policy.py", root / "scripts/dashboard.py", root / "scripts/share.py", root / "scripts/report.py", root / "dashboard/index.html"]
     paths.extend(sorted((root / "references").glob("*.md")))
     data = {path.relative_to(root).as_posix(): path.read_text(encoding="utf-8") for path in paths}
     if "references/install-tooling.md" not in data:
