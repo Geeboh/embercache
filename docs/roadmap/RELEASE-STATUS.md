@@ -15,12 +15,12 @@
 - `scripts/omp.py` provides explicit-agent-directory read-only OMP discovery without scanning configuration.
 - `scripts/report.py` and `scripts/correctness.py` provide append-only local history, summaries, explicit no-data status, escaped HTML reports, and clean-versus-cached output comparison.
 - `scripts/config.py` provides versioned layered settings, source explanation, and schema migration.
+- `tools/release.py` prepares checksumed local release bundles without publishing them.
 - `scripts/dashboard.py` and `dashboard/index.html` provide a local dashboard with status cards, a timing graph, refresh options, and one-way SSE updates.
-- `scripts/share.py` provides an opt-in bearer-authenticated object boundary that binds to localhost by default.
 
 ## Current evidence
 
-`python3 -m unittest discover -s tests -q` passed 73 tests. `python3 tools/build_installer.py` generated `dist/install_embercache.py`. The generated installer help command passed. A temporary standalone install reported version `0.2.0`. The dashboard rendered in a real local browser with no page errors. `./documenter` generated fresh draft reference docs in a temporary directory.
+`python3 -m unittest discover -s tests -q` passed 75 tests. `python3 tools/build_installer.py` generated `dist/install_embercache.py`. The generated installer help command passed. `tools/release.py` prepared a checksumed temporary bundle. A temporary standalone install reported version `0.2.0`. The dashboard rendered in a real local browser with no page errors. `./documenter` generated fresh draft reference docs in a temporary directory.
 
 These results prove local behavior only. They do not prove hosted CI, cross-platform compatibility, release safety, cache savings, or final roadmap completion.
 
@@ -29,15 +29,15 @@ These results prove local behavior only. They do not prove hosted CI, cross-plat
 | Gate | Decision | Evidence or blocker |
 | --- | --- | --- |
 | G01 Inventory | PASS | `docs/roadmap/BASELINE-AUDIT.md` and this report record current modules and gaps. |
-| G02 Unit tests | PASS | 73 tests passed in the final local run. |
-| G03 Integration | PASS, local scope | Installer, standalone artifact, cachectl, benchmark, report, correctness, config, OMP discovery, dashboard, store, memo, policy, and share tests passed locally. Hosted integration is not observed. |
+| G02 Unit tests | PASS | 75 tests passed in the final local run. |
+| G03 Integration | PASS, local scope | Installer, standalone artifact, cachectl, benchmark, report, correctness, config, OMP discovery, dashboard, store, memo, policy, share, and release-preparation tests passed locally. Hosted integration is not observed. |
 | G04 Correctness | UNKNOWN | No clean-build versus cached-output fixture matrix exists. |
 | G05 Security | UNKNOWN | Local path, auth, digest, symlink, and rollback tests exist. The complete threat-model matrix is not complete. |
 | G06 Performance | UNKNOWN | Benchmark measurement exists. Repeated workload baselines, overhead, uncertainty, and cache savings are not recorded. |
 | G07 Compatibility | UNKNOWN | Python 3.10 and 3.12 are declared in CI. Hosted runs and OS, filesystem, OMP, and plugin matrix evidence are unavailable. |
 | G08 Operations | UNKNOWN | Local install, rollback, uninstall, and dry-run tests pass. Release update, backup retention, migration, and restore qualification are incomplete. |
 | G09 Documentation | FAIL | Existing roadmap documentation still describes a proposed pack. `./documenter` exists, but no replacement was performed. |
-| G10 Publication | FAIL | No final approval, release artifact set, signed release, or publication evidence exists. Do not tag, push, or publish this state as final. |
+| G10 Publication | FAIL | Local release preparation exists, but no final approval, signed release, or publication evidence exists. Do not tag, push, or publish this state as final. |
 
 ## Roadmap gaps
 
