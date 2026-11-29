@@ -1,7 +1,7 @@
 # Embercache baseline audit
 
-**Observed:** 2026-11-29T01:53:25Z
-**Worktree:** `main`, tracking `origin/main`
+**Observed:** 2026-11-29T03:16:45Z
+**Worktree:** `main`, 13 commits ahead of `origin/main`
 
 ## Scope
 
@@ -11,12 +11,14 @@ This audit compares the proposed roadmap pack with the repository code present a
 
 | Area | Evidence | Observed capability |
 | --- | --- | --- |
-| Installer | `install.py:126-226` | `install`, `status`, and `uninstall` commands. Installation is staged, backed up, atomic for text rules, and refuses edited or symlinked managed paths. |
-| Standalone artifact | `tools/build_installer.py:1-19`, `tests/test_build.py:13-37` | Generates `dist/install_embercache.py` from the source checkout. The test checks deterministic output and source-checkout-free installation. |
-| Project detection | `scripts/cachectl.py:42-78`, `tests/test_cachectl.py:14-85` | Detects supported manifest files in the named directory and now emits an additive schema 0.2 envelope with project, manifest, lockfile, local-state, wrapper, and warning fields preserved. |
-| Tool probes | `scripts/cachectl.py:81-106`, `tests/test_cachectl.py:47-92` | `doctor` probes detected tool families without automatic downloads or installation and emits the same envelope. Missing, failed, timed-out, and successful probes keep separate statuses. |
-| Tests | `tests/test_install.py`, `tests/test_build.py`, `tests/test_cachectl.py` | The focused v0.2 check passed 25 tests in 0.265 seconds across cachectl, standalone generation, and installer safety. |
-| Dependencies | `SKILL.md:6-17`, source imports | Core tooling uses the Python standard library. No package manifest or lockfile exists. |
+| Installer | `install.py`, `tests/test_install.py` | `install`, `status`, `uninstall`, and explicit `rollback` commands. Staged writes, backups, dry-run, path confinement, edited-file refusal, symlink checks, and rollback recovery are tested. |
+| Standalone artifact | `tools/build_installer.py`, `tests/test_build.py` | Deterministic source-checkout-free installer. The payload includes cachectl, benchmark, fingerprint, store, memo, policy, dashboard, and share modules. |
+| Detection and measurement | `scripts/cachectl.py`, `scripts/benchmark.py`, `tests/test_cachectl.py`, `tests/test_benchmark.py` | Schema 0.2 detection and doctor results. Schema 0.3 local timing includes output digests, failure states, timeout states, and no cache-savings claims. |
+| Correctness and storage | `scripts/fingerprint.py`, `scripts/store.py`, `tests/test_fingerprint.py`, `tests/test_store.py` | Schema 0.4 input fingerprints and reason codes. Schema 0.5 offline content-addressed storage includes integrity checks, manifests, and explicit GC. |
+| Agent efficiency and policy | `scripts/memo.py`, `scripts/policy.py`, `tests/test_memo.py`, `tests/test_policy.py` | Schema 0.6 explicit read-only memoization with provenance. Schema 0.7 opt-in adaptive policy with a measured net-benefit gate. |
+| UI and sharing | `scripts/dashboard.py`, `dashboard/index.html`, `scripts/share.py`, related tests | Local dashboard with SSE and an SVG graph. Optional bearer-authenticated object server bound to localhost by default. |
+| Tests | `tests/` | `python3 -m unittest discover -s tests -q` passed 57 tests in the current run. |
+| Dependencies | source imports, `SKILL.md` | Python standard library only. No package manifest or lockfile exists. |
 
 ## Repository state
 
@@ -37,34 +39,36 @@ The roadmap pack is untracked, and `README.md` is modified. This audit does not 
 
 ## Metadata discrepancies
 
-- `README.md:1-5` describes a proposed roadmap and says the repository state must be verified. The repository already contains the 0.1.0 installer and cache tooling.
-- `CHANGELOG.md:3-4` labels the roadmap pack `1.0.0` and says no repository implementation is included. The implementation contains `VERSION = "0.1.0"` in `install.py:15`.
-- The roadmap targets 0.2 as the first implementation release. No package manifest, version file, release configuration, or CI workflow declares a repository release version.
-- `SHA256SUMS` covers the roadmap pack, but does not cover `SKILL.md`, `install.py`, `scripts/cachectl.py`, `tools/build_installer.py`, or `tests/`.
-- `SHA256SUMS` matches the observed `README.md` and `CHANGELOG.md` bytes. No checksum claim is made for files outside that list.
-- The generated `dist/install_embercache.py` is present in the worktree but `dist/` is not listed by `git status`, so its tracked or ignored state needs explicit review before release work.
+- `README.md:1-5` describes a proposed roadmap and says the repository state must be verified. The repository now contains the v0.2 implementation and later roadmap foundations.
+- `CHANGELOG.md` remains an untracked roadmap-pack document and does not describe the current implementation commits.
+- `VERSION` is the source release value `0.2.0`. The product has not completed final 1.0 qualification.
+- `SHA256SUMS` covers roadmap-pack files, but does not cover current source, tests, generated artifacts, or new modules.
+- `dist/install_embercache.py` is generated and absent from `git status`. Rebuild it with `python3 tools/build_installer.py`.
+- `.github/workflows/test.yml` defines Python 3.10 and 3.12 jobs, but hosted execution remains unobserved.
 
 ## Roadmap gaps
 
-The v0.2 slice now defines an additive JSON envelope for `detect` and `doctor` and stable JSON errors for invalid or missing projects. `status`, `explain`, and `benchmark` remain deferred because the repository has no cache state, evidence model, or measurement history. No adapter module or CI workflow exists yet. Installer status remains limited to installer files and does not check OMP discovery.
+The repository implements the v0.2 contract, metadata reconciliation, rollback, CI workflow, v0.3 timing measurement, v0.4 input fingerprints, v0.5 local storage and optional authenticated sharing, v0.6 read-only memoization, v0.7 measured policy gating, and the v1 local dashboard foundation. These are foundations, not proof of complete roadmap delivery.
 
-Later roadmap modules are proposed only. No implementation was found for measurement history, build fingerprints, dependency invalidation, content-addressed storage, shared cache service, agent-result caching, adaptive policies, or dashboard support.
+Remaining work includes clean-build correctness comparisons, durable measurement history and reports, dependency-closure invalidation, production quota and concurrent-writer policy, OMP lifecycle integration, trace replay, full adaptive A/B evaluation, migrations, support-matrix qualification, complete documentation reconciliation, and release publication.
+
+The `documenter` command is not installed. No documentation replacement has been performed.
 
 ## Smallest safe v0.2 slice
 
-Complete T02.1 baseline inventory and metadata reconciliation, then add the smallest read-only v0.2 contract. The implemented contract has no cache mutation, network access, or installer behavior change.
+The smallest safe v0.2 slice was the additive read-only result contract, followed by version reconciliation, explicit rollback, and CI setup. Those local slices are implemented and committed. Later slices remain gated by the release status report.
 
 Acceptance checks:
 
-1. `python3 -m unittest discover -s tests -v` remains green.
-2. `python3 -m unittest tests.test_cachectl tests.test_build tests.test_install -v` passes the changed behavior and callers.
-3. `python3 tools/build_installer.py` preserves the cachectl contract in the standalone artifact.
-4. The selected contract, documentation, checksum scope, and README claims agree before release.
+1. `python3 -m unittest discover -s tests -q` passes.
+2. `python3 tools/build_installer.py` generates the standalone artifact.
+3. Temporary standalone install reports version `0.2.0`.
+4. `docs/roadmap/RELEASE-STATUS.md` records current gate decisions and blockers.
 
 ## Release-gate status
 
-G01 has the inventory artifact in this file. G02 is supported by the 30-test local result. `.github/workflows/test.yml` now defines the hosted test gate for Python 3.10 and 3.12, but hosted execution is unobserved here. Correctness comparison, security review, compatibility matrix, operations evidence, documentation reconciliation, and publication approval remain pending.
+G01 inventory, G02 unit tests, and local-scope G03 integration have current evidence in `docs/roadmap/RELEASE-STATUS.md`. G04 through G08 remain UNKNOWN. G09 documentation is FAIL because the requested `documenter` command is missing. G10 publication is FAIL because no final approval or release artifact set exists.
 
 ## Next action
 
-Define the canonical release version and finish the remaining v0.2 contract and operations work. Do not publish or push a release until all mandatory gates have current evidence and maintainer approval.
+The next action is to provide or install the requested documenter command, generate documentation drafts from verified code, and resolve the remaining release gates. Do not tag, push, or publish the current state as a final release.
