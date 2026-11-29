@@ -44,8 +44,7 @@ These results prove local behavior only. They do not prove hosted CI, cross-plat
 - Release: `https://github.com/Geeboh/embercache/releases/tag/v0.2.0`
 - `install_embercache.py`: `01fa7d3c49db3de0438a568d850ce7b2ec256ee615f99de14d3fa592c11f4304`
 - `VERSION`: `1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9`
-- `SHA256SUMS`: `c19646aedef72e347ebb55eeec2aa96ad2ed6ab37f3d0451e20c8d59c818e189`
-- `RELEASE-MANIFEST.json`: `49e02b7b7b7c97529889c71670018e4ca702c37d142d0c38f42cf195fda1932d`
+- `SHA256SUMS` and `RELEASE-MANIFEST.json`: attached release assets. Verify them against the published `SHA256SUMS` file.
 
 ## Maintainer approval
 
