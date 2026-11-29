@@ -12,12 +12,12 @@ This audit compares the proposed roadmap pack with the repository code present a
 | Area | Evidence | Observed capability |
 | --- | --- | --- |
 | Installer | `install.py`, `tests/test_install.py` | `install`, `status`, `uninstall`, and explicit `rollback` commands. Staged writes, backups, dry-run, path confinement, edited-file refusal, symlink checks, and rollback recovery are tested. |
-| Standalone artifact | `tools/build_installer.py`, `tests/test_build.py` | Deterministic source-checkout-free installer. The payload includes cachectl, benchmark, fingerprint, store, memo, policy, dashboard, and share modules. |
-| Detection and measurement | `scripts/cachectl.py`, `scripts/benchmark.py`, `tests/test_cachectl.py`, `tests/test_benchmark.py` | Schema 0.2 detection and doctor results. Schema 0.3 local timing includes output digests, failure states, timeout states, and no cache-savings claims. |
+| Standalone artifact | `tools/build_installer.py`, `tests/test_build.py` | Deterministic source-checkout-free installer. The payload includes cachectl, benchmark, fingerprint, store, memo, policy, report, dashboard, and share modules. |
+| Detection and reporting | `scripts/cachectl.py`, `scripts/benchmark.py`, `scripts/report.py`, related tests | Schema 0.2 detection and doctor results. Schema 0.3 local timing, append-only history, summaries, and escaped HTML reports. |
 | Correctness and storage | `scripts/fingerprint.py`, `scripts/store.py`, `tests/test_fingerprint.py`, `tests/test_store.py` | Schema 0.4 input fingerprints and reason codes. Schema 0.5 offline content-addressed storage includes integrity checks, manifests, and explicit GC. |
 | Agent efficiency and policy | `scripts/memo.py`, `scripts/policy.py`, `tests/test_memo.py`, `tests/test_policy.py` | Schema 0.6 explicit read-only memoization with provenance. Schema 0.7 opt-in adaptive policy with a measured net-benefit gate. |
 | UI and sharing | `scripts/dashboard.py`, `dashboard/index.html`, `scripts/share.py`, related tests | Local dashboard with SSE and an SVG graph. Optional bearer-authenticated object server bound to localhost by default. |
-| Tests | `tests/` | `python3 -m unittest discover -s tests -q` passed 59 tests in the current run. |
+| Tests | `tests/` | `python3 -m unittest discover -s tests -q` passed 63 tests in the current run. |
 | Dependencies | source imports, `SKILL.md` | Python standard library only. No package manifest or lockfile exists. |
 
 ## Repository state
@@ -50,7 +50,7 @@ The roadmap pack is untracked, and `README.md` is modified. This audit does not 
 
 The repository implements the v0.2 contract, metadata reconciliation, rollback, CI workflow, v0.3 timing measurement, v0.4 input fingerprints, v0.5 local storage and optional authenticated sharing, v0.6 read-only memoization, v0.7 measured policy gating, and the v1 local dashboard foundation. These are foundations, not proof of complete roadmap delivery.
 
-Remaining work includes clean-build correctness comparisons, durable measurement history and reports, dependency-closure invalidation, production quota and concurrent-writer policy, OMP lifecycle integration, trace replay, full adaptive A/B evaluation, migrations, support-matrix qualification, complete documentation reconciliation, and release publication.
+Remaining work includes clean-build correctness comparisons, dependency-closure invalidation, production quota and concurrent-writer policy, OMP lifecycle integration, trace replay, full adaptive A/B evaluation, migrations, support-matrix qualification, complete documentation reconciliation, and release publication.
 
 The `documenter` command is now available. No replacement of existing roadmap documentation has been performed.
 

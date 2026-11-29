@@ -14,6 +14,7 @@ Generated from the current source tree by `documenter`. This file describes inve
 - `scripts/fingerprint.py`
 - `scripts/memo.py`
 - `scripts/policy.py`
+- `scripts/report.py`
 - `scripts/share.py`
 - `scripts/store.py`
 
@@ -28,6 +29,7 @@ Generated from the current source tree by `documenter`. This file describes inve
 - `tests/test_install.py`
 - `tests/test_memo.py`
 - `tests/test_policy.py`
+- `tests/test_report.py`
 - `tests/test_share.py`
 - `tests/test_store.py`
 
