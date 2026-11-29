@@ -28,7 +28,7 @@ These results prove local behavior only. They do not prove hosted CI, cross-plat
 | Gate | Decision | Evidence or blocker |
 | --- | --- | --- |
 | G01 Inventory | PASS | `docs/roadmap/BASELINE-AUDIT.md` and this report record current modules and gaps. |
-| G02 Unit tests | PASS | 57 tests passed in the final local run. |
+| G02 Unit tests | PASS | 59 tests passed in the final local run. |
 | G03 Integration | PASS, local scope | Installer, standalone artifact, cachectl, benchmark, dashboard, store, memo, policy, and share tests passed locally. Hosted integration is not observed. |
 | G04 Correctness | UNKNOWN | No clean-build versus cached-output fixture matrix exists. |
 | G05 Security | UNKNOWN | Local path, auth, digest, symlink, and rollback tests exist. The complete threat-model matrix is not complete. |
