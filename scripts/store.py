@@ -2,12 +2,13 @@
 """Store and verify local content-addressed objects without a network service."""
 from __future__ import annotations
 
-import argparse
+from contextlib import contextmanager
 import hashlib
 import json
 from pathlib import Path, PurePosixPath
 import re
 import sys
+import fcntl
 import tempfile
 
 SCHEMA_VERSION = "0.5"
@@ -19,6 +20,25 @@ def _root(path: Path) -> Path:
     if path.exists() and path.is_symlink():
         raise ValueError(f"Refusing symlinked store root: {path}")
     return path
+
+
+@contextmanager
+def locked(root: Path):
+    root = _root(root)
+    root.mkdir(parents=True, exist_ok=True)
+    path = root / ".lock"
+    with path.open("a+") as stream:
+        fcntl.flock(stream.fileno(), fcntl.LOCK_EX)
+        try:
+            yield path
+        finally:
+            fcntl.flock(stream.fileno(), fcntl.LOCK_UN)
+
+
+def usage(root: Path) -> int:
+    root = _root(root)
+    objects = root / "objects"
+    return sum(path.stat().st_size for path in objects.glob("*/*") if path.is_file() and not path.is_symlink())
 
 
 def _valid_digest(value: str) -> str:
@@ -42,19 +62,22 @@ def _write_atomic(path: Path, content: bytes) -> None:
         temporary.unlink(missing_ok=True)
 
 
-def put(root: Path, content: bytes) -> str:
+def put(root: Path, content: bytes, quota_bytes: int | None = None) -> str:
     root = _root(root)
-    digest = hashlib.sha256(content).hexdigest()
-    destination = _object_path(root, digest)
-    if destination.exists():
+    with locked(root):
+        digest = hashlib.sha256(content).hexdigest()
+        destination = _object_path(root, digest)
+        if destination.exists():
+            if get(root, digest) != content:
+                raise ValueError("existing object is corrupt")
+            return digest
+        if quota_bytes is not None and (usage(root) + len(content)) > quota_bytes:
+            raise ValueError("quota exceeded")
+        _write_atomic(destination, content)
         if get(root, digest) != content:
-            raise ValueError("existing object is corrupt")
+            destination.unlink(missing_ok=True)
+            raise ValueError("stored object failed integrity check")
         return digest
-    _write_atomic(destination, content)
-    if get(root, digest) != content:
-        destination.unlink(missing_ok=True)
-        raise ValueError("stored object failed integrity check")
-    return digest
 
 
 def get(root: Path, digest: str) -> bytes:
@@ -75,11 +98,13 @@ def _manifest_path(root: Path, name: str) -> Path:
 
 
 def write_manifest(root: Path, name: str, objects: list[str]) -> Path:
-    path = _manifest_path(root, name)
-    normalized = sorted({_valid_digest(value) for value in objects})
-    content = json.dumps({"schema_version": SCHEMA_VERSION, "objects": normalized}, indent=2).encode("utf-8") + b"\n"
-    _write_atomic(path, content)
-    return path
+    root = _root(root)
+    with locked(root):
+        path = _manifest_path(root, name)
+        normalized = sorted({_valid_digest(value) for value in objects})
+        content = json.dumps({"schema_version": SCHEMA_VERSION, "objects": normalized}, indent=2).encode("utf-8") + b"\n"
+        _write_atomic(path, content)
+        return path
 
 
 def _referenced(root: Path) -> set[str]:
@@ -95,16 +120,17 @@ def _referenced(root: Path) -> set[str]:
 
 def gc(root: Path) -> list[str]:
     root = _root(root)
-    referenced = _referenced(root)
-    objects = root / "objects"
-    removed = []
-    if not objects.exists():
+    with locked(root):
+        referenced = _referenced(root)
+        objects = root / "objects"
+        removed = []
+        if not objects.exists():
+            return removed
+        for path in sorted(objects.glob("*/[0-9a-f]*")):
+            if path.is_file() and DIGEST.fullmatch(path.name) and path.name not in referenced:
+                path.unlink()
+                removed.append(path.name)
         return removed
-    for path in sorted(objects.glob("*/[0-9a-f]*")):
-        if path.is_file() and DIGEST.fullmatch(path.name) and path.name not in referenced:
-            path.unlink()
-            removed.append(path.name)
-    return removed
 
 
 def main(argv: list[str] | None = None) -> int:

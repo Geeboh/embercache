@@ -45,6 +45,16 @@ class StoreTests(unittest.TestCase):
         self.assertEqual(store.get(self.root, keep), b"keep")
         self.assertFalse((self.root / "objects" / remove[:2] / remove).exists())
         self.assertEqual(json.loads((self.root / "manifests/run.json").read_text())["objects"], [keep])
+    def test_usage_and_quota_are_explicit(self):
+        store.put(self.root, b"keep")
+        self.assertEqual(store.usage(self.root), 4)
+        with self.assertRaisesRegex(ValueError, "quota"):
+            store.put(self.root, b"more", quota_bytes=4)
+
+    def test_mutation_lock_is_materialized(self):
+        with store.locked(self.root):
+            self.assertTrue((self.root / ".lock").is_file())
+
 
     def test_manifest_name_is_confined(self):
         with self.assertRaisesRegex(ValueError, "manifest"):
