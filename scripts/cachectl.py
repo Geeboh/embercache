@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+from datetime import datetime, timezone
 import os
 from pathlib import Path
 import re
@@ -23,10 +24,24 @@ MANIFESTS = {
 LOCK_MANAGERS = {
     "package-lock.json": "npm", "npm-shrinkwrap.json": "npm",
     "pnpm-lock.yaml": "pnpm", "bun.lock": "bun", "bun.lockb": "bun", "yarn.lock": "yarn",
+
 }
+SCHEMA_VERSION = "0.2"
 
 
-def detect(project: Path) -> dict:
+def _envelope(command: str, result: dict) -> dict:
+    return {
+        **result,
+        "schema_version": SCHEMA_VERSION,
+        "command": command,
+        "outcome": "ok",
+        "timestamp": datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
+        "evidence": [],
+        "tool_versions": None,
+    }
+
+
+def _detect(project: Path) -> dict:
     project = project.expanduser().resolve(strict=True)
     if not project.is_dir():
         raise ValueError("--project must identify a directory")
@@ -60,6 +75,10 @@ def detect(project: Path) -> dict:
     }
 
 
+def detect(project: Path) -> dict:
+    return _envelope("detect", _detect(project))
+
+
 def probe(command: list[str], project: Path) -> dict:
     executable = shutil.which(command[0])
     if executable is None:
@@ -89,7 +108,7 @@ def probe(command: list[str], project: Path) -> dict:
 
 
 def doctor(project: Path, all_tools: bool = False) -> dict:
-    result = detect(project)
+    result = _detect(project)
     kinds = set(MANIFESTS) if all_tools else set(result["manifests"])
     commands: list[list[str]] = []
     if "rust" in kinds:
@@ -126,7 +145,7 @@ def doctor(project: Path, all_tools: bool = False) -> dict:
         "Use the project interpreter for Python work; the pip probe is for this helper's interpreter.",
         "Run compiler-cache statistics manually after an actual build; sccache statistics can start its server.",
     ]
-    return result
+    return _envelope("doctor", result)
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -141,7 +160,15 @@ def main(argv: list[str] | None = None) -> int:
     try:
         result = detect(args.project) if args.command == "detect" else doctor(args.project, args.all_tools)
     except (OSError, ValueError) as exc:
-        print(json.dumps({"error": str(exc)}), file=sys.stderr)
+        error_code = "invalid_project" if isinstance(exc, (FileNotFoundError, NotADirectoryError, ValueError)) else "filesystem_error"
+        print(json.dumps({
+            "schema_version": SCHEMA_VERSION,
+            "command": args.command,
+            "outcome": "error",
+            "timestamp": datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
+            "error_code": error_code,
+            "error": str(exc),
+        }), file=sys.stderr)
         return 2
     print(json.dumps(result, indent=2))
     return 0

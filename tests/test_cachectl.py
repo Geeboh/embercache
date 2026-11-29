@@ -75,6 +75,50 @@ class DetectionTests(unittest.TestCase):
                 cachectl.probe(["example", "--version"], self.project)
         self.assertEqual(run.call_args.args[0][0], str(Path.cwd() / "bin/example"))
 
+    def test_detect_adds_versioned_envelope_without_moving_legacy_fields(self):
+        result = cachectl.detect(self.project)
+        self.assertEqual(result["schema_version"], "0.2")
+        self.assertEqual(result["command"], "detect")
+        self.assertEqual(result["outcome"], "ok")
+        self.assertTrue(result["timestamp"].endswith("Z"))
+        self.assertEqual(result["project"], str(self.project.resolve()))
+        self.assertIn("manifests", result)
+
+    def test_doctor_adds_versioned_envelope_and_preserves_probe_statuses(self):
+        result = cachectl.doctor(self.project)
+        self.assertEqual(result["schema_version"], "0.2")
+        self.assertEqual(result["command"], "doctor")
+        self.assertEqual(result["outcome"], "ok")
+        self.assertIn("probes", result)
+
+    def test_invalid_project_emits_stable_error(self):
+        output = []
+        errors = []
+        with patch("sys.stdout", new_callable=lambda: _Capture(output)):
+            with patch("sys.stderr", new_callable=lambda: _Capture(errors)):
+                code = cachectl.main(["detect", "--project", str(self.project / "missing")])
+        self.assertEqual(code, 2)
+        self.assertEqual(json.loads(errors[0])["error_code"], "invalid_project")
+
+    def test_standalone_contract_fields_are_machine_readable(self):
+        output = []
+        with patch("sys.stdout", new_callable=lambda: _Capture(output)):
+            self.assertEqual(cachectl.main(["detect", "--project", str(self.project)]), 0)
+        result = json.loads(output[0])
+        self.assertEqual(result["schema_version"], "0.2")
+        self.assertEqual(result["outcome"], "ok")
+
+
+class _Capture:
+    def __init__(self, output):
+        self.output = output
+
+    def write(self, text):
+        self.output.append(text)
+
+    def flush(self):
+        pass
+
 
 if __name__ == "__main__":
     unittest.main()
