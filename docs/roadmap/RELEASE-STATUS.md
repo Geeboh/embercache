@@ -2,7 +2,7 @@
 
 **Observed:** 2026-11-29
 **Current version:** `0.2.0`
-**Release decision:** BLOCKED. This repository is not a final roadmap release.
+**Release decision:** BLOCKED. The repository is not a final roadmap release.
 
 ## Implemented foundations
 
@@ -19,7 +19,7 @@
 
 ## Current evidence
 
-`python3 -m unittest discover -s tests -q` passed 57 tests. `python3 tools/build_installer.py` generated `dist/install_embercache.py`. The generated installer help command passed. A temporary standalone install reported version `0.2.0`. The dashboard rendered in a real local browser with no page errors.
+`python3 -m unittest discover -s tests -q` passed 59 tests. `python3 tools/build_installer.py` generated `dist/install_embercache.py`. The generated installer help command passed. A temporary standalone install reported version `0.2.0`. The dashboard rendered in a real local browser with no page errors. `./documenter` generated fresh draft reference docs in a temporary directory.
 
 These results prove local behavior only. They do not prove hosted CI, cross-platform compatibility, release safety, cache savings, or final roadmap completion.
 
@@ -35,7 +35,7 @@ These results prove local behavior only. They do not prove hosted CI, cross-plat
 | G06 Performance | UNKNOWN | Benchmark measurement exists. Repeated workload baselines, overhead, uncertainty, and cache savings are not recorded. |
 | G07 Compatibility | UNKNOWN | Python 3.10 and 3.12 are declared in CI. Hosted runs and OS, filesystem, OMP, and plugin matrix evidence are unavailable. |
 | G08 Operations | UNKNOWN | Local install, rollback, uninstall, and dry-run tests pass. Release update, backup retention, migration, and restore qualification are incomplete. |
-| G09 Documentation | FAIL | Existing roadmap documentation still describes a proposed pack. The requested `documenter` command is not installed. |
+| G09 Documentation | FAIL | Existing roadmap documentation still describes a proposed pack. `./documenter` now exists, but no replacement was performed. |
 | G10 Publication | FAIL | No final approval, release artifact set, signed release, or publication evidence exists. Do not tag, push, or publish this state as final. |
 
 ## Roadmap gaps
@@ -46,14 +46,12 @@ Remote sharing is a local opt-in boundary only. It is not a qualified LAN servic
 
 ## External blockers
 
-- `documenter` is not installed. The command lookup returned `documenter: missing`.
+- `./documenter` is now available and generates fresh draft docs. Existing user documentation remains untouched.
 - Hosted GitHub Actions results are unavailable from this worktree.
-- Publishing, pushing, and final release approval require an explicit release decision after the UNKNOWN and FAIL gates are resolved.
+- Publishing, pushing, and final release approval require an explicit release decision after UNKNOWN and FAIL gates resolve.
 
 ## Rollback
 
 The local implementation commits are small and ordered. Revert the feature commit that introduced an unwanted foundation, then run `python3 -m unittest discover -s tests -q`. Do not remove user-owned untracked roadmap files or `.codegraph/` state as part of rollback.
 
-## Next safe action
-
-Install or provide the requested documenter command, reconcile all user-facing documentation against verified code, then rerun every applicable gate. Keep the release blocked until G04 through G10 have trusted evidence.
+The next safe action is to review the generated documentation draft. Replacing the existing roadmap pack remains destructive and requires explicit approval. Keep the release blocked until G04 through G10 have trusted evidence.
