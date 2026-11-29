@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.4-correctness-matrix",
+  "cases": {
+    "equivalent": {
+      "schema_version": "0.4-correctness",
+      "equivalent": true,
+      "mismatches": [],
+      "clean_files": 1,
+      "cached_files": 1
+    },
+    "changed": {
+      "schema_version": "0.4-correctness",
+      "equivalent": false,
+      "mismatches": [
+        {
+          "path": "output.txt",
+          "reason": "CONTENT_CHANGED"
+        }
+      ],
+      "clean_files": 1,
+      "cached_files": 1
+    },
+    "missing_and_extra": {
+      "schema_version": "0.4-correctness",
+      "equivalent": false,
+      "mismatches": [
+        {
+          "path": "extra.txt",
+          "reason": "EXTRA_OUTPUT"
+        },
+        {
+          "path": "missing.txt",
+          "reason": "MISSING_OUTPUT"
+        },
+        {
+          "path": "output.txt",
+          "reason": "CONTENT_CHANGED"
+        }
+      ],
+      "clean_files": 2,
+      "cached_files": 2
+    }
+  }
+}

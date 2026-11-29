@@ -1,0 +1,61 @@
+{
+  "schema_version": "0.3",
+  "command": [
+    "python3",
+    "-c",
+    "print('embercache-baseline')"
+  ],
+  "outcome": "ok",
+  "timestamp": "2026-11-29T05:49:32Z",
+  "project": "/code/helpers/embercache",
+  "repetitions": 5,
+  "median_seconds": 0.01565106399357319,
+  "spread_seconds": 0.00014493800699710846,
+  "samples": [
+    {
+      "index": 0,
+      "status": "ok",
+      "returncode": 0,
+      "elapsed_seconds": 0.015715868095867336,
+      "stdout_sha256": "91a40ca65b0d755d64c0bd61ae694e95070185900db21a56324abed8e88c4c57",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "index": 1,
+      "status": "ok",
+      "returncode": 0,
+      "elapsed_seconds": 0.01565106399357319,
+      "stdout_sha256": "91a40ca65b0d755d64c0bd61ae694e95070185900db21a56324abed8e88c4c57",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "index": 2,
+      "status": "ok",
+      "returncode": 0,
+      "elapsed_seconds": 0.015656153089366853,
+      "stdout_sha256": "91a40ca65b0d755d64c0bd61ae694e95070185900db21a56324abed8e88c4c57",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "index": 3,
+      "status": "ok",
+      "returncode": 0,
+      "elapsed_seconds": 0.015576791018247604,
+      "stdout_sha256": "91a40ca65b0d755d64c0bd61ae694e95070185900db21a56324abed8e88c4c57",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "index": 4,
+      "status": "ok",
+      "returncode": 0,
+      "elapsed_seconds": 0.015570930088870227,
+      "stdout_sha256": "91a40ca65b0d755d64c0bd61ae694e95070185900db21a56324abed8e88c4c57",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "notes": [
+    "This command measures local execution only.",
+    "It does not identify cache hits or claim savings.",
+    "Commands run with an argv list and no shell."
+  ]
+}
