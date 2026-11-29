@@ -67,8 +67,8 @@ Acceptance checks:
 
 ## Release-gate status
 
-G01 inventory and G02 unit tests have current evidence. G03 integration is PASS with hosted Python 3.10 and 3.12 workflow evidence. G04 and G05 pass in local scope with correctness fixtures, Semgrep, Trivy, and focused security tests. G06-G08 are documented maintainer-approved exceptions. G09 passes in local scope through the merged generated reference. G10 remains pending the final tag and publication record.
+G01 inventory and G02 unit tests have current evidence. G03 integration is PASS with hosted Python 3.10 and 3.12 workflow evidence. G04 and G05 pass in local scope with correctness fixtures, Semgrep, Trivy, and focused security tests. G06-G08 are documented maintainer-approved exceptions. G09 passes in local scope through the merged generated reference. G10 passes with published tag `v0.2.0` and checksumed GitHub release assets.
 
 ## Next action
 
-The next action is to generate the final checksumed bundle, tag `v0.2.0`, publish the GitHub release, and update this audit with the resulting URLs and hashes.
+Release `v0.2.0` is published. Future work must address the remaining roadmap gaps before a 1.0 release.

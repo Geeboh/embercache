@@ -37,7 +37,15 @@ These results prove local behavior only. They do not prove hosted CI, cross-plat
 | G07 Compatibility | EXCEPTION APPROVED | Hosted Python 3.10 and 3.12 jobs passed. OS, filesystem, OMP version, and plugin matrix evidence is unavailable. Maintainer approved this documented exception. |
 | G08 Operations | EXCEPTION APPROVED | Local install, rollback, uninstall, dry-run, configuration migration, and release-bundle tests pass. Update retention and restore qualification remain incomplete. Maintainer approved this documented exception. |
 | G09 Documentation | PASS, local scope | `./documenter` generated and `docs/generated` was merged without deleting existing roadmap and governance files. |
-| G10 Publication | READY | Maintainer approved exceptions and checksum-only artifacts. Local release preparation passes. Tag and GitHub release publication are the remaining commands. |
+| G10 Publication | PASS | Git tag `v0.2.0` and GitHub release `https://github.com/Geeboh/embercache/releases/tag/v0.2.0` were published with checksumed assets. |
+
+## Published artifacts
+
+- Release: `https://github.com/Geeboh/embercache/releases/tag/v0.2.0`
+- `install_embercache.py`: `01fa7d3c49db3de0438a568d850ce7b2ec256ee615f99de14d3fa592c11f4304`
+- `VERSION`: `1f930dd1f133c1f97a94fe3acb8db34372cf4c01ffdb2b3ff4ca72f9494121e9`
+- `SHA256SUMS`: `c19646aedef72e347ebb55eeec2aa96ad2ed6ab37f3d0451e20c8d59c818e189`
+- `RELEASE-MANIFEST.json`: `49e02b7b7b7c97529889c71670018e4ca702c37d142d0c38f42cf195fda1932d`
 
 ## Maintainer approval
 
@@ -48,11 +56,11 @@ The current code provides foundations, not the entire roadmap. Missing or incomp
 Remote sharing is a local opt-in boundary only. It is not a qualified LAN service. The dashboard uses SSE because the local data flow is one-way. WebRTC is not needed for this use case.
 
 - Hosted GitHub Actions run `46230741393` passed Python 3.10 and 3.12 jobs.
-- The `documenter` command is available and generated merged reference docs.
-- G06-G08 exceptions are recorded above. G10 is ready for the authorized tag and GitHub release publication.
+- `./documenter` generated and merged reference docs.
+- G06-G08 exceptions are recorded above. Checksumed release assets are published. No signing key was provided.
 
 ## Rollback
 
 The local implementation commits are small and ordered. Revert the feature commit that introduced an unwanted foundation, then run `python3 -m unittest discover -s tests -q`. Do not remove user-owned untracked roadmap files or `.codegraph/` state as part of rollback.
 
-The next action is to generate the final checksumed bundle, tag `v0.2.0`, publish the GitHub release, and update this report with the resulting URLs and hashes.
+Release `v0.2.0` is published. Future work must address the remaining roadmap gaps before a 1.0 release.
