@@ -1,0 +1,40 @@
+import hashlib
+import json
+from pathlib import Path
+import shutil
+import subprocess
+import sys
+import tempfile
+import unittest
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class StandaloneBuildTests(unittest.TestCase):
+    def test_deterministic_installer_works_without_source_checkout(self):
+        build = [sys.executable, str(ROOT / "tools/build_installer.py")]
+        subprocess.run(build, check=True, capture_output=True)
+        artifact = ROOT / "dist/install_embercache.py"
+        first = hashlib.sha256(artifact.read_bytes()).hexdigest()
+        subprocess.run(build, check=True, capture_output=True)
+        self.assertEqual(first, hashlib.sha256(artifact.read_bytes()).hexdigest())
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            standalone = root / "installer.py"
+            shutil.copy2(artifact, standalone)
+            agent = root / "omp-agent"
+            command = [sys.executable, str(standalone), "install", "--agent-dir", str(agent)]
+            result = subprocess.run(command, cwd=root, check=True, text=True, capture_output=True)
+            self.assertTrue(json.loads(result.stdout)["changed"])
+            skill = agent / "skills/embercache"
+            self.assertTrue((skill / "references/install-tooling.md").is_file())
+            self.assertFalse((skill / "integrations").exists())
+            detect = subprocess.run([sys.executable, str(skill / "scripts/cachectl.py"), "detect", "--project", str(root)],
+                                    cwd=root, check=True, text=True, capture_output=True)
+            self.assertEqual(json.loads(detect.stdout)["project"], str(root))
+            again = subprocess.run(command, cwd=root, check=True, text=True, capture_output=True)
+            self.assertFalse(json.loads(again.stdout)["changed"])
+
+
+if __name__ == "__main__":
+    unittest.main()
