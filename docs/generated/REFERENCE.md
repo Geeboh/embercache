@@ -10,6 +10,7 @@ Generated from the current source tree by `documenter`. This file describes inve
 
 - `scripts/benchmark.py`
 - `scripts/cachectl.py`
+- `scripts/correctness.py`
 - `scripts/dashboard.py`
 - `scripts/fingerprint.py`
 - `scripts/memo.py`
@@ -23,6 +24,7 @@ Generated from the current source tree by `documenter`. This file describes inve
 - `tests/test_benchmark.py`
 - `tests/test_build.py`
 - `tests/test_cachectl.py`
+- `tests/test_correctness.py`
 - `tests/test_dashboard.py`
 - `tests/test_documenter.py`
 - `tests/test_fingerprint.py`

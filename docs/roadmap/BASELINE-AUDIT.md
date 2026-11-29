@@ -12,12 +12,12 @@ This audit compares the proposed roadmap pack with the repository code present a
 | Area | Evidence | Observed capability |
 | --- | --- | --- |
 | Installer | `install.py`, `tests/test_install.py` | `install`, `status`, `uninstall`, and explicit `rollback` commands. Staged writes, backups, dry-run, path confinement, edited-file refusal, symlink checks, and rollback recovery are tested. |
-| Standalone artifact | `tools/build_installer.py`, `tests/test_build.py` | Deterministic source-checkout-free installer. The payload includes cachectl, benchmark, fingerprint, store, memo, policy, report, dashboard, and share modules. |
-| Detection and reporting | `scripts/cachectl.py`, `scripts/benchmark.py`, `scripts/report.py`, related tests | Schema 0.2 detection and doctor results. Schema 0.3 local timing, append-only history, summaries, and escaped HTML reports. |
+| Standalone artifact | `tools/build_installer.py`, `tests/test_build.py` | Deterministic source-checkout-free installer. The payload includes cachectl, benchmark, fingerprint, store, memo, policy, report, correctness, dashboard, and share modules. |
+| Detection and reporting | `scripts/cachectl.py`, `scripts/benchmark.py`, `scripts/report.py`, `scripts/correctness.py`, related tests | Schema 0.2 detection and doctor results. Schema 0.3 local timing, append-only history, summaries, escaped HTML reports, and clean-versus-cached output comparison. |
 | Correctness and storage | `scripts/fingerprint.py`, `scripts/store.py`, `tests/test_fingerprint.py`, `tests/test_store.py` | Schema 0.4 input fingerprints and reason codes. Schema 0.5 offline content-addressed storage includes integrity checks, manifests, and explicit GC. |
 | Agent efficiency and policy | `scripts/memo.py`, `scripts/policy.py`, `tests/test_memo.py`, `tests/test_policy.py` | Schema 0.6 explicit read-only memoization with provenance. Schema 0.7 opt-in adaptive policy with a measured net-benefit gate. |
 | UI and sharing | `scripts/dashboard.py`, `dashboard/index.html`, `scripts/share.py`, related tests | Local dashboard with SSE and an SVG graph. Optional bearer-authenticated object server bound to localhost by default. |
-| Tests | `tests/` | `python3 -m unittest discover -s tests -q` passed 63 tests in the current run. |
+| Tests | `tests/` | `python3 -m unittest discover -s tests -q` passed 66 tests in the current run. |
 | Dependencies | source imports, `SKILL.md` | Python standard library only. No package manifest or lockfile exists. |
 
 ## Repository state

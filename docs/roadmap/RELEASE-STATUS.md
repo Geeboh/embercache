@@ -19,7 +19,7 @@
 
 ## Current evidence
 
-`python3 -m unittest discover -s tests -q` passed 63 tests. `python3 tools/build_installer.py` generated `dist/install_embercache.py`. The generated installer help command passed. A temporary standalone install reported version `0.2.0`. The dashboard rendered in a real local browser with no page errors. `./documenter` generated fresh draft reference docs in a temporary directory.
+`python3 -m unittest discover -s tests -q` passed 66 tests. `python3 tools/build_installer.py` generated `dist/install_embercache.py`. The generated installer help command passed. A temporary standalone install reported version `0.2.0`. The dashboard rendered in a real local browser with no page errors. `./documenter` generated fresh draft reference docs in a temporary directory.
 
 These results prove local behavior only. They do not prove hosted CI, cross-platform compatibility, release safety, cache savings, or final roadmap completion.
 
@@ -28,8 +28,8 @@ These results prove local behavior only. They do not prove hosted CI, cross-plat
 | Gate | Decision | Evidence or blocker |
 | --- | --- | --- |
 | G01 Inventory | PASS | `docs/roadmap/BASELINE-AUDIT.md` and this report record current modules and gaps. |
-| G02 Unit tests | PASS | 63 tests passed in the final local run. |
-| G03 Integration | PASS, local scope | Installer, standalone artifact, cachectl, benchmark, dashboard, store, memo, policy, and share tests passed locally. Hosted integration is not observed. |
+| G02 Unit tests | PASS | 66 tests passed in the final local run. |
+| G03 Integration | PASS, local scope | Installer, standalone artifact, cachectl, benchmark, report, correctness, dashboard, store, memo, policy, and share tests passed locally. Hosted integration is not observed. |
 | G04 Correctness | UNKNOWN | No clean-build versus cached-output fixture matrix exists. |
 | G05 Security | UNKNOWN | Local path, auth, digest, symlink, and rollback tests exist. The complete threat-model matrix is not complete. |
 | G06 Performance | UNKNOWN | Benchmark measurement exists. Repeated workload baselines, overhead, uncertainty, and cache savings are not recorded. |
@@ -40,7 +40,7 @@ These results prove local behavior only. They do not prove hosted CI, cross-plat
 
 ## Roadmap gaps
 
-The current code provides foundations, not the entire roadmap. Missing or incomplete work includes dependency-closure invalidation, clean-build correctness comparisons, durable measurement history and reports, production quota and concurrent-writer policy, OMP lifecycle integration, trace replay, full adaptive A/B evaluation, migrations, support-matrix qualification, and release engineering.
+The current code provides foundations, not the entire roadmap. Missing or incomplete work includes dependency-closure invalidation, production quota and concurrent-writer policy, OMP lifecycle integration, trace replay, full adaptive A/B evaluation, migrations, support-matrix qualification, complete documentation reconciliation, and release publication.
 
 Remote sharing is a local opt-in boundary only. It is not a qualified LAN service. The dashboard uses SSE because the local data flow is one-way. WebRTC is not needed for this use case.
 
