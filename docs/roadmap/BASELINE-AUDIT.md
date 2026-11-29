@@ -63,7 +63,7 @@ Acceptance checks:
 
 ## Release-gate status
 
-G01 has the inventory artifact in this file. G02 is supported by the 25-test focused result. The additive v0.2 contract has not completed the remaining release gates because CI, fixture coverage, correctness comparison, security review, compatibility matrix, operations evidence, documentation reconciliation, and publication approval are still missing.
+G01 has the inventory artifact in this file. G02 is supported by the 30-test local result. `.github/workflows/test.yml` now defines the hosted test gate for Python 3.10 and 3.12, but hosted execution is unobserved here. Correctness comparison, security review, compatibility matrix, operations evidence, documentation reconciliation, and publication approval remain pending.
 
 ## Next action
 
