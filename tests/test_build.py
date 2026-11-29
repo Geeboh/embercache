@@ -30,6 +30,7 @@ class StandaloneBuildTests(unittest.TestCase):
             self.assertTrue((skill / "references/install-tooling.md").is_file())
             self.assertFalse((skill / "integrations").exists())
             self.assertTrue((skill / "scripts/benchmark.py").is_file())
+            self.assertTrue((skill / "scripts/fingerprint.py").is_file())
             benchmark = subprocess.run(
                 [sys.executable, str(skill / "scripts/benchmark.py"), "--project", str(root),
                  "--timeout", "5", "--", sys.executable, "-c", "print('ok')"],
