@@ -128,11 +128,120 @@ def atomic_text(path: Path, text: str) -> None:
         temporary.unlink(missing_ok=True)
 
 
-def perform(command: str, agent: Path, dry_run: bool = False) -> dict:
+def _reject_tree_symlinks(root: Path) -> None:
+    for path in root.rglob("*"):
+        if path.is_symlink():
+            raise ValueError(f"Refusing a symlinked rollback path: {path}")
+
+
+def _rollback(agent: Path, backup_dir: Path, dry_run: bool) -> dict:
     target = agent / "skills" / NAME
     rules = agent / "RULES.md"
     reject_symlink(target)
     reject_symlink(rules)
+    root = agent / "embercache-backups"
+    reject_symlink(root)
+    try:
+        root = root.resolve(strict=True)
+        backup = backup_dir.expanduser().resolve(strict=True)
+    except OSError as exc:
+        raise ValueError(f"Invalid rollback backup: {backup_dir}") from exc
+    if backup.parent != root:
+        raise ValueError("Rollback backup must be a direct child of embercache-backups")
+    reject_symlink(backup)
+    backup_target = backup / NAME
+    backup_rules = backup / "RULES.md"
+    reject_symlink(backup_target)
+    reject_symlink(backup_rules)
+    previous = read_state(backup_target) if backup_target.exists() else None
+    if backup_target.exists():
+        if previous is None or edited_files(backup_target, previous):
+            raise ValueError("Rollback backup is missing or locally edited")
+        _reject_tree_symlinks(backup_target)
+    restore_rules = backup_rules.read_text(encoding="utf-8") if backup_rules.exists() else None
+    state = read_state(target)
+    if state is None:
+        raise ValueError("No managed Embercache installation to roll back")
+    _reject_tree_symlinks(target)
+    changed = edited_files(target, state)
+    if changed:
+        raise ValueError("Locally edited/missing managed files; rollback refused: " + ", ".join(changed))
+    old_rules = rules.read_text(encoding="utf-8") if rules.exists() else ""
+    update_rules(old_rules, RULE)
+    if BEGIN in old_rules:
+        actual = old_rules[old_rules.index(BEGIN):old_rules.index(END) + len(END)]
+        if actual != state.get("rule", RULE):
+            raise ValueError("The managed RULES.md block was edited; rollback refused")
+
+    plan = {"action": "rollback", "changed": True, "dry_run": dry_run,
+            "skill_dir": str(target), "rules_file": str(rules),
+            "source_backup_dir": str(backup),
+            "files": sorted((previous or {}).get("hashes", {})),
+            "note": "Rollback restores one verified installer backup and preserves unrelated agent files."}
+    if dry_run:
+        return plan
+
+    target.parent.mkdir(parents=True, exist_ok=True)
+    timestamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S.%fZ")
+    current_backup = agent / "embercache-backups" / timestamp
+    reject_symlink(current_backup)
+    current_backup.mkdir(parents=True, exist_ok=False)
+    rules_existed = rules.exists()
+    if rules_existed:
+        shutil.copy2(rules, current_backup / "RULES.md")
+    stage = None
+    moved_previous = False
+    restored = False
+    try:
+        if backup_target.exists():
+            stage = Path(tempfile.mkdtemp(prefix=".embercache-rollback-", dir=target.parent))
+            shutil.copytree(backup_target, stage, dirs_exist_ok=True, symlinks=False)
+            managed = set(state["hashes"]) | {STATE}
+            for path in target.rglob("*"):
+                relative = path.relative_to(target).as_posix()
+                if relative in managed:
+                    continue
+                destination = stage / path.relative_to(target)
+                if path.is_dir():
+                    destination.mkdir(parents=True, exist_ok=True)
+                else:
+                    destination.parent.mkdir(parents=True, exist_ok=True)
+                    shutil.copy2(path, destination)
+        os.replace(target, current_backup / NAME)
+        moved_previous = True
+        if stage is not None:
+            os.replace(stage, target)
+            stage = None
+            restored = True
+        if restore_rules is None:
+            rules.unlink(missing_ok=True)
+        else:
+            atomic_text(rules, restore_rules)
+    except Exception:
+        if restored and target.exists():
+            shutil.rmtree(target)
+        if moved_previous:
+            os.replace(current_backup / NAME, target)
+        if stage and stage.exists():
+            shutil.rmtree(stage)
+        if rules_existed:
+            atomic_text(rules, old_rules)
+        else:
+            rules.unlink(missing_ok=True)
+        raise
+    plan["backup_dir"] = str(current_backup)
+    return plan
+
+
+def perform(command: str, agent: Path, dry_run: bool = False, backup_dir: Path | None = None) -> dict:
+    target = agent / "skills" / NAME
+    rules = agent / "RULES.md"
+    reject_symlink(target)
+    reject_symlink(rules)
+    if command == "rollback":
+        if backup_dir is None:
+            raise ValueError("rollback requires --backup-dir")
+        return _rollback(agent, backup_dir, dry_run)
     state = read_state(target)
     changed = edited_files(target, state)
     old_rules = rules.read_text(encoding="utf-8") if rules.exists() else ""
@@ -218,12 +327,13 @@ def perform(command: str, agent: Path, dry_run: bool = False) -> dict:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=("install", "status", "uninstall"))
+    parser.add_argument("command", choices=("install", "status", "uninstall", "rollback"))
     parser.add_argument("--agent-dir", type=Path, help="OMP agent directory printed by `omp config path`")
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--backup-dir", type=Path, help="Backup directory created by an earlier install or uninstall")
     args = parser.parse_args(argv)
     try:
-        result = perform(args.command, agent_directory(args.agent_dir), args.dry_run)
+        result = perform(args.command, agent_directory(args.agent_dir), args.dry_run, args.backup_dir)
     except (OSError, ValueError) as exc:
         print(f"Embercache: {exc}", file=sys.stderr)
         return 2

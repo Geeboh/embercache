@@ -72,6 +72,35 @@ class InstallerTests(unittest.TestCase):
         self.assertEqual((target / "references/one.md").read_text(), "updated\n")
         self.assertEqual((Path(result["backup_dir"]) / "embercache/references/one.md").read_text(), "one\n")
 
+    def test_rollback_restores_previous_install(self):
+        installer.perform("install", self.agent)
+        self.sample["references/one.md"] = "updated\n"
+        result = installer.perform("install", self.agent)
+        rollback = installer.perform("rollback", self.agent, backup_dir=Path(result["backup_dir"]))
+        self.assertTrue(rollback["changed"])
+        self.assertEqual((self.agent / "skills/embercache/references/one.md").read_text(), "one\n")
+
+    def test_rollback_refuses_edited_current_files(self):
+        installer.perform("install", self.agent)
+        self.sample["references/one.md"] = "updated\n"
+        result = installer.perform("install", self.agent)
+        (self.agent / "skills/embercache/references/one.md").write_text("User edit\n")
+        with self.assertRaisesRegex(ValueError, "Locally edited"):
+            installer.perform("rollback", self.agent, backup_dir=Path(result["backup_dir"]))
+
+    def test_rollback_dry_run_writes_nothing(self):
+        installer.perform("install", self.agent)
+        self.sample["references/one.md"] = "updated\n"
+        result = installer.perform("install", self.agent)
+        before = (self.agent / "skills/embercache/references/one.md").read_text()
+        plan = installer.perform("rollback", self.agent, True, Path(result["backup_dir"]))
+        self.assertTrue(plan["dry_run"])
+        self.assertEqual((self.agent / "skills/embercache/references/one.md").read_text(), before)
+
+    def test_rollback_rejects_backup_outside_root(self):
+        with self.assertRaisesRegex(ValueError, "backup"):
+            installer.perform("rollback", self.agent, backup_dir=self.temp.name)
+
     def test_uninstall_keeps_cache_and_configuration(self):
         installer.perform("install", self.agent)
         cache = self.agent / "example-cache"
