@@ -35,6 +35,15 @@ class StandaloneBuildTests(unittest.TestCase):
             again = subprocess.run(command, cwd=root, check=True, text=True, capture_output=True)
             self.assertFalse(json.loads(again.stdout)["changed"])
 
+    def test_source_and_standalone_versions_match(self):
+        expected = (ROOT / "VERSION").read_text(encoding="utf-8").strip()
+        subprocess.run([sys.executable, str(ROOT / "tools/build_installer.py")], check=True, capture_output=True)
+        namespace = {}
+        exec(compile((ROOT / "dist/install_embercache.py").read_text(encoding="utf-8"),
+                     "dist/install_embercache.py", "exec"), namespace)
+        self.assertEqual(namespace["VERSION"], expected)
+
+
 
 if __name__ == "__main__":
     unittest.main()

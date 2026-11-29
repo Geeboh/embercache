@@ -12,7 +12,12 @@ import shutil
 import sys
 import tempfile
 
-VERSION = "0.1.0"
+def version_from_checkout() -> str:
+    path = Path(__file__).resolve().parent / "VERSION"
+    return path.read_text(encoding="utf-8").strip()
+
+
+VERSION = version_from_checkout()
 NAME = "embercache"
 STATE = ".embercache-install.json"
 BEGIN = "<!-- embercache:begin -->"
