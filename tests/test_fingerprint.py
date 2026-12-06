@@ -50,6 +50,31 @@ class FingerprintTests(unittest.TestCase):
         result = fingerprint.compare(before, after)
         self.assertEqual(result["reason_codes"], ["TOOLCHAIN_CHANGED"])
 
+    def test_secret_files_are_excluded(self):
+        (self.project / ".env").write_text("TOKEN=first\n")
+        (self.project / "nested").mkdir()
+        (self.project / "nested/.env.local").write_text("TOKEN=first\n")
+        before = fingerprint.capture(self.project, {})
+        (self.project / ".env").write_text("TOKEN=second\n")
+        (self.project / "nested/.env.local").write_text("TOKEN=second\n")
+        after = fingerprint.capture(self.project, {})
+        paths = {item["path"] for item in after["files"]}
+        self.assertNotIn(".env", paths)
+        self.assertNotIn("nested/.env.local", paths)
+        self.assertIn("src/main.py", paths)
+        self.assertEqual(before["digest"], after["digest"])
+
+    def test_executable_mode_change_is_input_changed(self):
+        script = self.project / "run.sh"
+        script.write_text("#!/bin/sh\necho ok\n")
+        before = fingerprint.capture(self.project, {})
+        script.chmod(0o755)
+        after = fingerprint.capture(self.project, {})
+        result = fingerprint.compare(before, after)
+        self.assertEqual(result["outcome"], "changed")
+        self.assertIn("INPUT_CHANGED", result["reason_codes"])
+        self.assertIn("run.sh", result["changed_files"])
+
     def test_same_inputs_are_unchanged(self):
         before = fingerprint.capture(self.project, {})
         result = fingerprint.compare(before, fingerprint.capture(self.project, {}))

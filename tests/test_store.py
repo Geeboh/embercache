@@ -1,9 +1,11 @@
 import hashlib
 import importlib.util
 import json
+import os
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location("store", ROOT / "scripts/store.py")
@@ -50,6 +52,22 @@ class StoreTests(unittest.TestCase):
         self.assertEqual(store.usage(self.root), 4)
         with self.assertRaisesRegex(ValueError, "quota"):
             store.put(self.root, b"more", quota_bytes=4)
+
+    def test_atomic_write_closes_temporary_descriptor(self):
+        opened = []
+        original = store.tempfile.mkstemp
+
+        def capture(*args, **kwargs):
+            fd, name = original(*args, **kwargs)
+            opened.append(fd)
+            return fd, name
+
+        path = self.root / "objects" / "aa" / "object"
+        with patch.object(store.tempfile, "mkstemp", side_effect=capture):
+            store._write_atomic(path, b"data")
+        self.assertEqual(path.read_bytes(), b"data")
+        with self.assertRaises(OSError):
+            os.fstat(opened[0])
 
     def test_mutation_lock_is_materialized(self):
         with store.locked(self.root):

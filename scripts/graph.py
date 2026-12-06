@@ -53,6 +53,13 @@ def _imports(root: Path, relative: str) -> list[str]:
                 resolved = _module_path(root, module)
                 if resolved:
                     found.add(resolved)
+            for alias in node.names:
+                if alias.name == "*":
+                    continue
+                candidate = f"{module}.{alias.name}" if module else alias.name
+                resolved = _module_path(root, candidate)
+                if resolved:
+                    found.add(resolved)
     return sorted(found)
 
 

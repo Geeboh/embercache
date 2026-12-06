@@ -6,11 +6,12 @@ import argparse
 from datetime import datetime, timezone
 import hashlib
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
 
-SCHEMA_VERSION = "0.6"
+SCHEMA_VERSION = "0.7"
 ENVIRONMENT_KEYS = ("CC", "CXX", "CFLAGS", "CXXFLAGS", "RUSTFLAGS", "PYTHONHASHSEED")
 
 
@@ -19,8 +20,7 @@ def _canonical(value: object) -> bytes:
 
 
 def _environment(values: dict[str, str]) -> dict[str, str]:
-    return {key: values[key] for key in ENVIRONMENT_KEYS if values.get(key)}
-
+    return {key: values[key] for key in ENVIRONMENT_KEYS if key in values}
 
 def key(command: list[str], cwd: Path, environment: dict[str, str], tool_version: str) -> str:
     payload = {
@@ -61,13 +61,16 @@ def execute(root: Path, command: list[str], cwd: Path, environment: dict[str, st
     resolved_cwd = cwd.expanduser().resolve(strict=True)
     if not resolved_cwd.is_dir():
         raise ValueError("cwd must identify a directory")
-    digest = key(command, resolved_cwd, environment, tool_version)
+    child_environment = dict(os.environ)
+    child_environment.update(_environment(environment))
+    digest = key(command, resolved_cwd, child_environment, tool_version)
     path = _record_path(root, digest)
     cached = _valid_record(path, digest)
     if cached is not None:
         cached["hit"] = True
         return cached
-    result = subprocess.run(command, cwd=resolved_cwd, text=True, capture_output=True, check=False)
+    result = subprocess.run(command, cwd=resolved_cwd, env=child_environment, text=True,
+                            capture_output=True, check=False)
     output = {
         "schema_version": SCHEMA_VERSION,
         "key": digest,
@@ -80,7 +83,7 @@ def execute(root: Path, command: list[str], cwd: Path, environment: dict[str, st
         "provenance": {
             "command": command,
             "cwd": str(resolved_cwd),
-            "environment": _environment(environment),
+            "environment": _environment(child_environment),
             "tool_version": tool_version,
             "captured_at": datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
         },
@@ -103,7 +106,7 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     command = args.command[1:] if args.command[:1] == ["--"] else args.command
     try:
-        result = execute(args.root, command, args.cwd, dict(), args.tool_version, args.read_only)
+        result = execute(args.root, command, args.cwd, _environment(dict(os.environ)), args.tool_version, args.read_only)
     except (OSError, ValueError, PermissionError) as exc:
         print(json.dumps({"schema_version": SCHEMA_VERSION, "outcome": "error", "error": str(exc)}), file=sys.stderr)
         return 2

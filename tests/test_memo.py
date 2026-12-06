@@ -1,5 +1,8 @@
 import importlib.util
+import json
+import os
 from pathlib import Path
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -38,6 +41,22 @@ class MemoTests(unittest.TestCase):
         other = Path(self.temp.name) / "other"
         other.mkdir()
         self.assertNotEqual(base, memo.key(self.command(), other, {"CC": "cc"}, "tool-1"))
+
+    def test_explicit_environment_is_used_for_child(self):
+        command = [sys.executable, "-c", "import os; print(os.environ['CC'])"]
+        result = memo.execute(self.root, command, self.cwd, {"CC": "clang"}, "tool-1", read_only=True)
+        self.assertEqual(result["stdout"], "clang\n")
+        self.assertEqual(result["provenance"]["environment"]["CC"], "clang")
+
+    def test_cli_environment_change_misses_cache(self):
+        command = [sys.executable, "-c", "import os; print(os.environ['CC'])"]
+        args = [sys.executable, str(ROOT / "scripts/memo.py"), "--root", str(self.root),
+                "--cwd", str(self.cwd), "--tool-version", "tool-1", "--read-only", "--", *command]
+        first = subprocess.run(args, env=dict(os.environ, CC="cc"), text=True, capture_output=True, check=True)
+        second = subprocess.run(args, env=dict(os.environ, CC="clang"), text=True, capture_output=True, check=True)
+        result = json.loads(second.stdout)
+        self.assertFalse(result["hit"])
+        self.assertEqual(result["stdout"], "clang\n")
 
     def test_side_effecting_execution_is_rejected(self):
         with self.assertRaisesRegex(PermissionError, "read-only"):

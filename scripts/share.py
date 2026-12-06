@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import hmac
+import ipaddress
 import json
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -34,6 +35,12 @@ class ShareConfig:
     def __init__(self, token: str, host: str = "127.0.0.1", port: int = 8766) -> None:
         if not token:
             raise ValueError("share token is required")
+        try:
+            address = ipaddress.ip_address(host)
+        except ValueError as exc:
+            raise ValueError("share host must be a loopback IP address") from exc
+        if not address.is_loopback:
+            raise ValueError("share host must be a loopback IP address")
         self.token = token
         self.host = host
         self.port = port

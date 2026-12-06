@@ -24,6 +24,17 @@ class GraphTests(unittest.TestCase):
         result = graph.closure(self.root, ["pkg/a.py"])
         self.assertEqual(result, ["pkg/a.py", "pkg/b.py", "pkg/c.py", "requirements.lock"])
 
+    def test_from_import_aliases_are_included(self):
+        (self.root / "pkg/__init__.py").write_text("")
+        (self.root / "pkg/a.py").write_text("from pkg import b\n")
+        result = graph.closure(self.root, ["pkg/a.py"])
+        self.assertIn("pkg/b.py", result)
+        self.assertIn("pkg/c.py", result)
+
+        (self.root / "pkg/a.py").write_text("from . import b\n")
+        result = graph.closure(self.root, ["pkg/a.py"])
+        self.assertIn("pkg/b.py", result)
+
     def test_unknown_seed_is_rejected(self):
         with self.assertRaisesRegex(ValueError, "seed"):
             graph.closure(self.root, ["missing.py"])

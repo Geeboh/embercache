@@ -5,12 +5,12 @@ from __future__ import annotations
 from contextlib import contextmanager
 import hashlib
 import json
+import os
 from pathlib import Path, PurePosixPath
 import re
 import sys
 import fcntl
 import tempfile
-
 SCHEMA_VERSION = "0.5"
 DIGEST = re.compile(r"[0-9a-f]{64}\Z")
 
@@ -54,9 +54,11 @@ def _object_path(root: Path, digest: str) -> Path:
 
 def _write_atomic(path: Path, content: bytes) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    temporary = Path(tempfile.mkstemp(prefix=f".{path.name}.", dir=path.parent)[1])
+    fd, temporary_name = tempfile.mkstemp(prefix=f".{path.name}.", dir=path.parent)
+    temporary = Path(temporary_name)
     try:
-        temporary.write_bytes(content)
+        with os.fdopen(fd, "wb") as stream:
+            stream.write(content)
         temporary.replace(path)
     finally:
         temporary.unlink(missing_ok=True)

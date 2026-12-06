@@ -31,6 +31,12 @@ class ShareTests(unittest.TestCase):
         self.assertEqual(config.host, "127.0.0.1")
         self.assertEqual(config.port, 8766)
 
+    def test_non_loopback_bind_is_rejected(self):
+        for host in ("0.0.0.0", "192.0.2.1", "::", "localhost"):
+            with self.subTest(host=host):
+                with self.assertRaisesRegex(ValueError, "loopback"):
+                    share.ShareConfig("secret", host=host)
+
 
 if __name__ == "__main__":
     unittest.main()

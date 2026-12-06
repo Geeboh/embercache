@@ -16,7 +16,7 @@ class PolicyTests(unittest.TestCase):
 
     def test_positive_measured_benefit_enables_adaptive(self):
         result = policy.choose({"adaptive": True, "baseline_seconds": 10, "candidate_seconds": 5,
-                                "lookup_seconds": 1, "storage_seconds": 1, "transfer_seconds": 0})
+                                "lookup_seconds": 1, "storage_seconds": 1, "transfer_seconds": 0, "maintenance_seconds": 0})
         self.assertTrue(result["adaptive"])
         self.assertGreater(result["net_benefit_seconds"], 0)
 
@@ -27,10 +27,22 @@ class PolicyTests(unittest.TestCase):
 
     def test_negative_benefit_falls_back(self):
         result = policy.choose({"adaptive": True, "baseline_seconds": 10, "candidate_seconds": 9,
-                                "lookup_seconds": 2, "storage_seconds": 1, "transfer_seconds": 0})
+                                "lookup_seconds": 2, "storage_seconds": 1, "transfer_seconds": 0, "maintenance_seconds": 0})
         self.assertEqual(result["policy"], "fixed")
         self.assertEqual(result["reason"], "NO_NET_BENEFIT")
 
+
+    def test_missing_maintenance_falls_back(self):
+        result = policy.choose({"adaptive": True, "baseline_seconds": 10, "candidate_seconds": 5,
+                                "lookup_seconds": 1, "storage_seconds": 1, "transfer_seconds": 0})
+        self.assertEqual(result["reason"], "INCOMPLETE_MEASUREMENT")
+
+    def test_maintenance_cost_can_disable_adaptive(self):
+        result = policy.choose({"adaptive": True, "baseline_seconds": 10, "candidate_seconds": 5,
+                                "lookup_seconds": 1, "storage_seconds": 1, "transfer_seconds": 0,
+                                "maintenance_seconds": 4})
+        self.assertEqual(result["policy"], "fixed")
+        self.assertEqual(result["reason"], "NO_NET_BENEFIT")
 
 if __name__ == "__main__":
     unittest.main()

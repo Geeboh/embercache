@@ -12,10 +12,18 @@ import platform
 import sys
 from typing import Mapping
 
-SCHEMA_VERSION = "0.4"
-POLICY_VERSION = "0.4"
+SCHEMA_VERSION = "0.5"
+POLICY_VERSION = "0.5"
 ENVIRONMENT_KEYS = ("CC", "CXX", "CFLAGS", "CXXFLAGS", "RUSTFLAGS", "RUSTC_WRAPPER", "GOTOOLCHAIN", "PYTHONHASHSEED")
 EXCLUDED_PARTS = {".git", ".venv", "node_modules", "target", "build", "dist", "__pycache__", ".codegraph"}
+SECRET_NAMES = {".envrc", ".netrc", ".npmrc", ".pypirc", "credentials", "credentials.json",
+                "id_dsa", "id_ecdsa", "id_ed25519", "id_rsa"}
+SECRET_SUFFIXES = (".key", ".pem", ".p12", ".pfx")
+
+
+def _is_secret_file(relative: Path) -> bool:
+    name = relative.name.lower()
+    return name == ".env" or name.startswith(".env.") or name in SECRET_NAMES or name.endswith(SECRET_SUFFIXES)
 
 
 def _canonical(value: object) -> bytes:
@@ -26,13 +34,15 @@ def _file_records(root: Path) -> list[dict]:
     records = []
     for path in sorted(root.rglob("*")):
         relative = path.relative_to(root)
-        if EXCLUDED_PARTS.intersection(relative.parts) or not path.is_file() or path.is_symlink():
+        if (EXCLUDED_PARTS.intersection(relative.parts) or _is_secret_file(relative)
+                or not path.is_file() or path.is_symlink()):
             continue
         content = path.read_bytes()
         records.append({
             "path": relative.as_posix(),
             "bytes": len(content),
             "sha256": hashlib.sha256(content).hexdigest(),
+            "executable": bool(path.stat().st_mode & 0o111),
         })
     return records
 
@@ -59,8 +69,8 @@ def capture(project: Path, environment: Mapping[str, str] | None = None) -> dict
 
 def compare(before: Mapping[str, object], after: Mapping[str, object]) -> dict:
     reasons = []
-    before_files = {item["path"]: item["sha256"] for item in before.get("files", [])}
-    after_files = {item["path"]: item["sha256"] for item in after.get("files", [])}
+    before_files = {item["path"]: (item["sha256"], item.get("executable", False)) for item in before.get("files", [])}
+    after_files = {item["path"]: (item["sha256"], item.get("executable", False)) for item in after.get("files", [])}
     changed_files = sorted(path for path in set(before_files) | set(after_files) if before_files.get(path) != after_files.get(path))
     before_env = before.get("environment", {})
     after_env = after.get("environment", {})

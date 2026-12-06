@@ -8,8 +8,8 @@ import math
 from pathlib import Path
 import sys
 
-SCHEMA_VERSION = "0.7"
-REQUIRED = ("baseline_seconds", "candidate_seconds", "lookup_seconds", "storage_seconds", "transfer_seconds")
+SCHEMA_VERSION = "0.8"
+REQUIRED = ("baseline_seconds", "candidate_seconds", "lookup_seconds", "storage_seconds", "transfer_seconds", "maintenance_seconds")
 
 
 def _complete(config: dict) -> bool:
