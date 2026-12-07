@@ -20,7 +20,7 @@ Make small, source-first changes. Preserve the standard-library core, existing l
 
 ## Documentation and release evidence
 
-Update source-facing documentation when behavior changes. Keep observed results separate from source-derived instructions. Use release gates in `docs/governance/RELEASE-GATES.md` and the handoff requirements in `omp/AGENT-HANDOFF.md`. Do not claim a gate passes without its command output and evidence path.
+Update source-facing documentation when behavior changes. Keep observed results separate from source-derived instructions. Use [the tracked release status](../roadmap/RELEASE-STATUS.md), [baseline audit](../roadmap/BASELINE-AUDIT.md), and the handoff requirements in the repository's OMP material when present. Do not claim a gate passes without its command output and evidence path.
 
 ## Scope boundaries
 

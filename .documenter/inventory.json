@@ -1,23 +1,15 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T02:12:50.155Z",
-  "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-  "observationSnapshot": "161cf9143e22dbe9ab16b85db9f05bea6ecf764c8a296419e48b72d63db03df7",
-  "documentSnapshot": "05290337fd38442d4a6d55064678633ba6906a77529b52689b9f5cff4ae3f7ac",
+  "generatedAt": "2026-12-07T02:53:05.692Z",
+  "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+  "observationSnapshot": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "documentSnapshot": "8cc33f595a31cb28f132a9b726396625134b0b69303b1599ffe090fa32d64bdb",
   "git": {
     "available": true,
-    "head": "cde0a2f048bd56ea2cbe542dc40a284f7993ac34",
-    "branch": "main"
+    "head": "de5625127a8d48d10fedaac7feb70fa23d3a2a10",
+    "branch": "docs/initial-documentation"
   },
   "files": [
-    {
-      "path": ".codegraph/.gitignore",
-      "eligible": true,
-      "sha256": "47c0dacebca9f56c9020b68584470dfc51f07650a3719904e98f4b447a5dd003",
-      "bytes": 229,
-      "lines": 5,
-      "kind": "source-or-configuration"
-    },
     {
       "path": ".github/workflows/test.yml",
       "eligible": true,
@@ -40,14 +32,6 @@
       "sha256": "e4b4cc76084af1a5c081bddd66df092ff3cd3dc8e009da840460e671bb507b48",
       "bytes": 2320,
       "lines": 27,
-      "kind": "documentation"
-    },
-    {
-      "path": "CHANGELOG.md",
-      "eligible": true,
-      "sha256": "32f03206db351c6b86543113727487734ea19b1ff1c8068aabeb2b8ea1e46ef0",
-      "bytes": 941,
-      "lines": 13,
       "kind": "documentation"
     },
     {
@@ -83,35 +67,11 @@
       "kind": "source-or-configuration"
     },
     {
-      "path": "omp/AGENT-HANDOFF.md",
-      "eligible": true,
-      "sha256": "e2c9665272d00468450c68d1a5d42dd848129c3239acd248cead5a5b0321bbf6",
-      "bytes": 2002,
-      "lines": 29,
-      "kind": "documentation"
-    },
-    {
-      "path": "omp/PROMPTS.md",
-      "eligible": true,
-      "sha256": "dd6e243b3a1dce8b49e88739ac533b99d15eada0c64358e67432375f9434e08c",
-      "bytes": 2244,
-      "lines": 25,
-      "kind": "documentation"
-    },
-    {
-      "path": "omp/TASKS.md",
-      "eligible": true,
-      "sha256": "544b36a3a33a00b7bedf3c75315f25acaabeae16112a1d48a66f2236fe02ca4b",
-      "bytes": 2396,
-      "lines": 64,
-      "kind": "documentation"
-    },
-    {
       "path": "README.md",
       "eligible": true,
-      "sha256": "a893ab216eecad60d90327cb9080cde5f9e9aaeb841d15e982e8e747c9e20e85",
-      "bytes": 2165,
-      "lines": 33,
+      "sha256": "b337a6933b933a3d4a3c231b690927cf5c3c15bdb54995a3ca1ecdbc93efad83",
+      "bytes": 8623,
+      "lines": 128,
       "kind": "documentation"
     },
     {
@@ -267,35 +227,11 @@
       "kind": "source-or-configuration"
     },
     {
-      "path": "SHA256SUMS",
-      "eligible": true,
-      "sha256": "b65e5c592bd8bcadefe744eaaad0d531fd2c273b128346ceb2a6b1d5dea09d0e",
-      "bytes": 2015,
-      "lines": 22,
-      "kind": "source-or-configuration"
-    },
-    {
       "path": "SKILL.md",
       "eligible": true,
       "sha256": "ce5a8ef9697162214de9751bb8eeb27412e12138e2645603b6d19885efe3bd9d",
       "bytes": 4943,
       "lines": 43,
-      "kind": "documentation"
-    },
-    {
-      "path": "templates/ADR.md",
-      "eligible": true,
-      "sha256": "e65c9a08ccc6d74eb194b5c53c108829b6a6dbc2b13a701ed8c6892a563d60a8",
-      "bytes": 240,
-      "lines": 17,
-      "kind": "documentation"
-    },
-    {
-      "path": "templates/ISSUE.md",
-      "eligible": true,
-      "sha256": "0587ee156ea9bc76eb47c113ec40f67f0c139e7d7e5becfc274542372ac7d507",
-      "bytes": 295,
-      "lines": 22,
       "kind": "documentation"
     },
     {
@@ -469,70 +405,6 @@
   ],
   "documents": [
     {
-      "path": "docs/architecture/ADAPTERS.md",
-      "eligible": true,
-      "sha256": "271895a0b088524545a01c33db7d97381c4a1e3ef1fb1c41dc9222669544f886",
-      "bytes": 1228,
-      "lines": 24,
-      "kind": "documentation"
-    },
-    {
-      "path": "docs/architecture/AGENT-INTEGRATION.md",
-      "eligible": true,
-      "sha256": "8eb4811a73aecc5368295fddeefb63405fe90feefc13b6c11fa495bcfb28a99e",
-      "bytes": 911,
-      "lines": 7,
-      "kind": "documentation"
-    },
-    {
-      "path": "docs/architecture/CACHE-STORE.md",
-      "eligible": true,
-      "sha256": "8ad8ee4b90687da87ed6ef4cdee2a71d70e699e783d3a3e678303868816233e0",
-      "bytes": 1232,
-      "lines": 17,
-      "kind": "documentation"
-    },
-    {
-      "path": "docs/architecture/INVALIDATION.md",
-      "eligible": true,
-      "sha256": "90991df12c6e2df179ba755b91229324baa539abe3c50fd760ee83e179a6c136",
-      "bytes": 1289,
-      "lines": 14,
-      "kind": "documentation"
-    },
-    {
-      "path": "docs/architecture/OVERVIEW.md",
-      "eligible": true,
-      "sha256": "b95261e88aacc45df7125837aeed2c551ce8c57804e916ea7d97391e9c86ebbe",
-      "bytes": 1112,
-      "lines": 32,
-      "kind": "documentation"
-    },
-    {
-      "path": "docs/architecture/SECURITY.md",
-      "eligible": true,
-      "sha256": "7e8acc7ebbc7b46b0ec84fe7f920803be1f8a80023400f8f482efc5f3ce0d0f5",
-      "bytes": 1251,
-      "lines": 23,
-      "kind": "documentation"
-    },
-    {
-      "path": "docs/benchmarks/BASELINES.md",
-      "eligible": true,
-      "sha256": "4e223e99171d5727ece537094782823a86c6e8cdf93d2c3f763e382335101769",
-      "bytes": 723,
-      "lines": 23,
-      "kind": "documentation"
-    },
-    {
-      "path": "docs/benchmarks/METHODOLOGY.md",
-      "eligible": true,
-      "sha256": "015f0eaaeb682b9b8a08e31c87ba7183ee13d68bc34f77c5cf3255c7743da9df",
-      "bytes": 1676,
-      "lines": 22,
-      "kind": "documentation"
-    },
-    {
       "path": "docs/documenter/01-overview.md",
       "eligible": true,
       "sha256": "3a5c921958a5fc6507f10d36862febaa55910ae2e585139c0884874e06a0bbcb",
@@ -591,8 +463,8 @@
     {
       "path": "docs/documenter/08-security.md",
       "eligible": true,
-      "sha256": "eff1d681cb6925ed113a47cb3fad22e7a14ab6ec90e2e036ded0f9bf0f5d5517",
-      "bytes": 2097,
+      "sha256": "0fb33f6957075263475ad47157ae3f50242162ffba1095ec1504e66d17436d1e",
+      "bytes": 2110,
       "lines": 27,
       "kind": "documentation"
     },
@@ -615,8 +487,8 @@
     {
       "path": "docs/documenter/11-contributing.md",
       "eligible": true,
-      "sha256": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
-      "bytes": 1391,
+      "sha256": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2",
+      "bytes": 1467,
       "lines": 27,
       "kind": "documentation"
     },
@@ -631,8 +503,8 @@
     {
       "path": "docs/documenter/coverage.md",
       "eligible": true,
-      "sha256": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31",
-      "bytes": 2322,
+      "sha256": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6",
+      "bytes": 2182,
       "lines": 31,
       "kind": "documentation"
     },
@@ -685,43 +557,11 @@
       "kind": "documentation"
     },
     {
-      "path": "docs/governance/COMPATIBILITY.md",
-      "eligible": true,
-      "sha256": "29d075421cd2b27d49985cd82be933f619946ee027bd6350a156c95fedd0badf",
-      "bytes": 1019,
-      "lines": 16,
-      "kind": "documentation"
-    },
-    {
-      "path": "docs/governance/OPERATIONS.md",
-      "eligible": true,
-      "sha256": "c0cf7e32824de8fa8c8e1b56bfacb3f8bd4ee4ba27ca36c77d95f705d39a4204",
-      "bytes": 781,
-      "lines": 5,
-      "kind": "documentation"
-    },
-    {
-      "path": "docs/governance/RELEASE-GATES.md",
-      "eligible": true,
-      "sha256": "eddc84e334cf145668f00a086588d9fa1c5688528671aec4d69d245a3b1756ed",
-      "bytes": 1150,
-      "lines": 20,
-      "kind": "documentation"
-    },
-    {
       "path": "docs/roadmap/BASELINE-AUDIT.md",
       "eligible": true,
       "sha256": "d4cce10b39c1ff6eaa28f4f1ac52a93e3d65f41580a344c617b5819f65afb443",
       "bytes": 5370,
       "lines": 74,
-      "kind": "documentation"
-    },
-    {
-      "path": "docs/roadmap/DEPENDENCIES.md",
-      "eligible": true,
-      "sha256": "b81eee57b206e4b680172d1f9d23a6e6d74a59a2ea6b5d8464f58131b9e395f3",
-      "bytes": 856,
-      "lines": 21,
       "kind": "documentation"
     },
     {
@@ -731,74 +571,9 @@
       "bytes": 5681,
       "lines": 65,
       "kind": "documentation"
-    },
-    {
-      "path": "docs/roadmap/RELEASES.md",
-      "eligible": true,
-      "sha256": "7f4459fb7a2db60150f25e300d382403f9496043ddf41011a4c001a2a27b30d6",
-      "bytes": 3183,
-      "lines": 47,
-      "kind": "documentation"
-    },
-    {
-      "path": "docs/roadmap/RESEARCH.md",
-      "eligible": true,
-      "sha256": "2458f9595188222fbd94e0d2b8e408e9bb674dfb8ea9453e1ae77090e8d8ee0f",
-      "bytes": 1236,
-      "lines": 13,
-      "kind": "documentation"
-    },
-    {
-      "path": "docs/roadmap/ROADMAP.md",
-      "eligible": true,
-      "sha256": "508530ffd1e6c89888bcfeefbedf3018dc9cf48320ebccf8bf83a52997448f32",
-      "bytes": 2192,
-      "lines": 27,
-      "kind": "documentation"
     }
   ],
-  "exclusions": [
-    {
-      "path": "__pycache__",
-      "reason": "dependency-cache-or-vcs",
-      "acknowledged": true
-    },
-    {
-      "path": ".codegraph/codegraph.db",
-      "reason": "git-ignored",
-      "acknowledged": true
-    },
-    {
-      "path": ".codegraph/codegraph.db-shm",
-      "reason": "git-ignored",
-      "acknowledged": true
-    },
-    {
-      "path": ".codegraph/codegraph.db-wal",
-      "reason": "git-ignored",
-      "acknowledged": true
-    },
-    {
-      "path": "dist",
-      "reason": "git-ignored",
-      "acknowledged": true
-    },
-    {
-      "path": "scripts/__pycache__",
-      "reason": "dependency-cache-or-vcs",
-      "acknowledged": true
-    },
-    {
-      "path": "tests/__pycache__",
-      "reason": "dependency-cache-or-vcs",
-      "acknowledged": true
-    },
-    {
-      "path": "tools/__pycache__",
-      "reason": "dependency-cache-or-vcs",
-      "acknowledged": true
-    }
-  ],
+  "exclusions": [],
   "boundaries": [],
   "scope": {
     "docsRoot": "docs",

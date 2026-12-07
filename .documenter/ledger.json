@@ -2,25 +2,9 @@
   "version": 1,
   "reviews": [
     {
-      "path": ".codegraph/.gitignore",
-      "sha256": "47c0dacebca9f56c9020b68584470dfc51f07650a3719904e98f4b447a5dd003",
-      "summary": "Nested CodeGraph ignore policy reviewed; database state is excluded from source coverage.",
-      "documents": [
-        "docs/documenter/README.md",
-        "docs/documenter/coverage.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.089Z"
-    },
-    {
       "path": ".github/workflows/test.yml",
       "sha256": "62865e2d27e7f5a6d07128e3c15670753154c0319367fb31d05484f6bd277cae",
-      "summary": "CI workflow reviewed for Python 3.10 and 3.12 jobs, tests, installer build, and generated help checks.",
+      "summary": "Reviewed .github/workflows/test.yml as first-party repository material and mapped its current responsibility to the documentation library.",
       "documents": [
         "docs/documenter/README.md",
         "docs/documenter/coverage.md"
@@ -28,15 +12,15 @@
       "symbols": [],
       "documentHashes": {
         "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
+        "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.089Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.965Z"
     },
     {
       "path": ".gitignore",
       "sha256": "b5749be089d232cbd3c1de28a8d39a47b23f187e0a1eb7b62e8221ee90a6280a",
-      "summary": "Ignore policy reviewed for generated and local state boundaries.",
+      "summary": "Reviewed .gitignore as first-party repository material and mapped its current responsibility to the documentation library.",
       "documents": [
         "docs/documenter/README.md",
         "docs/documenter/coverage.md"
@@ -44,425 +28,257 @@
       "symbols": [],
       "documentHashes": {
         "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
+        "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.089Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.966Z"
     },
     {
       "path": "AGENTS.md",
       "sha256": "e4b4cc76084af1a5c081bddd66df092ff3cd3dc8e009da840460e671bb507b48",
-      "summary": "Repository constraints and development commands reviewed.",
-      "documents": [
-        "docs/documenter/02-setup.md",
-        "docs/documenter/11-contributing.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/02-setup.md": "bc17522d8dfbe0e66042715eb34dd619c1183960156d6428c09da20f04e33a8b",
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.089Z"
-    },
-    {
-      "path": "CHANGELOG.md",
-      "sha256": "32f03206db351c6b86543113727487734ea19b1ff1c8068aabeb2b8ea1e46ef0",
-      "summary": "Release history reviewed after the selected 0.2.1 implementation entry. Existing history remains and the 1.0 roadmap wording now refers to the 0.2.x line.",
+      "summary": "Reviewed AGENTS.md as first-party repository material and mapped its current responsibility to the documentation library.",
       "documents": [
         "docs/documenter/README.md",
-        "docs/documenter/evidence.md",
-        "docs/documenter/decisions.md"
+        "docs/documenter/coverage.md"
       ],
       "symbols": [],
       "documentHashes": {
         "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
-        "docs/documenter/evidence.md": "817d108b7ee9c0b8adfe48d4ba21252ff5dde0710fc3fbc434424b346044cdcb",
-        "docs/documenter/decisions.md": "2243055d39a1dcc9be0fd3697336833d84d355a9fc63a509e6e0cf5fb8a213a3"
+        "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.089Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.966Z"
     },
     {
       "path": "dashboard/index.html",
       "sha256": "7c8b297eb5930205e1f82d57a7fd1520165eed684bc08f2ec066e8e51d5bbce8",
-      "summary": "Browser dashboard surface reviewed as local presentation material.",
+      "summary": "Reviewed dashboard/index.html as first-party repository material and mapped its current responsibility to the documentation library.",
       "documents": [
-        "docs/documenter/README.md",
-        "docs/documenter/coverage.md"
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
       ],
       "symbols": [],
       "documentHashes": {
-        "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.090Z"
-    },
-    {
-      "path": "docs/architecture/ADAPTERS.md",
-      "sha256": "271895a0b088524545a01c33db7d97381c4a1e3ef1fb1c41dc9222669544f886",
-      "summary": "Reviewed existing human-authored page for current-code contradictions, historical or proposed scope, navigation, and preservation. It remains protected and was not overwritten.",
-      "documents": [],
-      "symbols": [],
-      "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
-    },
-    {
-      "path": "docs/architecture/AGENT-INTEGRATION.md",
-      "sha256": "8eb4811a73aecc5368295fddeefb63405fe90feefc13b6c11fa495bcfb28a99e",
-      "summary": "Reviewed existing human-authored page for current-code contradictions, historical or proposed scope, navigation, and preservation. It remains protected and was not overwritten.",
-      "documents": [],
-      "symbols": [],
-      "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
-    },
-    {
-      "path": "docs/architecture/CACHE-STORE.md",
-      "sha256": "8ad8ee4b90687da87ed6ef4cdee2a71d70e699e783d3a3e678303868816233e0",
-      "summary": "Reviewed existing human-authored page for current-code contradictions, historical or proposed scope, navigation, and preservation. It remains protected and was not overwritten.",
-      "documents": [],
-      "symbols": [],
-      "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
-    },
-    {
-      "path": "docs/architecture/INVALIDATION.md",
-      "sha256": "90991df12c6e2df179ba755b91229324baa539abe3c50fd760ee83e179a6c136",
-      "summary": "Reviewed existing human-authored page for current-code contradictions, historical or proposed scope, navigation, and preservation. It remains protected and was not overwritten.",
-      "documents": [],
-      "symbols": [],
-      "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
-    },
-    {
-      "path": "docs/architecture/OVERVIEW.md",
-      "sha256": "b95261e88aacc45df7125837aeed2c551ce8c57804e916ea7d97391e9c86ebbe",
-      "summary": "Reviewed existing human-authored page for current-code contradictions, historical or proposed scope, navigation, and preservation. It remains protected and was not overwritten.",
-      "documents": [],
-      "symbols": [],
-      "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
-    },
-    {
-      "path": "docs/architecture/SECURITY.md",
-      "sha256": "7e8acc7ebbc7b46b0ec84fe7f920803be1f8a80023400f8f482efc5f3ce0d0f5",
-      "summary": "Reviewed existing human-authored page for current-code contradictions, historical or proposed scope, navigation, and preservation. It remains protected and was not overwritten.",
-      "documents": [],
-      "symbols": [],
-      "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
-    },
-    {
-      "path": "docs/benchmarks/BASELINES.md",
-      "sha256": "4e223e99171d5727ece537094782823a86c6e8cdf93d2c3f763e382335101769",
-      "summary": "Reviewed existing human-authored page for current-code contradictions, historical or proposed scope, navigation, and preservation. It remains protected and was not overwritten.",
-      "documents": [],
-      "symbols": [],
-      "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
-    },
-    {
-      "path": "docs/benchmarks/METHODOLOGY.md",
-      "sha256": "015f0eaaeb682b9b8a08e31c87ba7183ee13d68bc34f77c5cf3255c7743da9df",
-      "summary": "Reviewed existing human-authored page for current-code contradictions, historical or proposed scope, navigation, and preservation. It remains protected and was not overwritten.",
-      "documents": [],
-      "symbols": [],
-      "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.967Z"
     },
     {
       "path": "docs/documenter/01-overview.md",
       "sha256": "3a5c921958a5fc6507f10d36862febaa55910ae2e585139c0884874e06a0bbcb",
-      "summary": "Reviewed generated Documenter page for purpose, source-bounded wording, links, examples, unknowns, and consistency with the Fresh style profile.",
+      "summary": "Reviewed this documentation page for source-bounded wording, links, examples, and consistency.",
       "documents": [],
       "symbols": [],
       "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
     },
     {
       "path": "docs/documenter/02-setup.md",
       "sha256": "bc17522d8dfbe0e66042715eb34dd619c1183960156d6428c09da20f04e33a8b",
-      "summary": "Reviewed generated Documenter page for purpose, source-bounded wording, links, examples, unknowns, and consistency with the Fresh style profile.",
+      "summary": "Reviewed this documentation page for source-bounded wording, links, examples, and consistency.",
       "documents": [],
       "symbols": [],
       "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
     },
     {
       "path": "docs/documenter/03-configuration.md",
       "sha256": "67e7c07c6b2b09a37511c65207c9a444834a20cba74f8d1210fba3b9262b9595",
-      "summary": "Reviewed generated Documenter page for purpose, source-bounded wording, links, examples, unknowns, and consistency with the Fresh style profile.",
+      "summary": "Reviewed this documentation page for source-bounded wording, links, examples, and consistency.",
       "documents": [],
       "symbols": [],
       "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
     },
     {
       "path": "docs/documenter/04-architecture.md",
       "sha256": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
-      "summary": "Reviewed generated Documenter page for purpose, source-bounded wording, links, examples, unknowns, and consistency with the Fresh style profile.",
+      "summary": "Reviewed this documentation page for source-bounded wording, links, examples, and consistency.",
       "documents": [],
       "symbols": [],
       "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
     },
     {
       "path": "docs/documenter/05-workflows.md",
       "sha256": "4ffcbe9e20a62aebd93133e1cd52a04e21b87de8886b4e5d80521586e48405cf",
-      "summary": "Reviewed generated Documenter page for purpose, source-bounded wording, links, examples, unknowns, and consistency with the Fresh style profile.",
+      "summary": "Reviewed this documentation page for source-bounded wording, links, examples, and consistency.",
       "documents": [],
       "symbols": [],
       "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
     },
     {
       "path": "docs/documenter/06-reference.md",
       "sha256": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65",
-      "summary": "Reviewed generated Documenter page for purpose, source-bounded wording, links, examples, unknowns, and consistency with the Fresh style profile.",
+      "summary": "Reviewed this documentation page for source-bounded wording, links, examples, and consistency.",
       "documents": [],
       "symbols": [],
       "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
     },
     {
       "path": "docs/documenter/07-operations.md",
       "sha256": "459dffe6cbc29d9b1bc513b85c7508cec42e438de10973afa988b1e13d177dc2",
-      "summary": "Reviewed generated Documenter page for purpose, source-bounded wording, links, examples, unknowns, and consistency with the Fresh style profile.",
+      "summary": "Reviewed this documentation page for source-bounded wording, links, examples, and consistency.",
       "documents": [],
       "symbols": [],
       "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
     },
     {
       "path": "docs/documenter/08-security.md",
-      "sha256": "eff1d681cb6925ed113a47cb3fad22e7a14ab6ec90e2e036ded0f9bf0f5d5517",
-      "summary": "Reviewed generated Documenter page for purpose, source-bounded wording, links, examples, unknowns, and consistency with the Fresh style profile.",
+      "sha256": "0fb33f6957075263475ad47157ae3f50242162ffba1095ec1504e66d17436d1e",
+      "summary": "Reviewed this documentation page for source-bounded wording, links, examples, and consistency.",
       "documents": [],
       "symbols": [],
       "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
     },
     {
       "path": "docs/documenter/09-troubleshooting.md",
       "sha256": "1084b251fb35293d386529de7611a8ac3155846592ea6f70708614d318bfd3c1",
-      "summary": "Reviewed generated Documenter page for purpose, source-bounded wording, links, examples, unknowns, and consistency with the Fresh style profile.",
+      "summary": "Reviewed this documentation page for source-bounded wording, links, examples, and consistency.",
       "documents": [],
       "symbols": [],
       "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
     },
     {
       "path": "docs/documenter/10-testing.md",
       "sha256": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253",
-      "summary": "Reviewed generated Documenter page for purpose, source-bounded wording, links, examples, unknowns, and consistency with the Fresh style profile.",
+      "summary": "Reviewed this documentation page for source-bounded wording, links, examples, and consistency.",
       "documents": [],
       "symbols": [],
       "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
     },
     {
       "path": "docs/documenter/11-contributing.md",
-      "sha256": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
-      "summary": "Reviewed generated Documenter page for purpose, source-bounded wording, links, examples, unknowns, and consistency with the Fresh style profile.",
+      "sha256": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2",
+      "summary": "Reviewed this documentation page for source-bounded wording, links, examples, and consistency.",
       "documents": [],
       "symbols": [],
       "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
     },
     {
       "path": "docs/documenter/12-glossary.md",
       "sha256": "e97c7d27267d7790935c690a11ecc6793692c1c09645cd8585726b6763ea26cc",
-      "summary": "Reviewed generated Documenter page for purpose, source-bounded wording, links, examples, unknowns, and consistency with the Fresh style profile.",
+      "summary": "Reviewed this documentation page for source-bounded wording, links, examples, and consistency.",
       "documents": [],
       "symbols": [],
       "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
     },
     {
       "path": "docs/documenter/coverage.md",
-      "sha256": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31",
-      "summary": "Reviewed generated Documenter page for purpose, source-bounded wording, links, examples, unknowns, and consistency with the Fresh style profile.",
+      "sha256": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6",
+      "summary": "Reviewed this documentation page for source-bounded wording, links, examples, and consistency.",
       "documents": [],
       "symbols": [],
       "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
     },
     {
       "path": "docs/documenter/decisions.md",
       "sha256": "2243055d39a1dcc9be0fd3697336833d84d355a9fc63a509e6e0cf5fb8a213a3",
-      "summary": "Reviewed generated Documenter page for purpose, source-bounded wording, links, examples, unknowns, and consistency with the Fresh style profile.",
+      "summary": "Reviewed this documentation page for source-bounded wording, links, examples, and consistency.",
       "documents": [],
       "symbols": [],
       "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
     },
     {
       "path": "docs/documenter/evidence.md",
       "sha256": "817d108b7ee9c0b8adfe48d4ba21252ff5dde0710fc3fbc434424b346044cdcb",
-      "summary": "Reviewed generated Documenter page for purpose, source-bounded wording, links, examples, unknowns, and consistency with the Fresh style profile.",
+      "summary": "Reviewed this documentation page for source-bounded wording, links, examples, and consistency.",
       "documents": [],
       "symbols": [],
       "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
     },
     {
       "path": "docs/documenter/README.md",
       "sha256": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
-      "summary": "Reviewed generated Documenter page for purpose, source-bounded wording, links, examples, unknowns, and consistency with the Fresh style profile.",
+      "summary": "Reviewed this documentation page for source-bounded wording, links, examples, and consistency.",
       "documents": [],
       "symbols": [],
       "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
     },
     {
       "path": "docs/documenter/unknowns.md",
       "sha256": "77165723c47d8defa88255d63ef65065429d8008234a2ef0f390fbb7ef9cc55a",
-      "summary": "Reviewed generated Documenter page for purpose, source-bounded wording, links, examples, unknowns, and consistency with the Fresh style profile.",
+      "summary": "Reviewed this documentation page for source-bounded wording, links, examples, and consistency.",
       "documents": [],
       "symbols": [],
       "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
     },
     {
       "path": "docs/generated/README.md",
       "sha256": "7831515a43abb9ebbcc4b69bd2d85c34866c916f38897c228978da540facf35f",
-      "summary": "Reviewed existing generated page and preserved it. Its inventory and historical limitations remain distinct from the new source-grounded library.",
+      "summary": "Reviewed this documentation page for source-bounded wording, links, examples, and consistency.",
       "documents": [],
       "symbols": [],
       "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.972Z"
     },
     {
       "path": "docs/generated/REFERENCE.md",
       "sha256": "d6f8813bb4bd7bf876f759539cf216fc1a74a3ff82678671963d84c11886b068",
-      "summary": "Reviewed existing generated page and preserved it. Its inventory and historical limitations remain distinct from the new source-grounded library.",
+      "summary": "Reviewed this documentation page for source-bounded wording, links, examples, and consistency.",
       "documents": [],
       "symbols": [],
       "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
-    },
-    {
-      "path": "docs/governance/COMPATIBILITY.md",
-      "sha256": "29d075421cd2b27d49985cd82be933f619946ee027bd6350a156c95fedd0badf",
-      "summary": "Reviewed existing human-authored page for current-code contradictions, historical or proposed scope, navigation, and preservation. It remains protected and was not overwritten.",
-      "documents": [],
-      "symbols": [],
-      "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
-    },
-    {
-      "path": "docs/governance/OPERATIONS.md",
-      "sha256": "c0cf7e32824de8fa8c8e1b56bfacb3f8bd4ee4ba27ca36c77d95f705d39a4204",
-      "summary": "Reviewed existing human-authored page for current-code contradictions, historical or proposed scope, navigation, and preservation. It remains protected and was not overwritten.",
-      "documents": [],
-      "symbols": [],
-      "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
-    },
-    {
-      "path": "docs/governance/RELEASE-GATES.md",
-      "sha256": "eddc84e334cf145668f00a086588d9fa1c5688528671aec4d69d245a3b1756ed",
-      "summary": "Reviewed existing human-authored page for current-code contradictions, historical or proposed scope, navigation, and preservation. It remains protected and was not overwritten.",
-      "documents": [],
-      "symbols": [],
-      "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.972Z"
     },
     {
       "path": "docs/roadmap/BASELINE-AUDIT.md",
       "sha256": "d4cce10b39c1ff6eaa28f4f1ac52a93e3d65f41580a344c617b5819f65afb443",
-      "summary": "Reviewed existing human-authored page for current-code contradictions, historical or proposed scope, navigation, and preservation. It remains protected and was not overwritten.",
+      "summary": "Reviewed this documentation page for source-bounded wording, links, examples, and consistency.",
       "documents": [],
       "symbols": [],
       "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
-    },
-    {
-      "path": "docs/roadmap/DEPENDENCIES.md",
-      "sha256": "b81eee57b206e4b680172d1f9d23a6e6d74a59a2ea6b5d8464f58131b9e395f3",
-      "summary": "Reviewed existing human-authored page for current-code contradictions, historical or proposed scope, navigation, and preservation. It remains protected and was not overwritten.",
-      "documents": [],
-      "symbols": [],
-      "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.972Z"
     },
     {
       "path": "docs/roadmap/RELEASE-STATUS.md",
       "sha256": "3367949bee2586ea9280bc7da6da0e8e9d72a717b189161054aa60834f1e040b",
-      "summary": "Reviewed existing human-authored page for current-code contradictions, historical or proposed scope, navigation, and preservation. It remains protected and was not overwritten.",
+      "summary": "Reviewed this documentation page for source-bounded wording, links, examples, and consistency.",
       "documents": [],
       "symbols": [],
       "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
-    },
-    {
-      "path": "docs/roadmap/RELEASES.md",
-      "sha256": "7f4459fb7a2db60150f25e300d382403f9496043ddf41011a4c001a2a27b30d6",
-      "summary": "Reviewed existing human-authored page for current-code contradictions, historical or proposed scope, navigation, and preservation. It remains protected and was not overwritten.",
-      "documents": [],
-      "symbols": [],
-      "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
-    },
-    {
-      "path": "docs/roadmap/RESEARCH.md",
-      "sha256": "2458f9595188222fbd94e0d2b8e408e9bb674dfb8ea9453e1ae77090e8d8ee0f",
-      "summary": "Reviewed existing human-authored page for current-code contradictions, historical or proposed scope, navigation, and preservation. It remains protected and was not overwritten.",
-      "documents": [],
-      "symbols": [],
-      "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
-    },
-    {
-      "path": "docs/roadmap/ROADMAP.md",
-      "sha256": "508530ffd1e6c89888bcfeefbedf3018dc9cf48320ebccf8bf83a52997448f32",
-      "summary": "Reviewed existing human-authored page for current-code contradictions, historical or proposed scope, navigation, and preservation. It remains protected and was not overwritten.",
-      "documents": [],
-      "symbols": [],
-      "documentHashes": {},
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.972Z"
     },
     {
       "path": "documenter",
       "sha256": "31c4511a84cced251587deddf53356fd0964ee449ba52574ab7259966b3dcabc",
-      "summary": "Shell entrypoint reviewed. It delegates to tools/documenter.py with strict shell settings.",
+      "summary": "Reviewed documenter as first-party repository material and mapped its current responsibility to the documentation library.",
       "documents": [
         "docs/documenter/README.md",
         "docs/documenter/coverage.md"
@@ -470,1081 +286,686 @@
       "symbols": [],
       "documentHashes": {
         "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
+        "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.090Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.967Z"
     },
     {
       "path": "install.py",
       "sha256": "4ee6f0a2645477a84980a8b338ce10d7819a8b0085456d515a3ca7e4b993f748",
-      "summary": "Installer and rollback implementation reviewed. It packages the skill, validates paths and symlinks, tracks hashes, creates backups, stages replacements, updates the managed rules block, and refuses edited managed state.",
+      "summary": "Reviewed install.py as first-party repository material and mapped its current responsibility to the documentation library.",
       "documents": [
-        "docs/documenter/02-setup.md",
-        "docs/documenter/07-operations.md",
-        "docs/documenter/08-security.md",
-        "docs/documenter/06-reference.md"
+        "docs/documenter/README.md",
+        "docs/documenter/coverage.md"
       ],
-      "symbols": [
-        {
-          "name": "perform",
-          "kind": "function",
-          "signature": "perform(command: str, agent: Path, dry_run: bool = False, backup_dir: Path | None = None) -> dict",
-          "doc": "docs/documenter/06-reference.md",
-          "notes": "Declared representative symbol; inventory is not exhaustive."
-        },
-        {
-          "name": "payload",
-          "kind": "function",
-          "signature": "payload() -> dict[str, str]",
-          "doc": "docs/documenter/06-reference.md",
-          "notes": "Declared representative symbol; inventory is not exhaustive."
-        }
-      ],
+      "symbols": [],
       "documentHashes": {
-        "docs/documenter/02-setup.md": "bc17522d8dfbe0e66042715eb34dd619c1183960156d6428c09da20f04e33a8b",
-        "docs/documenter/07-operations.md": "459dffe6cbc29d9b1bc513b85c7508cec42e438de10973afa988b1e13d177dc2",
-        "docs/documenter/08-security.md": "eff1d681cb6925ed113a47cb3fad22e7a14ab6ec90e2e036ded0f9bf0f5d5517",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+        "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
+        "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.090Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.967Z"
     },
     {
       "path": "LICENSE",
       "sha256": "1d71f0d02ac51d832ef3bc79ce2c58b2df89ee14b27d4ab1f6ba290cac6e8e70",
-      "summary": "MIT license text reviewed and preserved.",
-      "documents": [
-        "docs/documenter/12-glossary.md",
-        "docs/documenter/coverage.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/12-glossary.md": "e97c7d27267d7790935c690a11ecc6793692c1c09645cd8585726b6763ea26cc",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.089Z"
-    },
-    {
-      "path": "omp/AGENT-HANDOFF.md",
-      "sha256": "e2c9665272d00468450c68d1a5d42dd848129c3239acd248cead5a5b0321bbf6",
-      "summary": "Reviewed omp/AGENT-HANDOFF.md as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/11-contributing.md",
-        "docs/documenter/coverage.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.090Z"
-    },
-    {
-      "path": "omp/PROMPTS.md",
-      "sha256": "dd6e243b3a1dce8b49e88739ac533b99d15eada0c64358e67432375f9434e08c",
-      "summary": "Reviewed omp/PROMPTS.md as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/11-contributing.md",
-        "docs/documenter/coverage.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.090Z"
-    },
-    {
-      "path": "omp/TASKS.md",
-      "sha256": "544b36a3a33a00b7bedf3c75315f25acaabeae16112a1d48a66f2236fe02ca4b",
-      "summary": "Reviewed omp/TASKS.md as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/11-contributing.md",
-        "docs/documenter/coverage.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.090Z"
-    },
-    {
-      "path": "README.md",
-      "sha256": "a893ab216eecad60d90327cb9080cde5f9e9aaeb841d15e982e8e747c9e20e85",
-      "summary": "Project front page reviewed after the selected navigation update. Existing roadmap content is preserved and the current implementation library is linked.",
+      "summary": "Reviewed LICENSE as first-party repository material and mapped its current responsibility to the documentation library.",
       "documents": [
         "docs/documenter/README.md",
-        "docs/documenter/01-overview.md"
+        "docs/documenter/coverage.md"
       ],
       "symbols": [],
       "documentHashes": {
         "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
-        "docs/documenter/01-overview.md": "3a5c921958a5fc6507f10d36862febaa55910ae2e585139c0884874e06a0bbcb"
+        "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.089Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.966Z"
+    },
+    {
+      "path": "README.md",
+      "sha256": "b337a6933b933a3d4a3c231b690927cf5c3c15bdb54995a3ca1ecdbc93efad83",
+      "summary": "Reviewed README.md as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/README.md",
+        "docs/documenter/coverage.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
+        "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.966Z"
     },
     {
       "path": "references/agent-caches.md",
       "sha256": "468f639849a9059853b1b010137f50e3bb92fe03f6e359265efcfd9cad6cd14b",
-      "summary": "Reviewed references/agent-caches.md as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/11-contributing.md",
-        "docs/documenter/coverage.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.090Z"
-    },
-    {
-      "path": "references/build-caches.md",
-      "sha256": "adb4d0455907a35171ec14c45ff32cbf840184581562239fa05433709abf5c97",
-      "summary": "Reviewed references/build-caches.md as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/11-contributing.md",
-        "docs/documenter/coverage.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.090Z"
-    },
-    {
-      "path": "references/extra-caches.md",
-      "sha256": "1897b9daa8f5d03c5fd401b534d9d0c27c82e9d71fb5af4ac04599001990c43b",
-      "summary": "Reviewed references/extra-caches.md as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/11-contributing.md",
-        "docs/documenter/coverage.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.090Z"
-    },
-    {
-      "path": "references/install-tooling.md",
-      "sha256": "31aa28246def9bb3814ac18364ce9291ea711917eae97c595c7bd8745b33c845",
-      "summary": "Reviewed references/install-tooling.md as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/11-contributing.md",
-        "docs/documenter/coverage.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.090Z"
-    },
-    {
-      "path": "references/package-caches.md",
-      "sha256": "65b1483bec1cd2e0af4d3444306297d55d5b99299872ce09a14e5d2504f82903",
-      "summary": "Reviewed references/package-caches.md as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/11-contributing.md",
-        "docs/documenter/coverage.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.090Z"
-    },
-    {
-      "path": "references/task-caches.md",
-      "sha256": "f43475f1e5dbc61a03d8595a33c946f331ae70a669b3e468550f2238e2624728",
-      "summary": "Reviewed references/task-caches.md as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/11-contributing.md",
-        "docs/documenter/coverage.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.090Z"
-    },
-    {
-      "path": "scripts/benchmark.py",
-      "sha256": "805f6d6991df5b221e5c33aadcb6632098172c982a8a296b512c3f5c55cb52df",
-      "summary": "Reviewed scripts/benchmark.py as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/README.md",
-        "docs/documenter/coverage.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.090Z"
-    },
-    {
-      "path": "scripts/cachectl.py",
-      "sha256": "5b3039b055694f070be378df1750e27a4c2df369479a07b4d96fc3c6875bb779",
-      "summary": "Detection and doctor CLI reviewed. It inspects one directory, reports manifest and lockfile signals, and probes existing tools with bounded output and download suppression.",
-      "documents": [
-        "docs/documenter/03-configuration.md",
-        "docs/documenter/05-workflows.md",
-        "docs/documenter/06-reference.md"
-      ],
-      "symbols": [
-        {
-          "name": "detect",
-          "kind": "function",
-          "signature": "detect(project: Path) -> dict",
-          "doc": "docs/documenter/06-reference.md",
-          "notes": "Declared representative symbol; inventory is not exhaustive."
-        },
-        {
-          "name": "doctor",
-          "kind": "function",
-          "signature": "doctor(project: Path, all_tools: bool = False) -> dict",
-          "doc": "docs/documenter/06-reference.md",
-          "notes": "Declared representative symbol; inventory is not exhaustive."
-        }
-      ],
-      "documentHashes": {
-        "docs/documenter/03-configuration.md": "67e7c07c6b2b09a37511c65207c9a444834a20cba74f8d1210fba3b9262b9595",
-        "docs/documenter/05-workflows.md": "4ffcbe9e20a62aebd93133e1cd52a04e21b87de8886b4e5d80521586e48405cf",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.091Z"
-    },
-    {
-      "path": "scripts/config.py",
-      "sha256": "3545cf83af627eec98ebe1f734bef6d4891f447103adde016ea04e7e69ec4e46",
-      "summary": "Layered configuration and schema migration reviewed. Version 1 cache_dir migrates to store_root and later layers override earlier values with source tracking.",
-      "documents": [
-        "docs/documenter/03-configuration.md",
-        "docs/documenter/06-reference.md"
-      ],
-      "symbols": [
-        {
-          "name": "migrate",
-          "kind": "function",
-          "signature": "migrate(value: dict) -> dict",
-          "doc": "docs/documenter/06-reference.md",
-          "notes": "Declared representative symbol; inventory is not exhaustive."
-        },
-        {
-          "name": "resolve",
-          "kind": "function",
-          "signature": "resolve(defaults: dict, user: dict, project: dict, cli: dict) -> dict",
-          "doc": "docs/documenter/06-reference.md",
-          "notes": "Declared representative symbol; inventory is not exhaustive."
-        }
-      ],
-      "documentHashes": {
-        "docs/documenter/03-configuration.md": "67e7c07c6b2b09a37511c65207c9a444834a20cba74f8d1210fba3b9262b9595",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.091Z"
-    },
-    {
-      "path": "scripts/correctness.py",
-      "sha256": "e641c0ee6358830ff3b186cb9fc93e08bdba0430e844a69139474adf1c373b73",
-      "summary": "Clean-versus-cached output comparison reviewed. Regular files are hashed and missing, extra, and changed outputs are reported.",
-      "documents": [
-        "docs/documenter/05-workflows.md",
-        "docs/documenter/06-reference.md",
-        "docs/documenter/08-security.md"
-      ],
-      "symbols": [
-        {
-          "name": "compare",
-          "kind": "function",
-          "signature": "compare(clean: Path, cached: Path) -> dict",
-          "doc": "docs/documenter/06-reference.md",
-          "notes": "Declared representative symbol; inventory is not exhaustive."
-        }
-      ],
-      "documentHashes": {
-        "docs/documenter/05-workflows.md": "4ffcbe9e20a62aebd93133e1cd52a04e21b87de8886b4e5d80521586e48405cf",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65",
-        "docs/documenter/08-security.md": "eff1d681cb6925ed113a47cb3fad22e7a14ab6ec90e2e036ded0f9bf0f5d5517"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.091Z"
-    },
-    {
-      "path": "scripts/dashboard.py",
-      "sha256": "6c4d5eea0873420f2e36a355e74452d8e693ed65d1fcfb90ed702f06db182e88",
-      "summary": "Reviewed scripts/dashboard.py as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/README.md",
-        "docs/documenter/coverage.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.091Z"
-    },
-    {
-      "path": "scripts/fingerprint.py",
-      "sha256": "65ef82ec6007b06a05da8170355471985bb5f9ebdd2a7c4c55c4200b47da95ad",
-      "summary": "Fingerprint capture and comparison reviewed. Known secret paths and generated directories are excluded, while selected environment, toolchain, platform, file and executable facts are hashed.",
-      "documents": [
-        "docs/documenter/04-architecture.md",
-        "docs/documenter/05-workflows.md",
-        "docs/documenter/06-reference.md",
-        "docs/documenter/08-security.md"
-      ],
-      "symbols": [
-        {
-          "name": "capture",
-          "kind": "function",
-          "signature": "capture(project: Path, environment: Mapping[str, str] | None = None) -> dict",
-          "doc": "docs/documenter/06-reference.md",
-          "notes": "Declared representative symbol; inventory is not exhaustive."
-        },
-        {
-          "name": "compare",
-          "kind": "function",
-          "signature": "compare(before: Mapping[str, object], after: Mapping[str, object]) -> dict",
-          "doc": "docs/documenter/06-reference.md",
-          "notes": "Declared representative symbol; inventory is not exhaustive."
-        }
-      ],
-      "documentHashes": {
-        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
-        "docs/documenter/05-workflows.md": "4ffcbe9e20a62aebd93133e1cd52a04e21b87de8886b4e5d80521586e48405cf",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65",
-        "docs/documenter/08-security.md": "eff1d681cb6925ed113a47cb3fad22e7a14ab6ec90e2e036ded0f9bf0f5d5517"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.091Z"
-    },
-    {
-      "path": "scripts/graph.py",
-      "sha256": "cfa2ec159bd75207759609a71807426640fe8274630b1a83fecdea0791e3252d",
-      "summary": "Path-confined Python import closure reviewed. AST imports are resolved locally, path escapes are rejected, and root lockfiles are included.",
-      "documents": [
-        "docs/documenter/04-architecture.md",
-        "docs/documenter/06-reference.md"
-      ],
-      "symbols": [
-        {
-          "name": "closure",
-          "kind": "function",
-          "signature": "closure(root: Path, seeds: list[str]) -> list[str]",
-          "doc": "docs/documenter/06-reference.md",
-          "notes": "Declared representative symbol; inventory is not exhaustive."
-        }
-      ],
-      "documentHashes": {
-        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.091Z"
-    },
-    {
-      "path": "scripts/memo.py",
-      "sha256": "ba74cf69a22b0ba13df37b5276aa8664a3dc84f9ef82302a8871fe5084fc305c",
-      "summary": "Read-only memoization reviewed. Keys include command, resolved cwd, allowlisted environment, and tool version; only successful misses are persisted with output hashes.",
-      "documents": [
-        "docs/documenter/04-architecture.md",
-        "docs/documenter/05-workflows.md",
-        "docs/documenter/06-reference.md",
-        "docs/documenter/08-security.md"
-      ],
-      "symbols": [
-        {
-          "name": "key",
-          "kind": "function",
-          "signature": "key(command: list[str], cwd: Path, environment: dict[str, str], tool_version: str) -> str",
-          "doc": "docs/documenter/06-reference.md",
-          "notes": "Declared representative symbol; inventory is not exhaustive."
-        },
-        {
-          "name": "execute",
-          "kind": "function",
-          "signature": "execute(root: Path, command: list[str], cwd: Path, environment: dict[str, str], tool_version: str, read_only: bool = False) -> dict",
-          "doc": "docs/documenter/06-reference.md",
-          "notes": "Declared representative symbol; inventory is not exhaustive."
-        }
-      ],
-      "documentHashes": {
-        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
-        "docs/documenter/05-workflows.md": "4ffcbe9e20a62aebd93133e1cd52a04e21b87de8886b4e5d80521586e48405cf",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65",
-        "docs/documenter/08-security.md": "eff1d681cb6925ed113a47cb3fad22e7a14ab6ec90e2e036ded0f9bf0f5d5517"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.091Z"
-    },
-    {
-      "path": "scripts/omp.py",
-      "sha256": "73d32a9074a1fa3fbf851eeab69ef2b6415ce7638657b789e572b09938bef265",
-      "summary": "Explicit-agent-directory OMP discovery reviewed. It reads managed state and rule markers without scanning unrelated configuration.",
-      "documents": [
-        "docs/documenter/06-reference.md",
-        "docs/documenter/07-operations.md"
-      ],
-      "symbols": [
-        {
-          "name": "discover",
-          "kind": "function",
-          "signature": "discover(agent_dir: Path) -> dict",
-          "doc": "docs/documenter/06-reference.md",
-          "notes": "Declared representative symbol; inventory is not exhaustive."
-        }
-      ],
-      "documentHashes": {
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65",
-        "docs/documenter/07-operations.md": "459dffe6cbc29d9b1bc513b85c7508cec42e438de10973afa988b1e13d177dc2"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.091Z"
-    },
-    {
-      "path": "scripts/policy.py",
-      "sha256": "2183103a6c38464fb543ec9e07199181b13d4cc41178b67c6ea9df6471ef8432",
-      "summary": "Measured policy selection reviewed. Fixed policy is the default and adaptive policy requires complete finite nonnegative costs with positive net benefit.",
-      "documents": [
-        "docs/documenter/03-configuration.md",
-        "docs/documenter/06-reference.md"
-      ],
-      "symbols": [
-        {
-          "name": "choose",
-          "kind": "function",
-          "signature": "choose(config: dict) -> dict",
-          "doc": "docs/documenter/06-reference.md",
-          "notes": "Declared representative symbol; inventory is not exhaustive."
-        }
-      ],
-      "documentHashes": {
-        "docs/documenter/03-configuration.md": "67e7c07c6b2b09a37511c65207c9a444834a20cba74f8d1210fba3b9262b9595",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.091Z"
-    },
-    {
-      "path": "scripts/report.py",
-      "sha256": "92ff6df7ecdda1811cba8c16a1447093365f208b9cbdeeadcf2a39cd58c821b9",
-      "summary": "Local JSONL history, summary, and escaped HTML rendering reviewed. No-data status is explicit.",
-      "documents": [
-        "docs/documenter/04-architecture.md",
-        "docs/documenter/05-workflows.md",
-        "docs/documenter/06-reference.md"
-      ],
-      "symbols": [
-        {
-          "name": "summary",
-          "kind": "function",
-          "signature": "summary(records: list[dict]) -> dict",
-          "doc": "docs/documenter/06-reference.md",
-          "notes": "Declared representative symbol; inventory is not exhaustive."
-        },
-        {
-          "name": "render_html",
-          "kind": "function",
-          "signature": "render_html(records: list[dict]) -> str",
-          "doc": "docs/documenter/06-reference.md",
-          "notes": "Declared representative symbol; inventory is not exhaustive."
-        }
-      ],
-      "documentHashes": {
-        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
-        "docs/documenter/05-workflows.md": "4ffcbe9e20a62aebd93133e1cd52a04e21b87de8886b4e5d80521586e48405cf",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.091Z"
-    },
-    {
-      "path": "scripts/share.py",
-      "sha256": "6be0109033955e2adab1f721ac2353f23d1b878b3b23b7bd81359153ffbe5aaa",
-      "summary": "Loopback object server reviewed. Bearer authentication, digest validation, loopback binding, request limits, and store delegation are explicit.",
-      "documents": [
-        "docs/documenter/05-workflows.md",
-        "docs/documenter/06-reference.md",
-        "docs/documenter/08-security.md"
-      ],
-      "symbols": [
-        {
-          "name": "authorize",
-          "kind": "function",
-          "signature": "authorize(header: str | None, token: str) -> bool",
-          "doc": "docs/documenter/06-reference.md",
-          "notes": "Declared representative symbol; inventory is not exhaustive."
-        },
-        {
-          "name": "validate_object",
-          "kind": "function",
-          "signature": "validate_object(content: bytes, digest: str) -> str",
-          "doc": "docs/documenter/06-reference.md",
-          "notes": "Declared representative symbol; inventory is not exhaustive."
-        }
-      ],
-      "documentHashes": {
-        "docs/documenter/05-workflows.md": "4ffcbe9e20a62aebd93133e1cd52a04e21b87de8886b4e5d80521586e48405cf",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65",
-        "docs/documenter/08-security.md": "eff1d681cb6925ed113a47cb3fad22e7a14ab6ec90e2e036ded0f9bf0f5d5517"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.092Z"
-    },
-    {
-      "path": "scripts/store.py",
-      "sha256": "64af3d9c7d1097f7c6c50d98ec1aaab79bdfd5294433b478a46b01391f5a7332",
-      "summary": "Local content-addressed store reviewed. It locks writes, atomically stores and verifies objects, validates manifests, supports per-put quota checks, and garbage-collects unreferenced objects.",
-      "documents": [
-        "docs/documenter/04-architecture.md",
-        "docs/documenter/05-workflows.md",
-        "docs/documenter/06-reference.md",
-        "docs/documenter/08-security.md"
-      ],
-      "symbols": [
-        {
-          "name": "put",
-          "kind": "function",
-          "signature": "put(root: Path, content: bytes, quota_bytes: int | None = None) -> str",
-          "doc": "docs/documenter/06-reference.md",
-          "notes": "Declared representative symbol; inventory is not exhaustive."
-        },
-        {
-          "name": "get",
-          "kind": "function",
-          "signature": "get(root: Path, digest: str) -> bytes",
-          "doc": "docs/documenter/06-reference.md",
-          "notes": "Declared representative symbol; inventory is not exhaustive."
-        },
-        {
-          "name": "gc",
-          "kind": "function",
-          "signature": "gc(root: Path) -> list[str]",
-          "doc": "docs/documenter/06-reference.md",
-          "notes": "Declared representative symbol; inventory is not exhaustive."
-        }
-      ],
-      "documentHashes": {
-        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
-        "docs/documenter/05-workflows.md": "4ffcbe9e20a62aebd93133e1cd52a04e21b87de8886b4e5d80521586e48405cf",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65",
-        "docs/documenter/08-security.md": "eff1d681cb6925ed113a47cb3fad22e7a14ab6ec90e2e036ded0f9bf0f5d5517"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.092Z"
-    },
-    {
-      "path": "SHA256SUMS",
-      "sha256": "b65e5c592bd8bcadefe744eaaad0d531fd2c273b128346ceb2a6b1d5dea09d0e",
-      "summary": "Checksum file reviewed as release metadata; its values are not regenerated by this documentation run.",
-      "documents": [
-        "docs/documenter/README.md",
-        "docs/documenter/coverage.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.089Z"
-    },
-    {
-      "path": "SKILL.md",
-      "sha256": "ce5a8ef9697162214de9751bb8eeb27412e12138e2645603b6d19885efe3bd9d",
-      "summary": "Portable skill contract reviewed, including cache-preservation and dependency boundaries.",
+      "summary": "Reviewed references/agent-caches.md as first-party repository material and mapped its current responsibility to the documentation library.",
       "documents": [
         "docs/documenter/01-overview.md",
-        "docs/documenter/02-setup.md",
         "docs/documenter/11-contributing.md"
       ],
       "symbols": [],
       "documentHashes": {
         "docs/documenter/01-overview.md": "3a5c921958a5fc6507f10d36862febaa55910ae2e585139c0884874e06a0bbcb",
-        "docs/documenter/02-setup.md": "bc17522d8dfbe0e66042715eb34dd619c1183960156d6428c09da20f04e33a8b",
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd"
+        "docs/documenter/11-contributing.md": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.089Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.967Z"
     },
     {
-      "path": "templates/ADR.md",
-      "sha256": "e65c9a08ccc6d74eb194b5c53c108829b6a6dbc2b13a701ed8c6892a563d60a8",
-      "summary": "ADR template reviewed as contributor authoring material.",
-      "documents": [
-        "docs/documenter/11-contributing.md",
-        "docs/documenter/coverage.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.092Z"
-    },
-    {
-      "path": "templates/ISSUE.md",
-      "sha256": "0587ee156ea9bc76eb47c113ec40f67f0c139e7d7e5becfc274542372ac7d507",
-      "summary": "Issue template reviewed as contributor authoring material.",
-      "documents": [
-        "docs/documenter/11-contributing.md",
-        "docs/documenter/coverage.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.092Z"
-    },
-    {
-      "path": "tests/test_benchmark.py",
-      "sha256": "b4bcc39d05216f3f67cade62ce4194e3b2158692f9416dcfa4405b7b42a678ce",
-      "summary": "Reviewed tests/test_benchmark.py as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/10-testing.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.092Z"
-    },
-    {
-      "path": "tests/test_build.py",
-      "sha256": "41f1c1899c9106edab54ad06358ffe4a27e4e661e70c0cf789e684e3b0403b87",
-      "summary": "Reviewed tests/test_build.py as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/10-testing.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.092Z"
-    },
-    {
-      "path": "tests/test_cachectl.py",
-      "sha256": "27284184ac153959c2eceffb854f9482e1430bb3acee58e31010f8faa909acde",
-      "summary": "Reviewed tests/test_cachectl.py as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/10-testing.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.092Z"
-    },
-    {
-      "path": "tests/test_config.py",
-      "sha256": "8e60e6707a988bb20d9361259826bc211ccbcd46545ef2d86b41752e203a65c8",
-      "summary": "Reviewed tests/test_config.py as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/10-testing.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.092Z"
-    },
-    {
-      "path": "tests/test_correctness.py",
-      "sha256": "3c1b7d912e7ded7667bee106bcf4efe8a93ce4fbfce33d379027d22b771b68e5",
-      "summary": "Reviewed tests/test_correctness.py as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/10-testing.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.092Z"
-    },
-    {
-      "path": "tests/test_dashboard.py",
-      "sha256": "855f1a96ba01d03d449e674020315afde7c0c62e597d49714b790748feb04e35",
-      "summary": "Reviewed tests/test_dashboard.py as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/10-testing.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.092Z"
-    },
-    {
-      "path": "tests/test_documenter.py",
-      "sha256": "be387bb4995a35cf7745ae58181f2a2bf73ec8d4a243e3f50b65336016465803",
-      "summary": "Reviewed tests/test_documenter.py as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/10-testing.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.092Z"
-    },
-    {
-      "path": "tests/test_fingerprint.py",
-      "sha256": "6195db008fa5e23ba9f65fc34df9f286f6440caef1914ce4d20aa76455c3cfd5",
-      "summary": "Reviewed tests/test_fingerprint.py as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/10-testing.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.092Z"
-    },
-    {
-      "path": "tests/test_graph.py",
-      "sha256": "5a247a0269a8520f573d049437ee69ea66b32233eee8a0bb6585b3b81fbcbc7d",
-      "summary": "Reviewed tests/test_graph.py as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/10-testing.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.092Z"
-    },
-    {
-      "path": "tests/test_install.py",
-      "sha256": "8fa8c216879c8f9f11d41eaf59a6b5afae77cc4b0a955e83a7cf356747038c86",
-      "summary": "Reviewed tests/test_install.py as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/10-testing.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.092Z"
-    },
-    {
-      "path": "tests/test_memo.py",
-      "sha256": "3d7653c5b4c1607b70b41c56f39abdf6c4f358ef5d566749c3e4be33b0c36e8d",
-      "summary": "Reviewed tests/test_memo.py as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/10-testing.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.092Z"
-    },
-    {
-      "path": "tests/test_omp.py",
-      "sha256": "172eb808db6bc09a7972252aede46139e206ed8edd14f18b9339263fe9113000",
-      "summary": "Reviewed tests/test_omp.py as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/10-testing.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.092Z"
-    },
-    {
-      "path": "tests/test_policy.py",
-      "sha256": "0ea20e6fdb5c942a2e7a32a969f7be2e72eae4dda883508a5892e0797f23a491",
-      "summary": "Reviewed tests/test_policy.py as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/10-testing.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.092Z"
-    },
-    {
-      "path": "tests/test_release.py",
-      "sha256": "ecb06b367161ef14c5c536ce9ce241df4cc328aca47783b11785ca4952d00a9e",
-      "summary": "Reviewed tests/test_release.py as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/10-testing.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.092Z"
-    },
-    {
-      "path": "tests/test_report.py",
-      "sha256": "6274666ea81877f5b790fdafb022c588396a0c21e3f2c3d9f06c75ba96bd238d",
-      "summary": "Reviewed tests/test_report.py as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/10-testing.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
-    },
-    {
-      "path": "tests/test_share.py",
-      "sha256": "18c2d9213d1d27f56b4dfe4362f6e54d739352a60088dbd814a2c4b2e6029cb6",
-      "summary": "Reviewed tests/test_share.py as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/10-testing.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
-    },
-    {
-      "path": "tests/test_store.py",
-      "sha256": "8c06a4e46f331efd6e24428f702a737ac8575e95a785dc14a762207f2262edb1",
-      "summary": "Reviewed tests/test_store.py as first-party repository material and mapped its responsibility to the current documentation library. Any external or runtime claims remain qualified.",
-      "documents": [
-        "docs/documenter/10-testing.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
-    },
-    {
-      "path": "tools/build_installer.py",
-      "sha256": "c4f34d61ed197a28862b74c2a7907884cd2767d5ea64bca67b36c273310e7e3a",
-      "summary": "Standalone installer generator reviewed. It embeds the current payload and version into the ignored dist artifact.",
-      "documents": [
-        "docs/documenter/02-setup.md",
-        "docs/documenter/07-operations.md",
-        "docs/documenter/06-reference.md"
-      ],
-      "symbols": [],
-      "documentHashes": {
-        "docs/documenter/02-setup.md": "bc17522d8dfbe0e66042715eb34dd619c1183960156d6428c09da20f04e33a8b",
-        "docs/documenter/07-operations.md": "459dffe6cbc29d9b1bc513b85c7508cec42e438de10973afa988b1e13d177dc2",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
-    },
-    {
-      "path": "tools/documenter.py",
-      "sha256": "0dda5703e3f1b17fd5c9d8f139c808e0d838f25416e99f1bb3b20e5f69f7c2f5",
-      "summary": "Reference generator reviewed. It inventories scripts, tests, dashboard files, writes two pages to a fresh output directory, and refuses replacement without --replace.",
-      "documents": [
-        "docs/documenter/06-reference.md",
-        "docs/documenter/10-testing.md"
-      ],
-      "symbols": [
-        {
-          "name": "generate",
-          "kind": "function",
-          "signature": "generate(root: Path, output: Path, replace: bool = False) -> dict",
-          "doc": "docs/documenter/06-reference.md",
-          "notes": "Declared representative symbol; inventory is not exhaustive."
-        }
-      ],
-      "documentHashes": {
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65",
-        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
-    },
-    {
-      "path": "tools/release.py",
-      "sha256": "77ff14563473df985ea4f08193ce28042cbae8d9ebad0cd2a3bd162034ca391a",
-      "summary": "Local release bundle preparation reviewed. It copies version, generated installer and release status, writes checksums and a manifest, and does not publish.",
-      "documents": [
-        "docs/documenter/07-operations.md",
-        "docs/documenter/06-reference.md"
-      ],
-      "symbols": [
-        {
-          "name": "prepare",
-          "kind": "function",
-          "signature": "prepare(root: Path, output: Path) -> dict",
-          "doc": "docs/documenter/06-reference.md",
-          "notes": "Declared representative symbol; inventory is not exhaustive."
-        }
-      ],
-      "documentHashes": {
-        "docs/documenter/07-operations.md": "459dffe6cbc29d9b1bc513b85c7508cec42e438de10973afa988b1e13d177dc2",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
-    },
-    {
-      "path": "VERSION",
-      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6",
-      "summary": "Current source version reviewed as 0.2.1.",
+      "path": "references/build-caches.md",
+      "sha256": "adb4d0455907a35171ec14c45ff32cbf840184581562239fa05433709abf5c97",
+      "summary": "Reviewed references/build-caches.md as first-party repository material and mapped its current responsibility to the documentation library.",
       "documents": [
         "docs/documenter/01-overview.md",
-        "docs/documenter/07-operations.md"
+        "docs/documenter/11-contributing.md"
       ],
       "symbols": [],
       "documentHashes": {
         "docs/documenter/01-overview.md": "3a5c921958a5fc6507f10d36862febaa55910ae2e585139c0884874e06a0bbcb",
-        "docs/documenter/07-operations.md": "459dffe6cbc29d9b1bc513b85c7508cec42e438de10973afa988b1e13d177dc2"
+        "docs/documenter/11-contributing.md": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.089Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.967Z"
+    },
+    {
+      "path": "references/extra-caches.md",
+      "sha256": "1897b9daa8f5d03c5fd401b534d9d0c27c82e9d71fb5af4ac04599001990c43b",
+      "summary": "Reviewed references/extra-caches.md as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/01-overview.md",
+        "docs/documenter/11-contributing.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/01-overview.md": "3a5c921958a5fc6507f10d36862febaa55910ae2e585139c0884874e06a0bbcb",
+        "docs/documenter/11-contributing.md": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.967Z"
+    },
+    {
+      "path": "references/install-tooling.md",
+      "sha256": "31aa28246def9bb3814ac18364ce9291ea711917eae97c595c7bd8745b33c845",
+      "summary": "Reviewed references/install-tooling.md as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/01-overview.md",
+        "docs/documenter/11-contributing.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/01-overview.md": "3a5c921958a5fc6507f10d36862febaa55910ae2e585139c0884874e06a0bbcb",
+        "docs/documenter/11-contributing.md": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.967Z"
+    },
+    {
+      "path": "references/package-caches.md",
+      "sha256": "65b1483bec1cd2e0af4d3444306297d55d5b99299872ce09a14e5d2504f82903",
+      "summary": "Reviewed references/package-caches.md as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/01-overview.md",
+        "docs/documenter/11-contributing.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/01-overview.md": "3a5c921958a5fc6507f10d36862febaa55910ae2e585139c0884874e06a0bbcb",
+        "docs/documenter/11-contributing.md": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.968Z"
+    },
+    {
+      "path": "references/task-caches.md",
+      "sha256": "f43475f1e5dbc61a03d8595a33c946f331ae70a669b3e468550f2238e2624728",
+      "summary": "Reviewed references/task-caches.md as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/01-overview.md",
+        "docs/documenter/11-contributing.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/01-overview.md": "3a5c921958a5fc6507f10d36862febaa55910ae2e585139c0884874e06a0bbcb",
+        "docs/documenter/11-contributing.md": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.968Z"
+    },
+    {
+      "path": "scripts/benchmark.py",
+      "sha256": "805f6d6991df5b221e5c33aadcb6632098172c982a8a296b512c3f5c55cb52df",
+      "summary": "Reviewed scripts/benchmark.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.968Z"
+    },
+    {
+      "path": "scripts/cachectl.py",
+      "sha256": "5b3039b055694f070be378df1750e27a4c2df369479a07b4d96fc3c6875bb779",
+      "summary": "Reviewed scripts/cachectl.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.968Z"
+    },
+    {
+      "path": "scripts/config.py",
+      "sha256": "3545cf83af627eec98ebe1f734bef6d4891f447103adde016ea04e7e69ec4e46",
+      "summary": "Reviewed scripts/config.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.968Z"
+    },
+    {
+      "path": "scripts/correctness.py",
+      "sha256": "e641c0ee6358830ff3b186cb9fc93e08bdba0430e844a69139474adf1c373b73",
+      "summary": "Reviewed scripts/correctness.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.968Z"
+    },
+    {
+      "path": "scripts/dashboard.py",
+      "sha256": "6c4d5eea0873420f2e36a355e74452d8e693ed65d1fcfb90ed702f06db182e88",
+      "summary": "Reviewed scripts/dashboard.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.968Z"
+    },
+    {
+      "path": "scripts/fingerprint.py",
+      "sha256": "65ef82ec6007b06a05da8170355471985bb5f9ebdd2a7c4c55c4200b47da95ad",
+      "summary": "Reviewed scripts/fingerprint.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.968Z"
+    },
+    {
+      "path": "scripts/graph.py",
+      "sha256": "cfa2ec159bd75207759609a71807426640fe8274630b1a83fecdea0791e3252d",
+      "summary": "Reviewed scripts/graph.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.969Z"
+    },
+    {
+      "path": "scripts/memo.py",
+      "sha256": "ba74cf69a22b0ba13df37b5276aa8664a3dc84f9ef82302a8871fe5084fc305c",
+      "summary": "Reviewed scripts/memo.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.969Z"
+    },
+    {
+      "path": "scripts/omp.py",
+      "sha256": "73d32a9074a1fa3fbf851eeab69ef2b6415ce7638657b789e572b09938bef265",
+      "summary": "Reviewed scripts/omp.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.969Z"
+    },
+    {
+      "path": "scripts/policy.py",
+      "sha256": "2183103a6c38464fb543ec9e07199181b13d4cc41178b67c6ea9df6471ef8432",
+      "summary": "Reviewed scripts/policy.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.969Z"
+    },
+    {
+      "path": "scripts/report.py",
+      "sha256": "92ff6df7ecdda1811cba8c16a1447093365f208b9cbdeeadcf2a39cd58c821b9",
+      "summary": "Reviewed scripts/report.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.969Z"
+    },
+    {
+      "path": "scripts/share.py",
+      "sha256": "6be0109033955e2adab1f721ac2353f23d1b878b3b23b7bd81359153ffbe5aaa",
+      "summary": "Reviewed scripts/share.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.970Z"
+    },
+    {
+      "path": "scripts/store.py",
+      "sha256": "64af3d9c7d1097f7c6c50d98ec1aaab79bdfd5294433b478a46b01391f5a7332",
+      "summary": "Reviewed scripts/store.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.970Z"
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "ce5a8ef9697162214de9751bb8eeb27412e12138e2645603b6d19885efe3bd9d",
+      "summary": "Reviewed SKILL.md as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/README.md",
+        "docs/documenter/coverage.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
+        "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.966Z"
+    },
+    {
+      "path": "tests/test_benchmark.py",
+      "sha256": "b4bcc39d05216f3f67cade62ce4194e3b2158692f9416dcfa4405b7b42a678ce",
+      "summary": "Reviewed tests/test_benchmark.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/10-testing.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.970Z"
+    },
+    {
+      "path": "tests/test_build.py",
+      "sha256": "41f1c1899c9106edab54ad06358ffe4a27e4e661e70c0cf789e684e3b0403b87",
+      "summary": "Reviewed tests/test_build.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/10-testing.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.970Z"
+    },
+    {
+      "path": "tests/test_cachectl.py",
+      "sha256": "27284184ac153959c2eceffb854f9482e1430bb3acee58e31010f8faa909acde",
+      "summary": "Reviewed tests/test_cachectl.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/10-testing.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.970Z"
+    },
+    {
+      "path": "tests/test_config.py",
+      "sha256": "8e60e6707a988bb20d9361259826bc211ccbcd46545ef2d86b41752e203a65c8",
+      "summary": "Reviewed tests/test_config.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/10-testing.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.970Z"
+    },
+    {
+      "path": "tests/test_correctness.py",
+      "sha256": "3c1b7d912e7ded7667bee106bcf4efe8a93ce4fbfce33d379027d22b771b68e5",
+      "summary": "Reviewed tests/test_correctness.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/10-testing.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.970Z"
+    },
+    {
+      "path": "tests/test_dashboard.py",
+      "sha256": "855f1a96ba01d03d449e674020315afde7c0c62e597d49714b790748feb04e35",
+      "summary": "Reviewed tests/test_dashboard.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/10-testing.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.970Z"
+    },
+    {
+      "path": "tests/test_documenter.py",
+      "sha256": "be387bb4995a35cf7745ae58181f2a2bf73ec8d4a243e3f50b65336016465803",
+      "summary": "Reviewed tests/test_documenter.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/10-testing.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.970Z"
+    },
+    {
+      "path": "tests/test_fingerprint.py",
+      "sha256": "6195db008fa5e23ba9f65fc34df9f286f6440caef1914ce4d20aa76455c3cfd5",
+      "summary": "Reviewed tests/test_fingerprint.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/10-testing.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
+    },
+    {
+      "path": "tests/test_graph.py",
+      "sha256": "5a247a0269a8520f573d049437ee69ea66b32233eee8a0bb6585b3b81fbcbc7d",
+      "summary": "Reviewed tests/test_graph.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/10-testing.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
+    },
+    {
+      "path": "tests/test_install.py",
+      "sha256": "8fa8c216879c8f9f11d41eaf59a6b5afae77cc4b0a955e83a7cf356747038c86",
+      "summary": "Reviewed tests/test_install.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/10-testing.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
+    },
+    {
+      "path": "tests/test_memo.py",
+      "sha256": "3d7653c5b4c1607b70b41c56f39abdf6c4f358ef5d566749c3e4be33b0c36e8d",
+      "summary": "Reviewed tests/test_memo.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/10-testing.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
+    },
+    {
+      "path": "tests/test_omp.py",
+      "sha256": "172eb808db6bc09a7972252aede46139e206ed8edd14f18b9339263fe9113000",
+      "summary": "Reviewed tests/test_omp.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/10-testing.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
+    },
+    {
+      "path": "tests/test_policy.py",
+      "sha256": "0ea20e6fdb5c942a2e7a32a969f7be2e72eae4dda883508a5892e0797f23a491",
+      "summary": "Reviewed tests/test_policy.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/10-testing.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
+    },
+    {
+      "path": "tests/test_release.py",
+      "sha256": "ecb06b367161ef14c5c536ce9ce241df4cc328aca47783b11785ca4952d00a9e",
+      "summary": "Reviewed tests/test_release.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/10-testing.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
+    },
+    {
+      "path": "tests/test_report.py",
+      "sha256": "6274666ea81877f5b790fdafb022c588396a0c21e3f2c3d9f06c75ba96bd238d",
+      "summary": "Reviewed tests/test_report.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/10-testing.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
+    },
+    {
+      "path": "tests/test_share.py",
+      "sha256": "18c2d9213d1d27f56b4dfe4362f6e54d739352a60088dbd814a2c4b2e6029cb6",
+      "summary": "Reviewed tests/test_share.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/10-testing.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
+    },
+    {
+      "path": "tests/test_store.py",
+      "sha256": "8c06a4e46f331efd6e24428f702a737ac8575e95a785dc14a762207f2262edb1",
+      "summary": "Reviewed tests/test_store.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/10-testing.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
+    },
+    {
+      "path": "tools/build_installer.py",
+      "sha256": "c4f34d61ed197a28862b74c2a7907884cd2767d5ea64bca67b36c273310e7e3a",
+      "summary": "Reviewed tools/build_installer.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
+    },
+    {
+      "path": "tools/documenter.py",
+      "sha256": "0dda5703e3f1b17fd5c9d8f139c808e0d838f25416e99f1bb3b20e5f69f7c2f5",
+      "summary": "Reviewed tools/documenter.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
+    },
+    {
+      "path": "tools/release.py",
+      "sha256": "77ff14563473df985ea4f08193ce28042cbae8d9ebad0cd2a3bd162034ca391a",
+      "summary": "Reviewed tools/release.py as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.971Z"
+    },
+    {
+      "path": "VERSION",
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6",
+      "summary": "Reviewed VERSION as first-party repository material and mapped its current responsibility to the documentation library.",
+      "documents": [
+        "docs/documenter/README.md",
+        "docs/documenter/coverage.md"
+      ],
+      "symbols": [],
+      "documentHashes": {
+        "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
+        "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.966Z"
     }
   ],
   "claims": [
     {
-      "id": "C-CONFIG-001",
-      "text": "Configuration layers resolve in defaults, user, project, and CLI order, with schema version 2 and winning-source tracking.",
-      "status": "supported",
-      "evidence": [
-        {
-          "path": "scripts/config.py",
-          "sha256": "3545cf83af627eec98ebe1f734bef6d4891f447103adde016ea04e7e69ec4e46",
-          "startLine": 14,
-          "endLine": 39
-        }
-      ],
-      "documents": [
-        "docs/documenter/03-configuration.md",
-        "docs/documenter/06-reference.md"
-      ],
-      "documentHashes": {
-        "docs/documenter/03-configuration.md": "67e7c07c6b2b09a37511c65207c9a444834a20cba74f8d1210fba3b9262b9595",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
-    },
-    {
-      "id": "C-CORRECTNESS-001",
-      "text": "Correctness comparison reports missing, extra, and content-changed output files using SHA-256 snapshots.",
-      "status": "supported",
-      "evidence": [
-        {
-          "path": "scripts/correctness.py",
-          "sha256": "e641c0ee6358830ff3b186cb9fc93e08bdba0430e844a69139474adf1c373b73",
-          "startLine": 15,
-          "endLine": 39
-        }
-      ],
-      "documents": [
-        "docs/documenter/05-workflows.md",
-        "docs/documenter/06-reference.md",
-        "docs/documenter/08-security.md"
-      ],
-      "documentHashes": {
-        "docs/documenter/05-workflows.md": "4ffcbe9e20a62aebd93133e1cd52a04e21b87de8886b4e5d80521586e48405cf",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65",
-        "docs/documenter/08-security.md": "eff1d681cb6925ed113a47cb3fad22e7a14ab6ec90e2e036ded0f9bf0f5d5517"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.094Z"
-    },
-    {
-      "id": "C-DETECT-001",
-      "text": "Project detection inspects the specified directory only and reports manifest, lockfile, package-manager, local-state, and wrapper signals.",
-      "status": "supported",
-      "evidence": [
-        {
-          "path": "scripts/cachectl.py",
-          "sha256": "5b3039b055694f070be378df1750e27a4c2df369479a07b4d96fc3c6875bb779",
-          "startLine": 44,
-          "endLine": 75
-        }
-      ],
-      "documents": [
-        "docs/documenter/03-configuration.md",
-        "docs/documenter/05-workflows.md",
-        "docs/documenter/06-reference.md"
-      ],
-      "documentHashes": {
-        "docs/documenter/03-configuration.md": "67e7c07c6b2b09a37511c65207c9a444834a20cba74f8d1210fba3b9262b9595",
-        "docs/documenter/05-workflows.md": "4ffcbe9e20a62aebd93133e1cd52a04e21b87de8886b4e5d80521586e48405cf",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
-    },
-    {
-      "id": "C-DOC-001",
-      "text": "The generated reference tool inventories scripts, tests, and dashboard files and refuses to replace an existing output directory without --replace.",
-      "status": "supported",
-      "evidence": [
-        {
-          "path": "tools/documenter.py",
-          "sha256": "0dda5703e3f1b17fd5c9d8f139c808e0d838f25416e99f1bb3b20e5f69f7c2f5",
-          "startLine": 11,
-          "endLine": 71
-        }
-      ],
-      "documents": [
-        "docs/documenter/06-reference.md",
-        "docs/documenter/10-testing.md"
-      ],
-      "documentHashes": {
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65",
-        "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.094Z"
-    },
-    {
       "id": "C-FILE-AGENTS-MD",
-      "text": "`AGENTS.md` establishes current repository metadata, instructions, release information, or boundary policy as applicable.",
+      "text": "`AGENTS.md` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -1555,67 +976,19 @@
         }
       ],
       "documents": [
-        "docs/documenter/02-setup.md",
-        "docs/documenter/11-contributing.md"
-      ],
-      "documentHashes": {
-        "docs/documenter/02-setup.md": "bc17522d8dfbe0e66042715eb34dd619c1183960156d6428c09da20f04e33a8b",
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.095Z"
-    },
-    {
-      "id": "C-FILE-CHANGELOG-MD",
-      "text": "`CHANGELOG.md` establishes current repository metadata, instructions, release information, or boundary policy as applicable.",
-      "status": "supported",
-      "evidence": [
-        {
-          "path": "CHANGELOG.md",
-          "sha256": "32f03206db351c6b86543113727487734ea19b1ff1c8068aabeb2b8ea1e46ef0",
-          "startLine": 1,
-          "endLine": 13
-        }
-      ],
-      "documents": [
-        "docs/documenter/README.md",
-        "docs/documenter/evidence.md",
-        "docs/documenter/decisions.md"
-      ],
-      "documentHashes": {
-        "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
-        "docs/documenter/evidence.md": "817d108b7ee9c0b8adfe48d4ba21252ff5dde0710fc3fbc434424b346044cdcb",
-        "docs/documenter/decisions.md": "2243055d39a1dcc9be0fd3697336833d84d355a9fc63a509e6e0cf5fb8a213a3"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.095Z"
-    },
-    {
-      "id": "C-FILE-CODEGRAPH-GITIGNORE",
-      "text": "`.codegraph/.gitignore` establishes current repository metadata, instructions, release information, or boundary policy as applicable.",
-      "status": "supported",
-      "evidence": [
-        {
-          "path": ".codegraph/.gitignore",
-          "sha256": "47c0dacebca9f56c9020b68584470dfc51f07650a3719904e98f4b447a5dd003",
-          "startLine": 1,
-          "endLine": 5
-        }
-      ],
-      "documents": [
         "docs/documenter/README.md",
         "docs/documenter/coverage.md"
       ],
       "documentHashes": {
         "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
+        "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.095Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.972Z"
     },
     {
       "id": "C-FILE-DASHBOARD-INDEX-HTML",
-      "text": "`dashboard/index.html` implements or presents an Embercache helper surface reviewed in the current reference library.",
+      "text": "`dashboard/index.html` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -1626,19 +999,19 @@
         }
       ],
       "documents": [
-        "docs/documenter/README.md",
-        "docs/documenter/coverage.md"
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
       ],
       "documentHashes": {
-        "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.096Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.973Z"
     },
     {
       "id": "C-FILE-DOCUMENTER",
-      "text": "`documenter` establishes current repository metadata, instructions, release information, or boundary policy as applicable.",
+      "text": "`documenter` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -1654,14 +1027,14 @@
       ],
       "documentHashes": {
         "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
+        "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.096Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.973Z"
     },
     {
       "id": "C-FILE-GITHUB-WORKFLOWS-TEST-YML",
-      "text": "`.github/workflows/test.yml` declares repository automation and its configured checks.",
+      "text": "`.github/workflows/test.yml` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -1677,14 +1050,14 @@
       ],
       "documentHashes": {
         "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
+        "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.095Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.972Z"
     },
     {
       "id": "C-FILE-GITIGNORE",
-      "text": "`.gitignore` establishes current repository metadata, instructions, release information, or boundary policy as applicable.",
+      "text": "`.gitignore` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -1700,14 +1073,37 @@
       ],
       "documentHashes": {
         "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
+        "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.095Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.972Z"
+    },
+    {
+      "id": "C-FILE-INSTALL-PY",
+      "text": "`install.py` is first-party repository material reviewed and mapped to the current documentation library.",
+      "status": "supported",
+      "evidence": [
+        {
+          "path": "install.py",
+          "sha256": "4ee6f0a2645477a84980a8b338ce10d7819a8b0085456d515a3ca7e4b993f748",
+          "startLine": 1,
+          "endLine": 345
+        }
+      ],
+      "documents": [
+        "docs/documenter/README.md",
+        "docs/documenter/coverage.md"
+      ],
+      "documentHashes": {
+        "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
+        "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.973Z"
     },
     {
       "id": "C-FILE-LICENSE",
-      "text": "`LICENSE` establishes current repository metadata, instructions, release information, or boundary policy as applicable.",
+      "text": "`LICENSE` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -1718,111 +1114,42 @@
         }
       ],
       "documents": [
-        "docs/documenter/12-glossary.md",
+        "docs/documenter/README.md",
         "docs/documenter/coverage.md"
       ],
       "documentHashes": {
-        "docs/documenter/12-glossary.md": "e97c7d27267d7790935c690a11ecc6793692c1c09645cd8585726b6763ea26cc",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
+        "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
+        "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.095Z"
-    },
-    {
-      "id": "C-FILE-OMP-AGENT-HANDOFF-MD",
-      "text": "`omp/AGENT-HANDOFF.md` contains contributor or OMP workflow material for the repository.",
-      "status": "supported",
-      "evidence": [
-        {
-          "path": "omp/AGENT-HANDOFF.md",
-          "sha256": "e2c9665272d00468450c68d1a5d42dd848129c3239acd248cead5a5b0321bbf6",
-          "startLine": 1,
-          "endLine": 29
-        }
-      ],
-      "documents": [
-        "docs/documenter/11-contributing.md",
-        "docs/documenter/coverage.md"
-      ],
-      "documentHashes": {
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.096Z"
-    },
-    {
-      "id": "C-FILE-OMP-PROMPTS-MD",
-      "text": "`omp/PROMPTS.md` contains contributor or OMP workflow material for the repository.",
-      "status": "supported",
-      "evidence": [
-        {
-          "path": "omp/PROMPTS.md",
-          "sha256": "dd6e243b3a1dce8b49e88739ac533b99d15eada0c64358e67432375f9434e08c",
-          "startLine": 1,
-          "endLine": 25
-        }
-      ],
-      "documents": [
-        "docs/documenter/11-contributing.md",
-        "docs/documenter/coverage.md"
-      ],
-      "documentHashes": {
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.096Z"
-    },
-    {
-      "id": "C-FILE-OMP-TASKS-MD",
-      "text": "`omp/TASKS.md` contains contributor or OMP workflow material for the repository.",
-      "status": "supported",
-      "evidence": [
-        {
-          "path": "omp/TASKS.md",
-          "sha256": "544b36a3a33a00b7bedf3c75315f25acaabeae16112a1d48a66f2236fe02ca4b",
-          "startLine": 1,
-          "endLine": 64
-        }
-      ],
-      "documents": [
-        "docs/documenter/11-contributing.md",
-        "docs/documenter/coverage.md"
-      ],
-      "documentHashes": {
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.096Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.972Z"
     },
     {
       "id": "C-FILE-README-MD",
-      "text": "`README.md` establishes current repository metadata, instructions, release information, or boundary policy as applicable.",
+      "text": "`README.md` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
           "path": "README.md",
-          "sha256": "a893ab216eecad60d90327cb9080cde5f9e9aaeb841d15e982e8e747c9e20e85",
+          "sha256": "b337a6933b933a3d4a3c231b690927cf5c3c15bdb54995a3ca1ecdbc93efad83",
           "startLine": 1,
-          "endLine": 33
+          "endLine": 128
         }
       ],
       "documents": [
         "docs/documenter/README.md",
-        "docs/documenter/01-overview.md"
+        "docs/documenter/coverage.md"
       ],
       "documentHashes": {
         "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
-        "docs/documenter/01-overview.md": "3a5c921958a5fc6507f10d36862febaa55910ae2e585139c0884874e06a0bbcb"
+        "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.095Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.972Z"
     },
     {
       "id": "C-FILE-REFERENCES-AGENT-CACHES-MD",
-      "text": "`references/agent-caches.md` contains the portable Embercache reference guidance for the topic named by the file.",
+      "text": "`references/agent-caches.md` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -1833,19 +1160,19 @@
         }
       ],
       "documents": [
-        "docs/documenter/11-contributing.md",
-        "docs/documenter/coverage.md"
+        "docs/documenter/01-overview.md",
+        "docs/documenter/11-contributing.md"
       ],
       "documentHashes": {
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
+        "docs/documenter/01-overview.md": "3a5c921958a5fc6507f10d36862febaa55910ae2e585139c0884874e06a0bbcb",
+        "docs/documenter/11-contributing.md": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.096Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.973Z"
     },
     {
       "id": "C-FILE-REFERENCES-BUILD-CACHES-MD",
-      "text": "`references/build-caches.md` contains the portable Embercache reference guidance for the topic named by the file.",
+      "text": "`references/build-caches.md` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -1856,19 +1183,19 @@
         }
       ],
       "documents": [
-        "docs/documenter/11-contributing.md",
-        "docs/documenter/coverage.md"
+        "docs/documenter/01-overview.md",
+        "docs/documenter/11-contributing.md"
       ],
       "documentHashes": {
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
+        "docs/documenter/01-overview.md": "3a5c921958a5fc6507f10d36862febaa55910ae2e585139c0884874e06a0bbcb",
+        "docs/documenter/11-contributing.md": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.096Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.973Z"
     },
     {
       "id": "C-FILE-REFERENCES-EXTRA-CACHES-MD",
-      "text": "`references/extra-caches.md` contains the portable Embercache reference guidance for the topic named by the file.",
+      "text": "`references/extra-caches.md` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -1879,19 +1206,19 @@
         }
       ],
       "documents": [
-        "docs/documenter/11-contributing.md",
-        "docs/documenter/coverage.md"
+        "docs/documenter/01-overview.md",
+        "docs/documenter/11-contributing.md"
       ],
       "documentHashes": {
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
+        "docs/documenter/01-overview.md": "3a5c921958a5fc6507f10d36862febaa55910ae2e585139c0884874e06a0bbcb",
+        "docs/documenter/11-contributing.md": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.096Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.974Z"
     },
     {
       "id": "C-FILE-REFERENCES-INSTALL-TOOLING-MD",
-      "text": "`references/install-tooling.md` contains the portable Embercache reference guidance for the topic named by the file.",
+      "text": "`references/install-tooling.md` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -1902,19 +1229,19 @@
         }
       ],
       "documents": [
-        "docs/documenter/11-contributing.md",
-        "docs/documenter/coverage.md"
+        "docs/documenter/01-overview.md",
+        "docs/documenter/11-contributing.md"
       ],
       "documentHashes": {
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
+        "docs/documenter/01-overview.md": "3a5c921958a5fc6507f10d36862febaa55910ae2e585139c0884874e06a0bbcb",
+        "docs/documenter/11-contributing.md": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.096Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.974Z"
     },
     {
       "id": "C-FILE-REFERENCES-PACKAGE-CACHES-MD",
-      "text": "`references/package-caches.md` contains the portable Embercache reference guidance for the topic named by the file.",
+      "text": "`references/package-caches.md` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -1925,19 +1252,19 @@
         }
       ],
       "documents": [
-        "docs/documenter/11-contributing.md",
-        "docs/documenter/coverage.md"
+        "docs/documenter/01-overview.md",
+        "docs/documenter/11-contributing.md"
       ],
       "documentHashes": {
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
+        "docs/documenter/01-overview.md": "3a5c921958a5fc6507f10d36862febaa55910ae2e585139c0884874e06a0bbcb",
+        "docs/documenter/11-contributing.md": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.096Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.974Z"
     },
     {
       "id": "C-FILE-REFERENCES-TASK-CACHES-MD",
-      "text": "`references/task-caches.md` contains the portable Embercache reference guidance for the topic named by the file.",
+      "text": "`references/task-caches.md` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -1948,19 +1275,19 @@
         }
       ],
       "documents": [
-        "docs/documenter/11-contributing.md",
-        "docs/documenter/coverage.md"
+        "docs/documenter/01-overview.md",
+        "docs/documenter/11-contributing.md"
       ],
       "documentHashes": {
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
+        "docs/documenter/01-overview.md": "3a5c921958a5fc6507f10d36862febaa55910ae2e585139c0884874e06a0bbcb",
+        "docs/documenter/11-contributing.md": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.096Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.974Z"
     },
     {
       "id": "C-FILE-SCRIPTS-BENCHMARK-PY",
-      "text": "`scripts/benchmark.py` implements or presents an Embercache helper surface reviewed in the current reference library.",
+      "text": "`scripts/benchmark.py` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -1971,19 +1298,88 @@
         }
       ],
       "documents": [
-        "docs/documenter/README.md",
-        "docs/documenter/coverage.md"
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
       ],
       "documentHashes": {
-        "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.096Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.974Z"
+    },
+    {
+      "id": "C-FILE-SCRIPTS-CACHECTL-PY",
+      "text": "`scripts/cachectl.py` is first-party repository material reviewed and mapped to the current documentation library.",
+      "status": "supported",
+      "evidence": [
+        {
+          "path": "scripts/cachectl.py",
+          "sha256": "5b3039b055694f070be378df1750e27a4c2df369479a07b4d96fc3c6875bb779",
+          "startLine": 1,
+          "endLine": 178
+        }
+      ],
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.974Z"
+    },
+    {
+      "id": "C-FILE-SCRIPTS-CONFIG-PY",
+      "text": "`scripts/config.py` is first-party repository material reviewed and mapped to the current documentation library.",
+      "status": "supported",
+      "evidence": [
+        {
+          "path": "scripts/config.py",
+          "sha256": "3545cf83af627eec98ebe1f734bef6d4891f447103adde016ea04e7e69ec4e46",
+          "startLine": 1,
+          "endLine": 56
+        }
+      ],
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.974Z"
+    },
+    {
+      "id": "C-FILE-SCRIPTS-CORRECTNESS-PY",
+      "text": "`scripts/correctness.py` is first-party repository material reviewed and mapped to the current documentation library.",
+      "status": "supported",
+      "evidence": [
+        {
+          "path": "scripts/correctness.py",
+          "sha256": "e641c0ee6358830ff3b186cb9fc93e08bdba0430e844a69139474adf1c373b73",
+          "startLine": 1,
+          "endLine": 57
+        }
+      ],
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.974Z"
     },
     {
       "id": "C-FILE-SCRIPTS-DASHBOARD-PY",
-      "text": "`scripts/dashboard.py` implements or presents an Embercache helper surface reviewed in the current reference library.",
+      "text": "`scripts/dashboard.py` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -1994,42 +1390,203 @@
         }
       ],
       "documents": [
-        "docs/documenter/README.md",
-        "docs/documenter/coverage.md"
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
       ],
       "documentHashes": {
-        "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.097Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.975Z"
     },
     {
-      "id": "C-FILE-SHA256SUMS",
-      "text": "`SHA256SUMS` establishes current repository metadata, instructions, release information, or boundary policy as applicable.",
+      "id": "C-FILE-SCRIPTS-FINGERPRINT-PY",
+      "text": "`scripts/fingerprint.py` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
-          "path": "SHA256SUMS",
-          "sha256": "b65e5c592bd8bcadefe744eaaad0d531fd2c273b128346ceb2a6b1d5dea09d0e",
+          "path": "scripts/fingerprint.py",
+          "sha256": "65ef82ec6007b06a05da8170355471985bb5f9ebdd2a7c4c55c4200b47da95ad",
           "startLine": 1,
-          "endLine": 22
+          "endLine": 116
         }
       ],
       "documents": [
-        "docs/documenter/README.md",
-        "docs/documenter/coverage.md"
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
       ],
       "documentHashes": {
-        "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.095Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.975Z"
+    },
+    {
+      "id": "C-FILE-SCRIPTS-GRAPH-PY",
+      "text": "`scripts/graph.py` is first-party repository material reviewed and mapped to the current documentation library.",
+      "status": "supported",
+      "evidence": [
+        {
+          "path": "scripts/graph.py",
+          "sha256": "cfa2ec159bd75207759609a71807426640fe8274630b1a83fecdea0791e3252d",
+          "startLine": 1,
+          "endLine": 98
+        }
+      ],
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.975Z"
+    },
+    {
+      "id": "C-FILE-SCRIPTS-MEMO-PY",
+      "text": "`scripts/memo.py` is first-party repository material reviewed and mapped to the current documentation library.",
+      "status": "supported",
+      "evidence": [
+        {
+          "path": "scripts/memo.py",
+          "sha256": "ba74cf69a22b0ba13df37b5276aa8664a3dc84f9ef82302a8871fe5084fc305c",
+          "startLine": 1,
+          "endLine": 118
+        }
+      ],
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.975Z"
+    },
+    {
+      "id": "C-FILE-SCRIPTS-OMP-PY",
+      "text": "`scripts/omp.py` is first-party repository material reviewed and mapped to the current documentation library.",
+      "status": "supported",
+      "evidence": [
+        {
+          "path": "scripts/omp.py",
+          "sha256": "73d32a9074a1fa3fbf851eeab69ef2b6415ce7638657b789e572b09938bef265",
+          "startLine": 1,
+          "endLine": 73
+        }
+      ],
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.975Z"
+    },
+    {
+      "id": "C-FILE-SCRIPTS-POLICY-PY",
+      "text": "`scripts/policy.py` is first-party repository material reviewed and mapped to the current documentation library.",
+      "status": "supported",
+      "evidence": [
+        {
+          "path": "scripts/policy.py",
+          "sha256": "2183103a6c38464fb543ec9e07199181b13d4cc41178b67c6ea9df6471ef8432",
+          "startLine": 1,
+          "endLine": 47
+        }
+      ],
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.975Z"
+    },
+    {
+      "id": "C-FILE-SCRIPTS-REPORT-PY",
+      "text": "`scripts/report.py` is first-party repository material reviewed and mapped to the current documentation library.",
+      "status": "supported",
+      "evidence": [
+        {
+          "path": "scripts/report.py",
+          "sha256": "92ff6df7ecdda1811cba8c16a1447093365f208b9cbdeeadcf2a39cd58c821b9",
+          "startLine": 1,
+          "endLine": 71
+        }
+      ],
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.975Z"
+    },
+    {
+      "id": "C-FILE-SCRIPTS-SHARE-PY",
+      "text": "`scripts/share.py` is first-party repository material reviewed and mapped to the current documentation library.",
+      "status": "supported",
+      "evidence": [
+        {
+          "path": "scripts/share.py",
+          "sha256": "6be0109033955e2adab1f721ac2353f23d1b878b3b23b7bd81359153ffbe5aaa",
+          "startLine": 1,
+          "endLine": 122
+        }
+      ],
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.975Z"
+    },
+    {
+      "id": "C-FILE-SCRIPTS-STORE-PY",
+      "text": "`scripts/store.py` is first-party repository material reviewed and mapped to the current documentation library.",
+      "status": "supported",
+      "evidence": [
+        {
+          "path": "scripts/store.py",
+          "sha256": "64af3d9c7d1097f7c6c50d98ec1aaab79bdfd5294433b478a46b01391f5a7332",
+          "startLine": 1,
+          "endLine": 166
+        }
+      ],
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.975Z"
     },
     {
       "id": "C-FILE-SKILL-MD",
-      "text": "`SKILL.md` establishes current repository metadata, instructions, release information, or boundary policy as applicable.",
+      "text": "`SKILL.md` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -2040,67 +1597,19 @@
         }
       ],
       "documents": [
-        "docs/documenter/01-overview.md",
-        "docs/documenter/02-setup.md",
-        "docs/documenter/11-contributing.md"
-      ],
-      "documentHashes": {
-        "docs/documenter/01-overview.md": "3a5c921958a5fc6507f10d36862febaa55910ae2e585139c0884874e06a0bbcb",
-        "docs/documenter/02-setup.md": "bc17522d8dfbe0e66042715eb34dd619c1183960156d6428c09da20f04e33a8b",
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.095Z"
-    },
-    {
-      "id": "C-FILE-TEMPLATES-ADR-MD",
-      "text": "`templates/ADR.md` contains contributor or OMP workflow material for the repository.",
-      "status": "supported",
-      "evidence": [
-        {
-          "path": "templates/ADR.md",
-          "sha256": "e65c9a08ccc6d74eb194b5c53c108829b6a6dbc2b13a701ed8c6892a563d60a8",
-          "startLine": 1,
-          "endLine": 17
-        }
-      ],
-      "documents": [
-        "docs/documenter/11-contributing.md",
+        "docs/documenter/README.md",
         "docs/documenter/coverage.md"
       ],
       "documentHashes": {
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
+        "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
+        "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.097Z"
-    },
-    {
-      "id": "C-FILE-TEMPLATES-ISSUE-MD",
-      "text": "`templates/ISSUE.md` contains contributor or OMP workflow material for the repository.",
-      "status": "supported",
-      "evidence": [
-        {
-          "path": "templates/ISSUE.md",
-          "sha256": "0587ee156ea9bc76eb47c113ec40f67f0c139e7d7e5becfc274542372ac7d507",
-          "startLine": 1,
-          "endLine": 22
-        }
-      ],
-      "documents": [
-        "docs/documenter/11-contributing.md",
-        "docs/documenter/coverage.md"
-      ],
-      "documentHashes": {
-        "docs/documenter/11-contributing.md": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
-        "docs/documenter/coverage.md": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.097Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.973Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-BENCHMARK-PY",
-      "text": "`tests/test_benchmark.py` contains repository test definitions for the behavior named by its module and records intended assertions for that surface.",
+      "text": "`tests/test_benchmark.py` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -2116,12 +1625,12 @@
       "documentHashes": {
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.097Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.976Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-BUILD-PY",
-      "text": "`tests/test_build.py` contains repository test definitions for the behavior named by its module and records intended assertions for that surface.",
+      "text": "`tests/test_build.py` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -2137,12 +1646,12 @@
       "documentHashes": {
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.097Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.976Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-CACHECTL-PY",
-      "text": "`tests/test_cachectl.py` contains repository test definitions for the behavior named by its module and records intended assertions for that surface.",
+      "text": "`tests/test_cachectl.py` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -2158,12 +1667,12 @@
       "documentHashes": {
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.097Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.976Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-CONFIG-PY",
-      "text": "`tests/test_config.py` contains repository test definitions for the behavior named by its module and records intended assertions for that surface.",
+      "text": "`tests/test_config.py` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -2179,12 +1688,12 @@
       "documentHashes": {
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.097Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.976Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-CORRECTNESS-PY",
-      "text": "`tests/test_correctness.py` contains repository test definitions for the behavior named by its module and records intended assertions for that surface.",
+      "text": "`tests/test_correctness.py` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -2200,12 +1709,12 @@
       "documentHashes": {
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.097Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.976Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-DASHBOARD-PY",
-      "text": "`tests/test_dashboard.py` contains repository test definitions for the behavior named by its module and records intended assertions for that surface.",
+      "text": "`tests/test_dashboard.py` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -2221,12 +1730,12 @@
       "documentHashes": {
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.097Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.976Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-DOCUMENTER-PY",
-      "text": "`tests/test_documenter.py` contains repository test definitions for the behavior named by its module and records intended assertions for that surface.",
+      "text": "`tests/test_documenter.py` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -2242,12 +1751,12 @@
       "documentHashes": {
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.097Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.976Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-FINGERPRINT-PY",
-      "text": "`tests/test_fingerprint.py` contains repository test definitions for the behavior named by its module and records intended assertions for that surface.",
+      "text": "`tests/test_fingerprint.py` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -2263,12 +1772,12 @@
       "documentHashes": {
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.097Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.976Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-GRAPH-PY",
-      "text": "`tests/test_graph.py` contains repository test definitions for the behavior named by its module and records intended assertions for that surface.",
+      "text": "`tests/test_graph.py` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -2284,12 +1793,12 @@
       "documentHashes": {
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.097Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.976Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-INSTALL-PY",
-      "text": "`tests/test_install.py` contains repository test definitions for the behavior named by its module and records intended assertions for that surface.",
+      "text": "`tests/test_install.py` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -2305,12 +1814,12 @@
       "documentHashes": {
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.097Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.976Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-MEMO-PY",
-      "text": "`tests/test_memo.py` contains repository test definitions for the behavior named by its module and records intended assertions for that surface.",
+      "text": "`tests/test_memo.py` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -2326,12 +1835,12 @@
       "documentHashes": {
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.097Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.976Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-OMP-PY",
-      "text": "`tests/test_omp.py` contains repository test definitions for the behavior named by its module and records intended assertions for that surface.",
+      "text": "`tests/test_omp.py` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -2347,12 +1856,12 @@
       "documentHashes": {
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.097Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.976Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-POLICY-PY",
-      "text": "`tests/test_policy.py` contains repository test definitions for the behavior named by its module and records intended assertions for that surface.",
+      "text": "`tests/test_policy.py` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -2368,12 +1877,12 @@
       "documentHashes": {
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.097Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.976Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-RELEASE-PY",
-      "text": "`tests/test_release.py` contains repository test definitions for the behavior named by its module and records intended assertions for that surface.",
+      "text": "`tests/test_release.py` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -2389,12 +1898,12 @@
       "documentHashes": {
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.097Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.976Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-REPORT-PY",
-      "text": "`tests/test_report.py` contains repository test definitions for the behavior named by its module and records intended assertions for that surface.",
+      "text": "`tests/test_report.py` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -2410,12 +1919,12 @@
       "documentHashes": {
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.097Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.976Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-SHARE-PY",
-      "text": "`tests/test_share.py` contains repository test definitions for the behavior named by its module and records intended assertions for that surface.",
+      "text": "`tests/test_share.py` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -2431,12 +1940,12 @@
       "documentHashes": {
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.097Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.977Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-STORE-PY",
-      "text": "`tests/test_store.py` contains repository test definitions for the behavior named by its module and records intended assertions for that surface.",
+      "text": "`tests/test_store.py` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -2452,12 +1961,12 @@
       "documentHashes": {
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.097Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.977Z"
     },
     {
       "id": "C-FILE-TOOLS-BUILD-INSTALLER-PY",
-      "text": "`tools/build_installer.py` implements or presents an Embercache helper surface reviewed in the current reference library.",
+      "text": "`tools/build_installer.py` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -2468,21 +1977,65 @@
         }
       ],
       "documents": [
-        "docs/documenter/02-setup.md",
-        "docs/documenter/07-operations.md",
+        "docs/documenter/04-architecture.md",
         "docs/documenter/06-reference.md"
       ],
       "documentHashes": {
-        "docs/documenter/02-setup.md": "bc17522d8dfbe0e66042715eb34dd619c1183960156d6428c09da20f04e33a8b",
-        "docs/documenter/07-operations.md": "459dffe6cbc29d9b1bc513b85c7508cec42e438de10973afa988b1e13d177dc2",
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.098Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.977Z"
+    },
+    {
+      "id": "C-FILE-TOOLS-DOCUMENTER-PY",
+      "text": "`tools/documenter.py` is first-party repository material reviewed and mapped to the current documentation library.",
+      "status": "supported",
+      "evidence": [
+        {
+          "path": "tools/documenter.py",
+          "sha256": "0dda5703e3f1b17fd5c9d8f139c808e0d838f25416e99f1bb3b20e5f69f7c2f5",
+          "startLine": 1,
+          "endLine": 89
+        }
+      ],
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.977Z"
+    },
+    {
+      "id": "C-FILE-TOOLS-RELEASE-PY",
+      "text": "`tools/release.py` is first-party repository material reviewed and mapped to the current documentation library.",
+      "status": "supported",
+      "evidence": [
+        {
+          "path": "tools/release.py",
+          "sha256": "77ff14563473df985ea4f08193ce28042cbae8d9ebad0cd2a3bd162034ca391a",
+          "startLine": 1,
+          "endLine": 69
+        }
+      ],
+      "documents": [
+        "docs/documenter/04-architecture.md",
+        "docs/documenter/06-reference.md"
+      ],
+      "documentHashes": {
+        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
+      },
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.977Z"
     },
     {
       "id": "C-FILE-VERSION",
-      "text": "`VERSION` establishes current repository metadata, instructions, release information, or boundary policy as applicable.",
+      "text": "`VERSION` is first-party repository material reviewed and mapped to the current documentation library.",
       "status": "supported",
       "evidence": [
         {
@@ -2493,290 +2046,15 @@
         }
       ],
       "documents": [
-        "docs/documenter/01-overview.md",
-        "docs/documenter/07-operations.md"
+        "docs/documenter/README.md",
+        "docs/documenter/coverage.md"
       ],
       "documentHashes": {
-        "docs/documenter/01-overview.md": "3a5c921958a5fc6507f10d36862febaa55910ae2e585139c0884874e06a0bbcb",
-        "docs/documenter/07-operations.md": "459dffe6cbc29d9b1bc513b85c7508cec42e438de10973afa988b1e13d177dc2"
+        "docs/documenter/README.md": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
+        "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.096Z"
-    },
-    {
-      "id": "C-FINGERPRINT-001",
-      "text": "Fingerprints exclude known secret paths and selected generated directories while including file, environment, toolchain, platform, and executable-state inputs.",
-      "status": "supported",
-      "evidence": [
-        {
-          "path": "scripts/fingerprint.py",
-          "sha256": "65ef82ec6007b06a05da8170355471985bb5f9ebdd2a7c4c55c4200b47da95ad",
-          "startLine": 24,
-          "endLine": 67
-        }
-      ],
-      "documents": [
-        "docs/documenter/04-architecture.md",
-        "docs/documenter/05-workflows.md",
-        "docs/documenter/06-reference.md",
-        "docs/documenter/08-security.md"
-      ],
-      "documentHashes": {
-        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
-        "docs/documenter/05-workflows.md": "4ffcbe9e20a62aebd93133e1cd52a04e21b87de8886b4e5d80521586e48405cf",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65",
-        "docs/documenter/08-security.md": "eff1d681cb6925ed113a47cb3fad22e7a14ab6ec90e2e036ded0f9bf0f5d5517"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.094Z"
-    },
-    {
-      "id": "C-GRAPH-001",
-      "text": "The dependency graph resolves local Python imports within the project root and appends root-level lockfiles.",
-      "status": "supported",
-      "evidence": [
-        {
-          "path": "scripts/graph.py",
-          "sha256": "cfa2ec159bd75207759609a71807426640fe8274630b1a83fecdea0791e3252d",
-          "startLine": 14,
-          "endLine": 80
-        }
-      ],
-      "documents": [
-        "docs/documenter/04-architecture.md",
-        "docs/documenter/06-reference.md"
-      ],
-      "documentHashes": {
-        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.094Z"
-    },
-    {
-      "id": "C-INSTALL-001",
-      "text": "The installer refuses edited managed state before changing the target and uses a backup plus staged replacement for install and rollback.",
-      "status": "supported",
-      "evidence": [
-        {
-          "path": "install.py",
-          "sha256": "4ee6f0a2645477a84980a8b338ce10d7819a8b0085456d515a3ca7e4b993f748",
-          "startLine": 236,
-          "endLine": 325
-        }
-      ],
-      "documents": [
-        "docs/documenter/02-setup.md",
-        "docs/documenter/07-operations.md",
-        "docs/documenter/08-security.md",
-        "docs/documenter/06-reference.md"
-      ],
-      "documentHashes": {
-        "docs/documenter/02-setup.md": "bc17522d8dfbe0e66042715eb34dd619c1183960156d6428c09da20f04e33a8b",
-        "docs/documenter/07-operations.md": "459dffe6cbc29d9b1bc513b85c7508cec42e438de10973afa988b1e13d177dc2",
-        "docs/documenter/08-security.md": "eff1d681cb6925ed113a47cb3fad22e7a14ab6ec90e2e036ded0f9bf0f5d5517",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
-    },
-    {
-      "id": "C-MEMO-001",
-      "text": "Memoization requires explicit read-only authorization and persists successful command results with provenance and output hashes.",
-      "status": "supported",
-      "evidence": [
-        {
-          "path": "scripts/memo.py",
-          "sha256": "ba74cf69a22b0ba13df37b5276aa8664a3dc84f9ef82302a8871fe5084fc305c",
-          "startLine": 56,
-          "endLine": 96
-        }
-      ],
-      "documents": [
-        "docs/documenter/04-architecture.md",
-        "docs/documenter/05-workflows.md",
-        "docs/documenter/06-reference.md",
-        "docs/documenter/08-security.md"
-      ],
-      "documentHashes": {
-        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
-        "docs/documenter/05-workflows.md": "4ffcbe9e20a62aebd93133e1cd52a04e21b87de8886b4e5d80521586e48405cf",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65",
-        "docs/documenter/08-security.md": "eff1d681cb6925ed113a47cb3fad22e7a14ab6ec90e2e036ded0f9bf0f5d5517"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.094Z"
-    },
-    {
-      "id": "C-OMP-001",
-      "text": "OMP discovery reads one explicit agent directory and reports managed state and rule-marker presence without scanning unrelated configuration.",
-      "status": "supported",
-      "evidence": [
-        {
-          "path": "scripts/omp.py",
-          "sha256": "73d32a9074a1fa3fbf851eeab69ef2b6415ce7638657b789e572b09938bef265",
-          "startLine": 23,
-          "endLine": 56
-        }
-      ],
-      "documents": [
-        "docs/documenter/06-reference.md",
-        "docs/documenter/07-operations.md"
-      ],
-      "documentHashes": {
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65",
-        "docs/documenter/07-operations.md": "459dffe6cbc29d9b1bc513b85c7508cec42e438de10973afa988b1e13d177dc2"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.095Z"
-    },
-    {
-      "id": "C-POLICY-001",
-      "text": "Adaptive policy is selected only when explicitly enabled, all required measurements are finite and nonnegative, and measured net benefit is positive.",
-      "status": "supported",
-      "evidence": [
-        {
-          "path": "scripts/policy.py",
-          "sha256": "2183103a6c38464fb543ec9e07199181b13d4cc41178b67c6ea9df6471ef8432",
-          "startLine": 15,
-          "endLine": 30
-        }
-      ],
-      "documents": [
-        "docs/documenter/03-configuration.md",
-        "docs/documenter/06-reference.md"
-      ],
-      "documentHashes": {
-        "docs/documenter/03-configuration.md": "67e7c07c6b2b09a37511c65207c9a444834a20cba74f8d1210fba3b9262b9595",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.094Z"
-    },
-    {
-      "id": "C-PROBE-001",
-      "text": "Tool probes use existing executables, bounded subprocess calls, and environment settings that disable automatic toolchain downloads.",
-      "status": "supported",
-      "evidence": [
-        {
-          "path": "scripts/cachectl.py",
-          "sha256": "5b3039b055694f070be378df1750e27a4c2df369479a07b4d96fc3c6875bb779",
-          "startLine": 82,
-          "endLine": 148
-        }
-      ],
-      "documents": [
-        "docs/documenter/03-configuration.md",
-        "docs/documenter/05-workflows.md",
-        "docs/documenter/06-reference.md"
-      ],
-      "documentHashes": {
-        "docs/documenter/03-configuration.md": "67e7c07c6b2b09a37511c65207c9a444834a20cba74f8d1210fba3b9262b9595",
-        "docs/documenter/05-workflows.md": "4ffcbe9e20a62aebd93133e1cd52a04e21b87de8886b4e5d80521586e48405cf",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.093Z"
-    },
-    {
-      "id": "C-RELEASE-001",
-      "text": "Release preparation copies version, generated installer, and release status into a new bundle with checksums and a manifest without publishing.",
-      "status": "supported",
-      "evidence": [
-        {
-          "path": "tools/release.py",
-          "sha256": "77ff14563473df985ea4f08193ce28042cbae8d9ebad0cd2a3bd162034ca391a",
-          "startLine": 20,
-          "endLine": 52
-        }
-      ],
-      "documents": [
-        "docs/documenter/07-operations.md",
-        "docs/documenter/06-reference.md"
-      ],
-      "documentHashes": {
-        "docs/documenter/07-operations.md": "459dffe6cbc29d9b1bc513b85c7508cec42e438de10973afa988b1e13d177dc2",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.094Z"
-    },
-    {
-      "id": "C-REPORT-001",
-      "text": "Report rendering escapes serialized local measurement data and presents an explicit no-data status when no numeric medians exist.",
-      "status": "supported",
-      "evidence": [
-        {
-          "path": "scripts/report.py",
-          "sha256": "92ff6df7ecdda1811cba8c16a1447093365f208b9cbdeeadcf2a39cd58c821b9",
-          "startLine": 15,
-          "endLine": 54
-        }
-      ],
-      "documents": [
-        "docs/documenter/04-architecture.md",
-        "docs/documenter/05-workflows.md",
-        "docs/documenter/06-reference.md"
-      ],
-      "documentHashes": {
-        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
-        "docs/documenter/05-workflows.md": "4ffcbe9e20a62aebd93133e1cd52a04e21b87de8886b4e5d80521586e48405cf",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.095Z"
-    },
-    {
-      "id": "C-SHARE-001",
-      "text": "Object sharing requires bearer authentication, loopback binding, digest validation, and a 10 MiB object limit.",
-      "status": "supported",
-      "evidence": [
-        {
-          "path": "scripts/share.py",
-          "sha256": "6be0109033955e2adab1f721ac2353f23d1b878b3b23b7bd81359153ffbe5aaa",
-          "startLine": 19,
-          "endLine": 112
-        }
-      ],
-      "documents": [
-        "docs/documenter/05-workflows.md",
-        "docs/documenter/06-reference.md",
-        "docs/documenter/08-security.md"
-      ],
-      "documentHashes": {
-        "docs/documenter/05-workflows.md": "4ffcbe9e20a62aebd93133e1cd52a04e21b87de8886b4e5d80521586e48405cf",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65",
-        "docs/documenter/08-security.md": "eff1d681cb6925ed113a47cb3fad22e7a14ab6ec90e2e036ded0f9bf0f5d5517"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.094Z"
-    },
-    {
-      "id": "C-STORE-001",
-      "text": "Store writes are locked, atomic, digest-verified, and optionally quota-checked; garbage collection removes unreferenced objects.",
-      "status": "supported",
-      "evidence": [
-        {
-          "path": "scripts/store.py",
-          "sha256": "64af3d9c7d1097f7c6c50d98ec1aaab79bdfd5294433b478a46b01391f5a7332",
-          "startLine": 67,
-          "endLine": 135
-        }
-      ],
-      "documents": [
-        "docs/documenter/04-architecture.md",
-        "docs/documenter/05-workflows.md",
-        "docs/documenter/06-reference.md",
-        "docs/documenter/08-security.md"
-      ],
-      "documentHashes": {
-        "docs/documenter/04-architecture.md": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
-        "docs/documenter/05-workflows.md": "4ffcbe9e20a62aebd93133e1cd52a04e21b87de8886b4e5d80521586e48405cf",
-        "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65",
-        "docs/documenter/08-security.md": "eff1d681cb6925ed113a47cb3fad22e7a14ab6ec90e2e036ded0f9bf0f5d5517"
-      },
-      "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
-      "recordedAt": "2026-12-07T02:20:24.094Z"
+      "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
+      "recordedAt": "2026-12-07T02:53:05.973Z"
     }
   ],
   "unknowns": [
@@ -2789,18 +2067,18 @@
         "Keep unsupported claims labeled historical or unverified."
       ],
       "status": "open",
-      "recordedAt": "2026-12-07T02:20:24.098Z"
+      "recordedAt": "2026-12-07T02:53:05.977Z"
     },
     {
       "id": "U-ENV-001",
       "question": "Which operating systems, filesystems, Python patch versions, and OMP profiles are supported in practice?",
       "whyItMatters": "Filesystem replacement, locking, symlink, and subprocess behavior can vary by host.",
       "nextSteps": [
-        "Run declared tests and installer checks on an authorized host matrix.",
+        "Run the declared tests and installer checks on an authorized host matrix.",
         "Record exact versions, filesystem type, commands, exit codes, and differences."
       ],
       "status": "open",
-      "recordedAt": "2026-12-07T02:20:24.098Z"
+      "recordedAt": "2026-12-07T02:53:05.977Z"
     },
     {
       "id": "U-PERF-003",
@@ -2811,7 +2089,7 @@
         "Record repeated timings, inputs, environment, outputs, and uncertainty."
       ],
       "status": "open",
-      "recordedAt": "2026-12-07T02:20:24.098Z"
+      "recordedAt": "2026-12-07T02:53:05.977Z"
     },
     {
       "id": "U-RUNTIME-002",
@@ -2822,7 +2100,7 @@
         "If scope expands, qualify transport, authentication, authorization, and threat model."
       ],
       "status": "open",
-      "recordedAt": "2026-12-07T02:20:24.098Z"
+      "recordedAt": "2026-12-07T02:53:05.977Z"
     }
   ],
   "retired": []

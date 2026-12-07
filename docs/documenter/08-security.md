@@ -24,4 +24,4 @@ The share server requires a nonempty bearer token, binds only to a loopback IP a
 
 ## Remaining risk
 
-The source does not establish protection against every secret filename, malicious input to every caller-composed command, multi-user local access, or LAN exposure. Review [docs/architecture/SECURITY.md](../architecture/SECURITY.md) for the broader threat model and [unknowns](unknowns.md) for unresolved qualification.
+The source does not establish protection against every secret filename, malicious input to every caller-composed command, multi-user local access, or LAN exposure. Review [the tracked release status](../roadmap/RELEASE-STATUS.md) and [baseline audit](../roadmap/BASELINE-AUDIT.md) for bounded evidence and unresolved qualification.

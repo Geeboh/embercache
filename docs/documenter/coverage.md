@@ -4,9 +4,9 @@ Coverage separates discovery, review, documentation, and evidence freshness.
 
 ## Current denominator
 
-The Documenter inventory selected the repository root `/code/helpers/embercache` and the documentation destination `docs`. It found 57 eligible first-party source files and 19 existing Markdown documentation pages. It found no repository boundaries or unreadable gaps. Nine ignored or generated categories were disclosed, including `dist/`, Python bytecode caches, and CodeGraph database files.
+The Documenter inventory selected this repository root and the documentation destination `docs`. It found 49 eligible first-party source files and 21 Markdown documentation pages. It found no repository boundaries, unreadable gaps, or configured exclusions.
 
-The 57-file source denominator includes project instructions, release material, helper modules, tests, tools, templates, and OMP handoff files outside the `docs` destination. The 19 documentation pages are reviewed separately.
+The 49-file source denominator includes project instructions, release metadata, helper modules, tests, tools, and portable skill references outside the `docs` destination. The 21 documentation pages are reviewed separately.
 
 ## Review status
 
