@@ -13,7 +13,7 @@ python3 install.py install --agent-dir /path/to/omp-agent
 python3 install.py uninstall --agent-dir /path/to/omp-agent
 ```
 
-`uninstall` removes only files tracked by the installer state and removes the managed rules block. Do not assume it removes unrelated agent files.
+`uninstall` moves the entire managed skill directory into the timestamped backup, including any files present there, and removes the managed rules block. It does not alter unrelated agent files, caches, project files, or installed utilities.
 
 ## Rollback
 

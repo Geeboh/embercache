@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T02:53:05.692Z",
+  "generatedAt": "2026-12-07T03:05:39.751Z",
   "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-  "observationSnapshot": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-  "documentSnapshot": "8cc33f595a31cb28f132a9b726396625134b0b69303b1599ffe090fa32d64bdb",
+  "observationSnapshot": "3a9d6bdee5d08b3f7df2852b63887c55094a6ea9e5db5ee8d79c641b3e33aa4a",
+  "documentSnapshot": "817bffb2a4071ee6f16f93073bd2658c6acdc358d9c85f99542f867aff91e9a4",
   "git": {
     "available": true,
-    "head": "de5625127a8d48d10fedaac7feb70fa23d3a2a10",
+    "head": "4375c3b08ce16597f780a45c006901391b94752d",
     "branch": "docs/initial-documentation"
   },
   "files": [
@@ -423,8 +423,8 @@
     {
       "path": "docs/documenter/03-configuration.md",
       "eligible": true,
-      "sha256": "67e7c07c6b2b09a37511c65207c9a444834a20cba74f8d1210fba3b9262b9595",
-      "bytes": 2289,
+      "sha256": "af241f33ac2504515e1ae1d9618a06528aa67b73f2009dc3a075ace90a86995b",
+      "bytes": 2332,
       "lines": 41,
       "kind": "documentation"
     },
@@ -455,8 +455,8 @@
     {
       "path": "docs/documenter/07-operations.md",
       "eligible": true,
-      "sha256": "459dffe6cbc29d9b1bc513b85c7508cec42e438de10973afa988b1e13d177dc2",
-      "bytes": 2328,
+      "sha256": "3674971339ea68f9b608a0a21c70269d063384b5274c10fd4e59e7011aeec092",
+      "bytes": 2423,
       "lines": 43,
       "kind": "documentation"
     },
@@ -573,7 +573,33 @@
       "kind": "documentation"
     }
   ],
-  "exclusions": [],
+  "exclusions": [
+    {
+      "path": "__pycache__",
+      "reason": "dependency-cache-or-vcs",
+      "acknowledged": true
+    },
+    {
+      "path": "dist",
+      "reason": "git-ignored",
+      "acknowledged": true
+    },
+    {
+      "path": "scripts/__pycache__",
+      "reason": "dependency-cache-or-vcs",
+      "acknowledged": true
+    },
+    {
+      "path": "tests/__pycache__",
+      "reason": "dependency-cache-or-vcs",
+      "acknowledged": true
+    },
+    {
+      "path": "tools/__pycache__",
+      "reason": "dependency-cache-or-vcs",
+      "acknowledged": true
+    }
+  ],
   "boundaries": [],
   "scope": {
     "docsRoot": "docs",

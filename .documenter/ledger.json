@@ -15,7 +15,7 @@
         "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.965Z"
+      "recordedAt": "2026-12-07T03:05:40.041Z"
     },
     {
       "path": ".gitignore",
@@ -31,7 +31,7 @@
         "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.966Z"
+      "recordedAt": "2026-12-07T03:05:40.042Z"
     },
     {
       "path": "AGENTS.md",
@@ -47,7 +47,7 @@
         "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.966Z"
+      "recordedAt": "2026-12-07T03:05:40.042Z"
     },
     {
       "path": "dashboard/index.html",
@@ -63,7 +63,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.967Z"
+      "recordedAt": "2026-12-07T03:05:40.042Z"
     },
     {
       "path": "docs/documenter/01-overview.md",
@@ -73,7 +73,7 @@
       "symbols": [],
       "documentHashes": {},
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "docs/documenter/02-setup.md",
@@ -83,17 +83,17 @@
       "symbols": [],
       "documentHashes": {},
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "docs/documenter/03-configuration.md",
-      "sha256": "67e7c07c6b2b09a37511c65207c9a444834a20cba74f8d1210fba3b9262b9595",
+      "sha256": "af241f33ac2504515e1ae1d9618a06528aa67b73f2009dc3a075ace90a86995b",
       "summary": "Reviewed this documentation page for source-bounded wording, links, examples, and consistency.",
       "documents": [],
       "symbols": [],
       "documentHashes": {},
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "docs/documenter/04-architecture.md",
@@ -103,7 +103,7 @@
       "symbols": [],
       "documentHashes": {},
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "docs/documenter/05-workflows.md",
@@ -113,7 +113,7 @@
       "symbols": [],
       "documentHashes": {},
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "docs/documenter/06-reference.md",
@@ -123,17 +123,17 @@
       "symbols": [],
       "documentHashes": {},
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "docs/documenter/07-operations.md",
-      "sha256": "459dffe6cbc29d9b1bc513b85c7508cec42e438de10973afa988b1e13d177dc2",
+      "sha256": "3674971339ea68f9b608a0a21c70269d063384b5274c10fd4e59e7011aeec092",
       "summary": "Reviewed this documentation page for source-bounded wording, links, examples, and consistency.",
       "documents": [],
       "symbols": [],
       "documentHashes": {},
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "docs/documenter/08-security.md",
@@ -143,7 +143,7 @@
       "symbols": [],
       "documentHashes": {},
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "docs/documenter/09-troubleshooting.md",
@@ -153,7 +153,7 @@
       "symbols": [],
       "documentHashes": {},
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "docs/documenter/10-testing.md",
@@ -163,7 +163,7 @@
       "symbols": [],
       "documentHashes": {},
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "docs/documenter/11-contributing.md",
@@ -173,7 +173,7 @@
       "symbols": [],
       "documentHashes": {},
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "docs/documenter/12-glossary.md",
@@ -183,7 +183,7 @@
       "symbols": [],
       "documentHashes": {},
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "docs/documenter/coverage.md",
@@ -193,7 +193,7 @@
       "symbols": [],
       "documentHashes": {},
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "docs/documenter/decisions.md",
@@ -203,7 +203,7 @@
       "symbols": [],
       "documentHashes": {},
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "docs/documenter/evidence.md",
@@ -213,7 +213,7 @@
       "symbols": [],
       "documentHashes": {},
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "docs/documenter/README.md",
@@ -223,7 +223,7 @@
       "symbols": [],
       "documentHashes": {},
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "docs/documenter/unknowns.md",
@@ -233,7 +233,7 @@
       "symbols": [],
       "documentHashes": {},
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "docs/generated/README.md",
@@ -243,7 +243,7 @@
       "symbols": [],
       "documentHashes": {},
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.972Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "docs/generated/REFERENCE.md",
@@ -253,7 +253,7 @@
       "symbols": [],
       "documentHashes": {},
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.972Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "docs/roadmap/BASELINE-AUDIT.md",
@@ -263,7 +263,7 @@
       "symbols": [],
       "documentHashes": {},
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.972Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "docs/roadmap/RELEASE-STATUS.md",
@@ -273,7 +273,7 @@
       "symbols": [],
       "documentHashes": {},
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.972Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "documenter",
@@ -289,7 +289,7 @@
         "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.967Z"
+      "recordedAt": "2026-12-07T03:05:40.043Z"
     },
     {
       "path": "install.py",
@@ -305,7 +305,7 @@
         "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.967Z"
+      "recordedAt": "2026-12-07T03:05:40.043Z"
     },
     {
       "path": "LICENSE",
@@ -321,7 +321,7 @@
         "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.966Z"
+      "recordedAt": "2026-12-07T03:05:40.042Z"
     },
     {
       "path": "README.md",
@@ -337,7 +337,7 @@
         "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.966Z"
+      "recordedAt": "2026-12-07T03:05:40.042Z"
     },
     {
       "path": "references/agent-caches.md",
@@ -353,7 +353,7 @@
         "docs/documenter/11-contributing.md": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.967Z"
+      "recordedAt": "2026-12-07T03:05:40.043Z"
     },
     {
       "path": "references/build-caches.md",
@@ -369,7 +369,7 @@
         "docs/documenter/11-contributing.md": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.967Z"
+      "recordedAt": "2026-12-07T03:05:40.043Z"
     },
     {
       "path": "references/extra-caches.md",
@@ -385,7 +385,7 @@
         "docs/documenter/11-contributing.md": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.967Z"
+      "recordedAt": "2026-12-07T03:05:40.043Z"
     },
     {
       "path": "references/install-tooling.md",
@@ -401,7 +401,7 @@
         "docs/documenter/11-contributing.md": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.967Z"
+      "recordedAt": "2026-12-07T03:05:40.043Z"
     },
     {
       "path": "references/package-caches.md",
@@ -417,7 +417,7 @@
         "docs/documenter/11-contributing.md": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.968Z"
+      "recordedAt": "2026-12-07T03:05:40.043Z"
     },
     {
       "path": "references/task-caches.md",
@@ -433,7 +433,7 @@
         "docs/documenter/11-contributing.md": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.968Z"
+      "recordedAt": "2026-12-07T03:05:40.043Z"
     },
     {
       "path": "scripts/benchmark.py",
@@ -449,7 +449,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.968Z"
+      "recordedAt": "2026-12-07T03:05:40.044Z"
     },
     {
       "path": "scripts/cachectl.py",
@@ -465,7 +465,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.968Z"
+      "recordedAt": "2026-12-07T03:05:40.044Z"
     },
     {
       "path": "scripts/config.py",
@@ -481,7 +481,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.968Z"
+      "recordedAt": "2026-12-07T03:05:40.044Z"
     },
     {
       "path": "scripts/correctness.py",
@@ -497,7 +497,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.968Z"
+      "recordedAt": "2026-12-07T03:05:40.044Z"
     },
     {
       "path": "scripts/dashboard.py",
@@ -513,7 +513,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.968Z"
+      "recordedAt": "2026-12-07T03:05:40.044Z"
     },
     {
       "path": "scripts/fingerprint.py",
@@ -529,7 +529,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.968Z"
+      "recordedAt": "2026-12-07T03:05:40.044Z"
     },
     {
       "path": "scripts/graph.py",
@@ -545,7 +545,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.969Z"
+      "recordedAt": "2026-12-07T03:05:40.044Z"
     },
     {
       "path": "scripts/memo.py",
@@ -561,7 +561,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.969Z"
+      "recordedAt": "2026-12-07T03:05:40.044Z"
     },
     {
       "path": "scripts/omp.py",
@@ -577,7 +577,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.969Z"
+      "recordedAt": "2026-12-07T03:05:40.045Z"
     },
     {
       "path": "scripts/policy.py",
@@ -593,7 +593,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.969Z"
+      "recordedAt": "2026-12-07T03:05:40.045Z"
     },
     {
       "path": "scripts/report.py",
@@ -609,7 +609,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.969Z"
+      "recordedAt": "2026-12-07T03:05:40.045Z"
     },
     {
       "path": "scripts/share.py",
@@ -625,7 +625,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.970Z"
+      "recordedAt": "2026-12-07T03:05:40.045Z"
     },
     {
       "path": "scripts/store.py",
@@ -641,7 +641,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.970Z"
+      "recordedAt": "2026-12-07T03:05:40.045Z"
     },
     {
       "path": "SKILL.md",
@@ -657,7 +657,7 @@
         "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.966Z"
+      "recordedAt": "2026-12-07T03:05:40.042Z"
     },
     {
       "path": "tests/test_benchmark.py",
@@ -671,7 +671,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.970Z"
+      "recordedAt": "2026-12-07T03:05:40.045Z"
     },
     {
       "path": "tests/test_build.py",
@@ -685,7 +685,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.970Z"
+      "recordedAt": "2026-12-07T03:05:40.045Z"
     },
     {
       "path": "tests/test_cachectl.py",
@@ -699,7 +699,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.970Z"
+      "recordedAt": "2026-12-07T03:05:40.045Z"
     },
     {
       "path": "tests/test_config.py",
@@ -713,7 +713,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.970Z"
+      "recordedAt": "2026-12-07T03:05:40.045Z"
     },
     {
       "path": "tests/test_correctness.py",
@@ -727,7 +727,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.970Z"
+      "recordedAt": "2026-12-07T03:05:40.045Z"
     },
     {
       "path": "tests/test_dashboard.py",
@@ -741,7 +741,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.970Z"
+      "recordedAt": "2026-12-07T03:05:40.045Z"
     },
     {
       "path": "tests/test_documenter.py",
@@ -755,7 +755,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.970Z"
+      "recordedAt": "2026-12-07T03:05:40.045Z"
     },
     {
       "path": "tests/test_fingerprint.py",
@@ -769,7 +769,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.045Z"
     },
     {
       "path": "tests/test_graph.py",
@@ -783,7 +783,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "tests/test_install.py",
@@ -797,7 +797,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "tests/test_memo.py",
@@ -811,7 +811,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "tests/test_omp.py",
@@ -825,7 +825,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "tests/test_policy.py",
@@ -839,7 +839,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "tests/test_release.py",
@@ -853,7 +853,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "tests/test_report.py",
@@ -867,7 +867,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "tests/test_share.py",
@@ -881,7 +881,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "tests/test_store.py",
@@ -895,7 +895,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "tools/build_installer.py",
@@ -911,7 +911,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "tools/documenter.py",
@@ -927,7 +927,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "tools/release.py",
@@ -943,7 +943,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.971Z"
+      "recordedAt": "2026-12-07T03:05:40.046Z"
     },
     {
       "path": "VERSION",
@@ -959,7 +959,7 @@
         "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.966Z"
+      "recordedAt": "2026-12-07T03:05:40.042Z"
     }
   ],
   "claims": [
@@ -984,7 +984,7 @@
         "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.972Z"
+      "recordedAt": "2026-12-07T03:05:40.047Z"
     },
     {
       "id": "C-FILE-DASHBOARD-INDEX-HTML",
@@ -1007,7 +1007,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.973Z"
+      "recordedAt": "2026-12-07T03:05:40.048Z"
     },
     {
       "id": "C-FILE-DOCUMENTER",
@@ -1030,7 +1030,7 @@
         "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.973Z"
+      "recordedAt": "2026-12-07T03:05:40.048Z"
     },
     {
       "id": "C-FILE-GITHUB-WORKFLOWS-TEST-YML",
@@ -1053,7 +1053,7 @@
         "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.972Z"
+      "recordedAt": "2026-12-07T03:05:40.047Z"
     },
     {
       "id": "C-FILE-GITIGNORE",
@@ -1076,7 +1076,7 @@
         "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.972Z"
+      "recordedAt": "2026-12-07T03:05:40.047Z"
     },
     {
       "id": "C-FILE-INSTALL-PY",
@@ -1099,7 +1099,7 @@
         "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.973Z"
+      "recordedAt": "2026-12-07T03:05:40.048Z"
     },
     {
       "id": "C-FILE-LICENSE",
@@ -1122,7 +1122,7 @@
         "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.972Z"
+      "recordedAt": "2026-12-07T03:05:40.047Z"
     },
     {
       "id": "C-FILE-README-MD",
@@ -1145,7 +1145,7 @@
         "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.972Z"
+      "recordedAt": "2026-12-07T03:05:40.047Z"
     },
     {
       "id": "C-FILE-REFERENCES-AGENT-CACHES-MD",
@@ -1168,7 +1168,7 @@
         "docs/documenter/11-contributing.md": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.973Z"
+      "recordedAt": "2026-12-07T03:05:40.048Z"
     },
     {
       "id": "C-FILE-REFERENCES-BUILD-CACHES-MD",
@@ -1191,7 +1191,7 @@
         "docs/documenter/11-contributing.md": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.973Z"
+      "recordedAt": "2026-12-07T03:05:40.048Z"
     },
     {
       "id": "C-FILE-REFERENCES-EXTRA-CACHES-MD",
@@ -1214,7 +1214,7 @@
         "docs/documenter/11-contributing.md": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.974Z"
+      "recordedAt": "2026-12-07T03:05:40.048Z"
     },
     {
       "id": "C-FILE-REFERENCES-INSTALL-TOOLING-MD",
@@ -1237,7 +1237,7 @@
         "docs/documenter/11-contributing.md": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.974Z"
+      "recordedAt": "2026-12-07T03:05:40.048Z"
     },
     {
       "id": "C-FILE-REFERENCES-PACKAGE-CACHES-MD",
@@ -1260,7 +1260,7 @@
         "docs/documenter/11-contributing.md": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.974Z"
+      "recordedAt": "2026-12-07T03:05:40.049Z"
     },
     {
       "id": "C-FILE-REFERENCES-TASK-CACHES-MD",
@@ -1283,7 +1283,7 @@
         "docs/documenter/11-contributing.md": "60721e66d6de189012d77755b764096aefdffc3bf4cd0cae3b4a3c39f452c1f2"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.974Z"
+      "recordedAt": "2026-12-07T03:05:40.049Z"
     },
     {
       "id": "C-FILE-SCRIPTS-BENCHMARK-PY",
@@ -1306,7 +1306,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.974Z"
+      "recordedAt": "2026-12-07T03:05:40.049Z"
     },
     {
       "id": "C-FILE-SCRIPTS-CACHECTL-PY",
@@ -1329,7 +1329,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.974Z"
+      "recordedAt": "2026-12-07T03:05:40.049Z"
     },
     {
       "id": "C-FILE-SCRIPTS-CONFIG-PY",
@@ -1352,7 +1352,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.974Z"
+      "recordedAt": "2026-12-07T03:05:40.049Z"
     },
     {
       "id": "C-FILE-SCRIPTS-CORRECTNESS-PY",
@@ -1375,7 +1375,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.974Z"
+      "recordedAt": "2026-12-07T03:05:40.049Z"
     },
     {
       "id": "C-FILE-SCRIPTS-DASHBOARD-PY",
@@ -1398,7 +1398,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.975Z"
+      "recordedAt": "2026-12-07T03:05:40.049Z"
     },
     {
       "id": "C-FILE-SCRIPTS-FINGERPRINT-PY",
@@ -1421,7 +1421,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.975Z"
+      "recordedAt": "2026-12-07T03:05:40.049Z"
     },
     {
       "id": "C-FILE-SCRIPTS-GRAPH-PY",
@@ -1444,7 +1444,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.975Z"
+      "recordedAt": "2026-12-07T03:05:40.050Z"
     },
     {
       "id": "C-FILE-SCRIPTS-MEMO-PY",
@@ -1467,7 +1467,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.975Z"
+      "recordedAt": "2026-12-07T03:05:40.050Z"
     },
     {
       "id": "C-FILE-SCRIPTS-OMP-PY",
@@ -1490,7 +1490,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.975Z"
+      "recordedAt": "2026-12-07T03:05:40.050Z"
     },
     {
       "id": "C-FILE-SCRIPTS-POLICY-PY",
@@ -1513,7 +1513,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.975Z"
+      "recordedAt": "2026-12-07T03:05:40.050Z"
     },
     {
       "id": "C-FILE-SCRIPTS-REPORT-PY",
@@ -1536,7 +1536,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.975Z"
+      "recordedAt": "2026-12-07T03:05:40.050Z"
     },
     {
       "id": "C-FILE-SCRIPTS-SHARE-PY",
@@ -1559,7 +1559,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.975Z"
+      "recordedAt": "2026-12-07T03:05:40.050Z"
     },
     {
       "id": "C-FILE-SCRIPTS-STORE-PY",
@@ -1582,7 +1582,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.975Z"
+      "recordedAt": "2026-12-07T03:05:40.050Z"
     },
     {
       "id": "C-FILE-SKILL-MD",
@@ -1605,7 +1605,7 @@
         "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.973Z"
+      "recordedAt": "2026-12-07T03:05:40.047Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-BENCHMARK-PY",
@@ -1626,7 +1626,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.976Z"
+      "recordedAt": "2026-12-07T03:05:40.050Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-BUILD-PY",
@@ -1647,7 +1647,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.976Z"
+      "recordedAt": "2026-12-07T03:05:40.051Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-CACHECTL-PY",
@@ -1668,7 +1668,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.976Z"
+      "recordedAt": "2026-12-07T03:05:40.051Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-CONFIG-PY",
@@ -1689,7 +1689,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.976Z"
+      "recordedAt": "2026-12-07T03:05:40.051Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-CORRECTNESS-PY",
@@ -1710,7 +1710,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.976Z"
+      "recordedAt": "2026-12-07T03:05:40.051Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-DASHBOARD-PY",
@@ -1731,7 +1731,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.976Z"
+      "recordedAt": "2026-12-07T03:05:40.051Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-DOCUMENTER-PY",
@@ -1752,7 +1752,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.976Z"
+      "recordedAt": "2026-12-07T03:05:40.051Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-FINGERPRINT-PY",
@@ -1773,7 +1773,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.976Z"
+      "recordedAt": "2026-12-07T03:05:40.051Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-GRAPH-PY",
@@ -1794,7 +1794,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.976Z"
+      "recordedAt": "2026-12-07T03:05:40.051Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-INSTALL-PY",
@@ -1815,7 +1815,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.976Z"
+      "recordedAt": "2026-12-07T03:05:40.051Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-MEMO-PY",
@@ -1836,7 +1836,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.976Z"
+      "recordedAt": "2026-12-07T03:05:40.051Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-OMP-PY",
@@ -1857,7 +1857,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.976Z"
+      "recordedAt": "2026-12-07T03:05:40.051Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-POLICY-PY",
@@ -1878,7 +1878,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.976Z"
+      "recordedAt": "2026-12-07T03:05:40.051Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-RELEASE-PY",
@@ -1899,7 +1899,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.976Z"
+      "recordedAt": "2026-12-07T03:05:40.051Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-REPORT-PY",
@@ -1920,7 +1920,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.976Z"
+      "recordedAt": "2026-12-07T03:05:40.051Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-SHARE-PY",
@@ -1941,7 +1941,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.977Z"
+      "recordedAt": "2026-12-07T03:05:40.051Z"
     },
     {
       "id": "C-FILE-TESTS-TEST-STORE-PY",
@@ -1962,7 +1962,7 @@
         "docs/documenter/10-testing.md": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.977Z"
+      "recordedAt": "2026-12-07T03:05:40.052Z"
     },
     {
       "id": "C-FILE-TOOLS-BUILD-INSTALLER-PY",
@@ -1985,7 +1985,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.977Z"
+      "recordedAt": "2026-12-07T03:05:40.052Z"
     },
     {
       "id": "C-FILE-TOOLS-DOCUMENTER-PY",
@@ -2008,7 +2008,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.977Z"
+      "recordedAt": "2026-12-07T03:05:40.052Z"
     },
     {
       "id": "C-FILE-TOOLS-RELEASE-PY",
@@ -2031,7 +2031,7 @@
         "docs/documenter/06-reference.md": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.977Z"
+      "recordedAt": "2026-12-07T03:05:40.052Z"
     },
     {
       "id": "C-FILE-VERSION",
@@ -2054,7 +2054,7 @@
         "docs/documenter/coverage.md": "12d191babb57aac5874fd8bb0f7740e0817396cc147a5ca6b10733ebeda7efc6"
       },
       "snapshot": "84b87998f3d36f61e4ad9d4adaaeabd31d1566e5dd590f640ab92a9755e6e162",
-      "recordedAt": "2026-12-07T02:53:05.973Z"
+      "recordedAt": "2026-12-07T03:05:40.047Z"
     }
   ],
   "unknowns": [
@@ -2067,7 +2067,7 @@
         "Keep unsupported claims labeled historical or unverified."
       ],
       "status": "open",
-      "recordedAt": "2026-12-07T02:53:05.977Z"
+      "recordedAt": "2026-12-07T03:05:40.052Z"
     },
     {
       "id": "U-ENV-001",
@@ -2078,7 +2078,7 @@
         "Record exact versions, filesystem type, commands, exit codes, and differences."
       ],
       "status": "open",
-      "recordedAt": "2026-12-07T02:53:05.977Z"
+      "recordedAt": "2026-12-07T03:05:40.052Z"
     },
     {
       "id": "U-PERF-003",
@@ -2089,7 +2089,7 @@
         "Record repeated timings, inputs, environment, outputs, and uncertainty."
       ],
       "status": "open",
-      "recordedAt": "2026-12-07T02:53:05.977Z"
+      "recordedAt": "2026-12-07T03:05:40.052Z"
     },
     {
       "id": "U-RUNTIME-002",
@@ -2100,7 +2100,7 @@
         "If scope expands, qualify transport, authentication, authorization, and threat model."
       ],
       "status": "open",
-      "recordedAt": "2026-12-07T02:53:05.977Z"
+      "recordedAt": "2026-12-07T03:05:40.052Z"
     }
   ],
   "retired": []

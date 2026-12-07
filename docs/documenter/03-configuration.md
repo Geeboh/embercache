@@ -13,7 +13,7 @@ Embercache has two implemented configuration-related surfaces. `scripts/config.p
 
 Later values replace earlier values for the same key. Each value records its winning source in `sources`. `schema_version` is normalized to `2`.
 
-`config.migrate` accepts schema version `1` or `2`. A version-1 `cache_dir` becomes `store_root` when `store_root` is absent. Unsupported, missing, non-integer, or out-of-range schema versions raise `ValueError`.
+`config.migrate` accepts schema version `1` or `2`. A missing `schema_version` defaults to version `1`. A version-1 `cache_dir` becomes `store_root` when `store_root` is absent. Non-integer, unsupported, or out-of-range schema versions raise `ValueError`.
 
 The module exposes a JSON CLI that migrates one file:
 
