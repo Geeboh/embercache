@@ -1,0 +1,809 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-07T02:12:50.155Z",
+  "snapshot": "59b7d2d778f928f7eaa51d29cb205301b5a520958c924a5f9a486ee9e585eb6a",
+  "observationSnapshot": "161cf9143e22dbe9ab16b85db9f05bea6ecf764c8a296419e48b72d63db03df7",
+  "documentSnapshot": "05290337fd38442d4a6d55064678633ba6906a77529b52689b9f5cff4ae3f7ac",
+  "git": {
+    "available": true,
+    "head": "cde0a2f048bd56ea2cbe542dc40a284f7993ac34",
+    "branch": "main"
+  },
+  "files": [
+    {
+      "path": ".codegraph/.gitignore",
+      "eligible": true,
+      "sha256": "47c0dacebca9f56c9020b68584470dfc51f07650a3719904e98f4b447a5dd003",
+      "bytes": 229,
+      "lines": 5,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": ".github/workflows/test.yml",
+      "eligible": true,
+      "sha256": "62865e2d27e7f5a6d07128e3c15670753154c0319367fb31d05484f6bd277cae",
+      "bytes": 646,
+      "lines": 28,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": ".gitignore",
+      "eligible": true,
+      "sha256": "b5749be089d232cbd3c1de28a8d39a47b23f187e0a1eb7b62e8221ee90a6280a",
+      "bytes": 70,
+      "lines": 6,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "AGENTS.md",
+      "eligible": true,
+      "sha256": "e4b4cc76084af1a5c081bddd66df092ff3cd3dc8e009da840460e671bb507b48",
+      "bytes": 2320,
+      "lines": 27,
+      "kind": "documentation"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "eligible": true,
+      "sha256": "32f03206db351c6b86543113727487734ea19b1ff1c8068aabeb2b8ea1e46ef0",
+      "bytes": 941,
+      "lines": 13,
+      "kind": "documentation"
+    },
+    {
+      "path": "dashboard/index.html",
+      "eligible": true,
+      "sha256": "7c8b297eb5930205e1f82d57a7fd1520165eed684bc08f2ec066e8e51d5bbce8",
+      "bytes": 6292,
+      "lines": 80,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "documenter",
+      "eligible": true,
+      "sha256": "31c4511a84cced251587deddf53356fd0964ee449ba52574ab7259966b3dcabc",
+      "bytes": 103,
+      "lines": 3,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "install.py",
+      "eligible": true,
+      "sha256": "4ee6f0a2645477a84980a8b338ce10d7819a8b0085456d515a3ca7e4b993f748",
+      "bytes": 15860,
+      "lines": 345,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "LICENSE",
+      "eligible": true,
+      "sha256": "1d71f0d02ac51d832ef3bc79ce2c58b2df89ee14b27d4ab1f6ba290cac6e8e70",
+      "bytes": 1080,
+      "lines": 21,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "omp/AGENT-HANDOFF.md",
+      "eligible": true,
+      "sha256": "e2c9665272d00468450c68d1a5d42dd848129c3239acd248cead5a5b0321bbf6",
+      "bytes": 2002,
+      "lines": 29,
+      "kind": "documentation"
+    },
+    {
+      "path": "omp/PROMPTS.md",
+      "eligible": true,
+      "sha256": "dd6e243b3a1dce8b49e88739ac533b99d15eada0c64358e67432375f9434e08c",
+      "bytes": 2244,
+      "lines": 25,
+      "kind": "documentation"
+    },
+    {
+      "path": "omp/TASKS.md",
+      "eligible": true,
+      "sha256": "544b36a3a33a00b7bedf3c75315f25acaabeae16112a1d48a66f2236fe02ca4b",
+      "bytes": 2396,
+      "lines": 64,
+      "kind": "documentation"
+    },
+    {
+      "path": "README.md",
+      "eligible": true,
+      "sha256": "a893ab216eecad60d90327cb9080cde5f9e9aaeb841d15e982e8e747c9e20e85",
+      "bytes": 2165,
+      "lines": 33,
+      "kind": "documentation"
+    },
+    {
+      "path": "references/agent-caches.md",
+      "eligible": true,
+      "sha256": "468f639849a9059853b1b010137f50e3bb92fe03f6e359265efcfd9cad6cd14b",
+      "bytes": 3194,
+      "lines": 31,
+      "kind": "documentation"
+    },
+    {
+      "path": "references/build-caches.md",
+      "eligible": true,
+      "sha256": "adb4d0455907a35171ec14c45ff32cbf840184581562239fa05433709abf5c97",
+      "bytes": 9170,
+      "lines": 150,
+      "kind": "documentation"
+    },
+    {
+      "path": "references/extra-caches.md",
+      "eligible": true,
+      "sha256": "1897b9daa8f5d03c5fd401b534d9d0c27c82e9d71fb5af4ac04599001990c43b",
+      "bytes": 9469,
+      "lines": 116,
+      "kind": "documentation"
+    },
+    {
+      "path": "references/install-tooling.md",
+      "eligible": true,
+      "sha256": "31aa28246def9bb3814ac18364ce9291ea711917eae97c595c7bd8745b33c845",
+      "bytes": 13216,
+      "lines": 227,
+      "kind": "documentation"
+    },
+    {
+      "path": "references/package-caches.md",
+      "eligible": true,
+      "sha256": "65b1483bec1cd2e0af4d3444306297d55d5b99299872ce09a14e5d2504f82903",
+      "bytes": 9086,
+      "lines": 149,
+      "kind": "documentation"
+    },
+    {
+      "path": "references/task-caches.md",
+      "eligible": true,
+      "sha256": "f43475f1e5dbc61a03d8595a33c946f331ae70a669b3e468550f2238e2624728",
+      "bytes": 10643,
+      "lines": 144,
+      "kind": "documentation"
+    },
+    {
+      "path": "scripts/benchmark.py",
+      "eligible": true,
+      "sha256": "805f6d6991df5b221e5c33aadcb6632098172c982a8a296b512c3f5c55cb52df",
+      "bytes": 4447,
+      "lines": 115,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "scripts/cachectl.py",
+      "eligible": true,
+      "sha256": "5b3039b055694f070be378df1750e27a4c2df369479a07b4d96fc3c6875bb779",
+      "bytes": 8886,
+      "lines": 178,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "scripts/config.py",
+      "eligible": true,
+      "sha256": "3545cf83af627eec98ebe1f734bef6d4891f447103adde016ea04e7e69ec4e46",
+      "bytes": 1903,
+      "lines": 56,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "scripts/correctness.py",
+      "eligible": true,
+      "sha256": "e641c0ee6358830ff3b186cb9fc93e08bdba0430e844a69139474adf1c373b73",
+      "bytes": 2152,
+      "lines": 57,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "scripts/dashboard.py",
+      "eligible": true,
+      "sha256": "6c4d5eea0873420f2e36a355e74452d8e693ed65d1fcfb90ed702f06db182e88",
+      "bytes": 3714,
+      "lines": 91,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "scripts/fingerprint.py",
+      "eligible": true,
+      "sha256": "65ef82ec6007b06a05da8170355471985bb5f9ebdd2a7c4c55c4200b47da95ad",
+      "bytes": 5217,
+      "lines": 116,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "scripts/graph.py",
+      "eligible": true,
+      "sha256": "cfa2ec159bd75207759609a71807426640fe8274630b1a83fecdea0791e3252d",
+      "bytes": 3587,
+      "lines": 98,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "scripts/memo.py",
+      "eligible": true,
+      "sha256": "ba74cf69a22b0ba13df37b5276aa8664a3dc84f9ef82302a8871fe5084fc305c",
+      "bytes": 4759,
+      "lines": 118,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "scripts/omp.py",
+      "eligible": true,
+      "sha256": "73d32a9074a1fa3fbf851eeab69ef2b6415ce7638657b789e572b09938bef265",
+      "bytes": 2597,
+      "lines": 73,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "scripts/policy.py",
+      "eligible": true,
+      "sha256": "2183103a6c38464fb543ec9e07199181b13d4cc41178b67c6ea9df6471ef8432",
+      "bytes": 2027,
+      "lines": 47,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "scripts/report.py",
+      "eligible": true,
+      "sha256": "92ff6df7ecdda1811cba8c16a1447093365f208b9cbdeeadcf2a39cd58c821b9",
+      "bytes": 2699,
+      "lines": 71,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "scripts/share.py",
+      "eligible": true,
+      "sha256": "6be0109033955e2adab1f721ac2353f23d1b878b3b23b7bd81359153ffbe5aaa",
+      "bytes": 4517,
+      "lines": 122,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "scripts/store.py",
+      "eligible": true,
+      "sha256": "64af3d9c7d1097f7c6c50d98ec1aaab79bdfd5294433b478a46b01391f5a7332",
+      "bytes": 5778,
+      "lines": 166,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "SHA256SUMS",
+      "eligible": true,
+      "sha256": "b65e5c592bd8bcadefe744eaaad0d531fd2c273b128346ceb2a6b1d5dea09d0e",
+      "bytes": 2015,
+      "lines": 22,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "SKILL.md",
+      "eligible": true,
+      "sha256": "ce5a8ef9697162214de9751bb8eeb27412e12138e2645603b6d19885efe3bd9d",
+      "bytes": 4943,
+      "lines": 43,
+      "kind": "documentation"
+    },
+    {
+      "path": "templates/ADR.md",
+      "eligible": true,
+      "sha256": "e65c9a08ccc6d74eb194b5c53c108829b6a6dbc2b13a701ed8c6892a563d60a8",
+      "bytes": 240,
+      "lines": 17,
+      "kind": "documentation"
+    },
+    {
+      "path": "templates/ISSUE.md",
+      "eligible": true,
+      "sha256": "0587ee156ea9bc76eb47c113ec40f67f0c139e7d7e5becfc274542372ac7d507",
+      "bytes": 295,
+      "lines": 22,
+      "kind": "documentation"
+    },
+    {
+      "path": "tests/test_benchmark.py",
+      "eligible": true,
+      "sha256": "b4bcc39d05216f3f67cade62ce4194e3b2158692f9416dcfa4405b7b42a678ce",
+      "bytes": 2469,
+      "lines": 54,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "tests/test_build.py",
+      "eligible": true,
+      "sha256": "41f1c1899c9106edab54ad06358ffe4a27e4e661e70c0cf789e684e3b0403b87",
+      "bytes": 3640,
+      "lines": 67,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "tests/test_cachectl.py",
+      "eligible": true,
+      "sha256": "27284184ac153959c2eceffb854f9482e1430bb3acee58e31010f8faa909acde",
+      "bytes": 5725,
+      "lines": 124,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "tests/test_config.py",
+      "eligible": true,
+      "sha256": "8e60e6707a988bb20d9361259826bc211ccbcd46545ef2d86b41752e203a65c8",
+      "bytes": 1143,
+      "lines": 30,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "tests/test_correctness.py",
+      "eligible": true,
+      "sha256": "3c1b7d912e7ded7667bee106bcf4efe8a93ce4fbfce33d379027d22b771b68e5",
+      "bytes": 1624,
+      "lines": 42,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "tests/test_dashboard.py",
+      "eligible": true,
+      "sha256": "855f1a96ba01d03d449e674020315afde7c0c62e597d49714b790748feb04e35",
+      "bytes": 1270,
+      "lines": 33,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "tests/test_documenter.py",
+      "eligible": true,
+      "sha256": "be387bb4995a35cf7745ae58181f2a2bf73ec8d4a243e3f50b65336016465803",
+      "bytes": 1637,
+      "lines": 41,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "tests/test_fingerprint.py",
+      "eligible": true,
+      "sha256": "6195db008fa5e23ba9f65fc34df9f286f6440caef1914ce4d20aa76455c3cfd5",
+      "bytes": 3935,
+      "lines": 85,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "tests/test_graph.py",
+      "eligible": true,
+      "sha256": "5a247a0269a8520f573d049437ee69ea66b32233eee8a0bb6585b3b81fbcbc7d",
+      "bytes": 1677,
+      "lines": 44,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "tests/test_install.py",
+      "eligible": true,
+      "sha256": "8fa8c216879c8f9f11d41eaf59a6b5afae77cc4b0a955e83a7cf356747038c86",
+      "bytes": 8404,
+      "lines": 164,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "tests/test_memo.py",
+      "eligible": true,
+      "sha256": "3d7653c5b4c1607b70b41c56f39abdf6c4f358ef5d566749c3e4be33b0c36e8d",
+      "bytes": 3140,
+      "lines": 67,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "tests/test_omp.py",
+      "eligible": true,
+      "sha256": "172eb808db6bc09a7972252aede46139e206ed8edd14f18b9339263fe9113000",
+      "bytes": 1492,
+      "lines": 40,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "tests/test_policy.py",
+      "eligible": true,
+      "sha256": "0ea20e6fdb5c942a2e7a32a969f7be2e72eae4dda883508a5892e0797f23a491",
+      "bytes": 2305,
+      "lines": 48,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "tests/test_release.py",
+      "eligible": true,
+      "sha256": "ecb06b367161ef14c5c536ce9ce241df4cc328aca47783b11785ca4952d00a9e",
+      "bytes": 1502,
+      "lines": 39,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "tests/test_report.py",
+      "eligible": true,
+      "sha256": "6274666ea81877f5b790fdafb022c588396a0c21e3f2c3d9f06c75ba96bd238d",
+      "bytes": 1526,
+      "lines": 42,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "tests/test_share.py",
+      "eligible": true,
+      "sha256": "18c2d9213d1d27f56b4dfe4362f6e54d739352a60088dbd814a2c4b2e6029cb6",
+      "bytes": 1684,
+      "lines": 42,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "tests/test_store.py",
+      "eligible": true,
+      "sha256": "8c06a4e46f331efd6e24428f702a737ac8575e95a785dc14a762207f2262edb1",
+      "bytes": 3201,
+      "lines": 83,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "tools/build_installer.py",
+      "eligible": true,
+      "sha256": "c4f34d61ed197a28862b74c2a7907884cd2767d5ea64bca67b36c273310e7e3a",
+      "bytes": 1096,
+      "lines": 23,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "tools/documenter.py",
+      "eligible": true,
+      "sha256": "0dda5703e3f1b17fd5c9d8f139c808e0d838f25416e99f1bb3b20e5f69f7c2f5",
+      "bytes": 3144,
+      "lines": 89,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "tools/release.py",
+      "eligible": true,
+      "sha256": "77ff14563473df985ea4f08193ce28042cbae8d9ebad0cd2a3bd162034ca391a",
+      "bytes": 2742,
+      "lines": 69,
+      "kind": "source-or-configuration"
+    },
+    {
+      "path": "VERSION",
+      "eligible": true,
+      "sha256": "71015c979ccb0fc8a0be7ca0ae83046ab045cdc2c8faa09fb2f0f7e440f9b4a6",
+      "bytes": 6,
+      "lines": 1,
+      "kind": "source-or-configuration"
+    }
+  ],
+  "documents": [
+    {
+      "path": "docs/architecture/ADAPTERS.md",
+      "eligible": true,
+      "sha256": "271895a0b088524545a01c33db7d97381c4a1e3ef1fb1c41dc9222669544f886",
+      "bytes": 1228,
+      "lines": 24,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/architecture/AGENT-INTEGRATION.md",
+      "eligible": true,
+      "sha256": "8eb4811a73aecc5368295fddeefb63405fe90feefc13b6c11fa495bcfb28a99e",
+      "bytes": 911,
+      "lines": 7,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/architecture/CACHE-STORE.md",
+      "eligible": true,
+      "sha256": "8ad8ee4b90687da87ed6ef4cdee2a71d70e699e783d3a3e678303868816233e0",
+      "bytes": 1232,
+      "lines": 17,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/architecture/INVALIDATION.md",
+      "eligible": true,
+      "sha256": "90991df12c6e2df179ba755b91229324baa539abe3c50fd760ee83e179a6c136",
+      "bytes": 1289,
+      "lines": 14,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/architecture/OVERVIEW.md",
+      "eligible": true,
+      "sha256": "b95261e88aacc45df7125837aeed2c551ce8c57804e916ea7d97391e9c86ebbe",
+      "bytes": 1112,
+      "lines": 32,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/architecture/SECURITY.md",
+      "eligible": true,
+      "sha256": "7e8acc7ebbc7b46b0ec84fe7f920803be1f8a80023400f8f482efc5f3ce0d0f5",
+      "bytes": 1251,
+      "lines": 23,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/benchmarks/BASELINES.md",
+      "eligible": true,
+      "sha256": "4e223e99171d5727ece537094782823a86c6e8cdf93d2c3f763e382335101769",
+      "bytes": 723,
+      "lines": 23,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/benchmarks/METHODOLOGY.md",
+      "eligible": true,
+      "sha256": "015f0eaaeb682b9b8a08e31c87ba7183ee13d68bc34f77c5cf3255c7743da9df",
+      "bytes": 1676,
+      "lines": 22,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/documenter/01-overview.md",
+      "eligible": true,
+      "sha256": "3a5c921958a5fc6507f10d36862febaa55910ae2e585139c0884874e06a0bbcb",
+      "bytes": 2338,
+      "lines": 31,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/documenter/02-setup.md",
+      "eligible": true,
+      "sha256": "bc17522d8dfbe0e66042715eb34dd619c1183960156d6428c09da20f04e33a8b",
+      "bytes": 2365,
+      "lines": 58,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/documenter/03-configuration.md",
+      "eligible": true,
+      "sha256": "67e7c07c6b2b09a37511c65207c9a444834a20cba74f8d1210fba3b9262b9595",
+      "bytes": 2289,
+      "lines": 41,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/documenter/04-architecture.md",
+      "eligible": true,
+      "sha256": "df0752475a6617a006468d78a986e15048f3118d03f21d412e389152b5246a0c",
+      "bytes": 2301,
+      "lines": 38,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/documenter/05-workflows.md",
+      "eligible": true,
+      "sha256": "4ffcbe9e20a62aebd93133e1cd52a04e21b87de8886b4e5d80521586e48405cf",
+      "bytes": 2825,
+      "lines": 64,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/documenter/06-reference.md",
+      "eligible": true,
+      "sha256": "e5debb472d7d84010572de9858cda0f2de304d0a50f0d0b666343f3afbbbaf65",
+      "bytes": 2922,
+      "lines": 41,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/documenter/07-operations.md",
+      "eligible": true,
+      "sha256": "459dffe6cbc29d9b1bc513b85c7508cec42e438de10973afa988b1e13d177dc2",
+      "bytes": 2328,
+      "lines": 43,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/documenter/08-security.md",
+      "eligible": true,
+      "sha256": "eff1d681cb6925ed113a47cb3fad22e7a14ab6ec90e2e036ded0f9bf0f5d5517",
+      "bytes": 2097,
+      "lines": 27,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/documenter/09-troubleshooting.md",
+      "eligible": true,
+      "sha256": "1084b251fb35293d386529de7611a8ac3155846592ea6f70708614d318bfd3c1",
+      "bytes": 2335,
+      "lines": 17,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/documenter/10-testing.md",
+      "eligible": true,
+      "sha256": "0fa7819ebfd924dd35f6321452607d508234500339a18ddb01a8734670568253",
+      "bytes": 1562,
+      "lines": 37,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/documenter/11-contributing.md",
+      "eligible": true,
+      "sha256": "44f16b550c13d972b68c5157fc0e0989535dd575415f4b086a027f40f26bd4cd",
+      "bytes": 1391,
+      "lines": 27,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/documenter/12-glossary.md",
+      "eligible": true,
+      "sha256": "e97c7d27267d7790935c690a11ecc6793692c1c09645cd8585726b6763ea26cc",
+      "bytes": 971,
+      "lines": 14,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/documenter/coverage.md",
+      "eligible": true,
+      "sha256": "e1dde68b308e13389eee129e47d159d007e8130341ca38a43c8c16f5782f6a31",
+      "bytes": 2322,
+      "lines": 31,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/documenter/decisions.md",
+      "eligible": true,
+      "sha256": "2243055d39a1dcc9be0fd3697336833d84d355a9fc63a509e6e0cf5fb8a213a3",
+      "bytes": 1274,
+      "lines": 15,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/documenter/evidence.md",
+      "eligible": true,
+      "sha256": "817d108b7ee9c0b8adfe48d4ba21252ff5dde0710fc3fbc434424b346044cdcb",
+      "bytes": 1059,
+      "lines": 19,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/documenter/README.md",
+      "eligible": true,
+      "sha256": "6b63308caab9f96ae49d70157cadc62e0f1f7608fc4ff5b91db9a9bfa8c71ebc",
+      "bytes": 1546,
+      "lines": 23,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/documenter/unknowns.md",
+      "eligible": true,
+      "sha256": "77165723c47d8defa88255d63ef65065429d8008234a2ef0f390fbb7ef9cc55a",
+      "bytes": 1936,
+      "lines": 35,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/generated/README.md",
+      "eligible": true,
+      "sha256": "7831515a43abb9ebbcc4b69bd2d85c34866c916f38897c228978da540facf35f",
+      "bytes": 311,
+      "lines": 5,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/generated/REFERENCE.md",
+      "eligible": true,
+      "sha256": "d6f8813bb4bd7bf876f759539cf216fc1a74a3ff82678671963d84c11886b068",
+      "bytes": 1188,
+      "lines": 50,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/governance/COMPATIBILITY.md",
+      "eligible": true,
+      "sha256": "29d075421cd2b27d49985cd82be933f619946ee027bd6350a156c95fedd0badf",
+      "bytes": 1019,
+      "lines": 16,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/governance/OPERATIONS.md",
+      "eligible": true,
+      "sha256": "c0cf7e32824de8fa8c8e1b56bfacb3f8bd4ee4ba27ca36c77d95f705d39a4204",
+      "bytes": 781,
+      "lines": 5,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/governance/RELEASE-GATES.md",
+      "eligible": true,
+      "sha256": "eddc84e334cf145668f00a086588d9fa1c5688528671aec4d69d245a3b1756ed",
+      "bytes": 1150,
+      "lines": 20,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/roadmap/BASELINE-AUDIT.md",
+      "eligible": true,
+      "sha256": "d4cce10b39c1ff6eaa28f4f1ac52a93e3d65f41580a344c617b5819f65afb443",
+      "bytes": 5370,
+      "lines": 74,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/roadmap/DEPENDENCIES.md",
+      "eligible": true,
+      "sha256": "b81eee57b206e4b680172d1f9d23a6e6d74a59a2ea6b5d8464f58131b9e395f3",
+      "bytes": 856,
+      "lines": 21,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/roadmap/RELEASE-STATUS.md",
+      "eligible": true,
+      "sha256": "3367949bee2586ea9280bc7da6da0e8e9d72a717b189161054aa60834f1e040b",
+      "bytes": 5681,
+      "lines": 65,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/roadmap/RELEASES.md",
+      "eligible": true,
+      "sha256": "7f4459fb7a2db60150f25e300d382403f9496043ddf41011a4c001a2a27b30d6",
+      "bytes": 3183,
+      "lines": 47,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/roadmap/RESEARCH.md",
+      "eligible": true,
+      "sha256": "2458f9595188222fbd94e0d2b8e408e9bb674dfb8ea9453e1ae77090e8d8ee0f",
+      "bytes": 1236,
+      "lines": 13,
+      "kind": "documentation"
+    },
+    {
+      "path": "docs/roadmap/ROADMAP.md",
+      "eligible": true,
+      "sha256": "508530ffd1e6c89888bcfeefbedf3018dc9cf48320ebccf8bf83a52997448f32",
+      "bytes": 2192,
+      "lines": 27,
+      "kind": "documentation"
+    }
+  ],
+  "exclusions": [
+    {
+      "path": "__pycache__",
+      "reason": "dependency-cache-or-vcs",
+      "acknowledged": true
+    },
+    {
+      "path": ".codegraph/codegraph.db",
+      "reason": "git-ignored",
+      "acknowledged": true
+    },
+    {
+      "path": ".codegraph/codegraph.db-shm",
+      "reason": "git-ignored",
+      "acknowledged": true
+    },
+    {
+      "path": ".codegraph/codegraph.db-wal",
+      "reason": "git-ignored",
+      "acknowledged": true
+    },
+    {
+      "path": "dist",
+      "reason": "git-ignored",
+      "acknowledged": true
+    },
+    {
+      "path": "scripts/__pycache__",
+      "reason": "dependency-cache-or-vcs",
+      "acknowledged": true
+    },
+    {
+      "path": "tests/__pycache__",
+      "reason": "dependency-cache-or-vcs",
+      "acknowledged": true
+    },
+    {
+      "path": "tools/__pycache__",
+      "reason": "dependency-cache-or-vcs",
+      "acknowledged": true
+    }
+  ],
+  "boundaries": [],
+  "scope": {
+    "docsRoot": "docs",
+    "exclude": [],
+    "maxFileBytes": 2097152,
+    "note": "Git inventories tracked and nonignored untracked files; ignored paths are disclosed separately. Non-Git inventories walk local files. Markdown below docsRoot has a separate audit inventory and does not change the source snapshot. Symbol counts are agent-declared, not parser-complete."
+  }
+}
