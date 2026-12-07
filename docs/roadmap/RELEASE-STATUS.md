@@ -1,8 +1,8 @@
 # Embercache release status
 
-**Observed:** 2026-11-29
-**Current version:** `0.2.0`
-**Release decision:** BLOCKED. The repository is not a final roadmap release.
+**Observed:** 2026-12-07
+**Current version:** `0.2.1`
+**Release decision:** PATCH RELEASE IN PROGRESS. The 1.0 roadmap remains blocked.
 
 ## Implemented foundations
 
@@ -20,7 +20,7 @@
 
 ## Current evidence
 
-The 2026-11-29 local evidence run passed 75 tests. `python3 tools/build_installer.py` generated `dist/install_embercache.py`. The generated installer help command passed. A temporary standalone install reported version `0.2.0`. The dashboard rendered in a real local browser with no page errors. `tools/release.py` prepared a checksumed temporary bundle. `./documenter` generated fresh draft reference docs. Hosted GitHub Actions passed Python 3.10 and 3.12 jobs in run `46230741393`.
+The 2026-12-07 patch verification passed 86 tests. `python3 tools/build_installer.py` generated `dist/install_embercache.py`. The generated installer help command passed. The 2026-11-29 `0.2.0` evidence run passed 75 tests. Hosted GitHub Actions for the parent commit passed Python 3.10 and 3.12 jobs in run `46231743427`.
 
 These results prove local behavior only. They do not prove hosted CI, cross-platform compatibility, release safety, cache savings, or final roadmap completion.
 
@@ -29,7 +29,7 @@ These results prove local behavior only. They do not prove hosted CI, cross-plat
 | Gate | Decision | Evidence or blocker |
 | --- | --- | --- |
 | G01 Inventory | PASS | `docs/roadmap/BASELINE-AUDIT.md` and this report record current modules and gaps. |
-| G02 Unit tests | PASS | 75 tests passed in the 2026-11-29 local evidence run. |
+| G02 Unit tests | PASS | 86 tests passed in the 2026-12-07 patch verification. |
 | G03 Integration | PASS | Installer, standalone artifact, cachectl, benchmark, report, correctness, config, OMP discovery, dashboard, store, memo, policy, share, release-preparation, and hosted CI tests passed. |
 | G04 Correctness | PASS, local scope | `docs/benchmarks/CORRECTNESS-MATRIX-0.2.json` covers equivalent, changed, missing, and extra output cases. |
 | G05 Security | PASS, local scope | Semgrep 1.185.0 returned no findings. Trivy secret and misconfiguration scan returned no findings. Local path, auth, digest, symlink, and rollback tests pass. |
@@ -37,9 +37,9 @@ These results prove local behavior only. They do not prove hosted CI, cross-plat
 | G07 Compatibility | EXCEPTION APPROVED | Hosted Python 3.10 and 3.12 jobs passed. OS, filesystem, OMP version, and plugin matrix evidence is unavailable. Maintainer approved this documented exception. |
 | G08 Operations | EXCEPTION APPROVED | Local install, rollback, uninstall, dry-run, configuration migration, and release-bundle tests pass. Update retention and restore qualification remain incomplete. Maintainer approved this documented exception. |
 | G09 Documentation | PASS, local scope | `./documenter` generated and `docs/generated` was merged without deleting existing roadmap and governance files. |
-| G10 Publication | PASS | Git tag `v0.2.0` and GitHub release `https://github.com/Geeboh/embercache/releases/tag/v0.2.0` were published with checksumed assets. |
+| G10 Publication | PENDING | Publish `v0.2.1` after the pushed commit and remote checks pass. |
 
-## Published artifacts
+## Published artifacts for v0.2.0
 
 - Release: `https://github.com/Geeboh/embercache/releases/tag/v0.2.0`
 - `install_embercache.py`: `01fa7d3c49db3de0438a568d850ce7b2ec256ee615f99de14d3fa592c11f4304`
