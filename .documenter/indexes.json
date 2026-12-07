@@ -1,0 +1,334 @@
+{
+  "schemaVersion": 2,
+  "sourceToClaims": {
+    "AGENTS.md": [
+      "C-FILE-AGENTS-MD"
+    ],
+    "dashboard/index.html": [
+      "C-FILE-DASHBOARD-INDEX-HTML"
+    ],
+    "documenter": [
+      "C-FILE-DOCUMENTER"
+    ],
+    ".github/workflows/test.yml": [
+      "C-FILE-GITHUB-WORKFLOWS-TEST-YML"
+    ],
+    ".gitignore": [
+      "C-FILE-GITIGNORE"
+    ],
+    "install.py": [
+      "C-FILE-INSTALL-PY"
+    ],
+    "LICENSE": [
+      "C-FILE-LICENSE"
+    ],
+    "README.md": [
+      "C-FILE-README-MD"
+    ],
+    "references/agent-caches.md": [
+      "C-FILE-REFERENCES-AGENT-CACHES-MD"
+    ],
+    "references/build-caches.md": [
+      "C-FILE-REFERENCES-BUILD-CACHES-MD"
+    ],
+    "references/extra-caches.md": [
+      "C-FILE-REFERENCES-EXTRA-CACHES-MD"
+    ],
+    "references/install-tooling.md": [
+      "C-FILE-REFERENCES-INSTALL-TOOLING-MD"
+    ],
+    "references/package-caches.md": [
+      "C-FILE-REFERENCES-PACKAGE-CACHES-MD"
+    ],
+    "references/task-caches.md": [
+      "C-FILE-REFERENCES-TASK-CACHES-MD"
+    ],
+    "scripts/benchmark.py": [
+      "C-FILE-SCRIPTS-BENCHMARK-PY"
+    ],
+    "scripts/cachectl.py": [
+      "C-FILE-SCRIPTS-CACHECTL-PY"
+    ],
+    "scripts/config.py": [
+      "C-FILE-SCRIPTS-CONFIG-PY"
+    ],
+    "scripts/correctness.py": [
+      "C-FILE-SCRIPTS-CORRECTNESS-PY"
+    ],
+    "scripts/dashboard.py": [
+      "C-FILE-SCRIPTS-DASHBOARD-PY"
+    ],
+    "scripts/fingerprint.py": [
+      "C-FILE-SCRIPTS-FINGERPRINT-PY"
+    ],
+    "scripts/graph.py": [
+      "C-FILE-SCRIPTS-GRAPH-PY"
+    ],
+    "scripts/memo.py": [
+      "C-FILE-SCRIPTS-MEMO-PY"
+    ],
+    "scripts/omp.py": [
+      "C-FILE-SCRIPTS-OMP-PY"
+    ],
+    "scripts/policy.py": [
+      "C-FILE-SCRIPTS-POLICY-PY"
+    ],
+    "scripts/report.py": [
+      "C-FILE-SCRIPTS-REPORT-PY"
+    ],
+    "scripts/share.py": [
+      "C-FILE-SCRIPTS-SHARE-PY"
+    ],
+    "scripts/store.py": [
+      "C-FILE-SCRIPTS-STORE-PY"
+    ],
+    "SKILL.md": [
+      "C-FILE-SKILL-MD"
+    ],
+    "tests/test_benchmark.py": [
+      "C-FILE-TESTS-TEST-BENCHMARK-PY"
+    ],
+    "tests/test_build.py": [
+      "C-FILE-TESTS-TEST-BUILD-PY"
+    ],
+    "tests/test_cachectl.py": [
+      "C-FILE-TESTS-TEST-CACHECTL-PY"
+    ],
+    "tests/test_config.py": [
+      "C-FILE-TESTS-TEST-CONFIG-PY"
+    ],
+    "tests/test_correctness.py": [
+      "C-FILE-TESTS-TEST-CORRECTNESS-PY"
+    ],
+    "tests/test_dashboard.py": [
+      "C-FILE-TESTS-TEST-DASHBOARD-PY"
+    ],
+    "tests/test_documenter.py": [
+      "C-FILE-TESTS-TEST-DOCUMENTER-PY"
+    ],
+    "tests/test_fingerprint.py": [
+      "C-FILE-TESTS-TEST-FINGERPRINT-PY"
+    ],
+    "tests/test_graph.py": [
+      "C-FILE-TESTS-TEST-GRAPH-PY"
+    ],
+    "tests/test_install.py": [
+      "C-FILE-TESTS-TEST-INSTALL-PY"
+    ],
+    "tests/test_memo.py": [
+      "C-FILE-TESTS-TEST-MEMO-PY"
+    ],
+    "tests/test_omp.py": [
+      "C-FILE-TESTS-TEST-OMP-PY"
+    ],
+    "tests/test_policy.py": [
+      "C-FILE-TESTS-TEST-POLICY-PY"
+    ],
+    "tests/test_release.py": [
+      "C-FILE-TESTS-TEST-RELEASE-PY"
+    ],
+    "tests/test_report.py": [
+      "C-FILE-TESTS-TEST-REPORT-PY"
+    ],
+    "tests/test_share.py": [
+      "C-FILE-TESTS-TEST-SHARE-PY"
+    ],
+    "tests/test_store.py": [
+      "C-FILE-TESTS-TEST-STORE-PY"
+    ],
+    "tools/build_installer.py": [
+      "C-FILE-TOOLS-BUILD-INSTALLER-PY"
+    ],
+    "tools/documenter.py": [
+      "C-FILE-TOOLS-DOCUMENTER-PY"
+    ],
+    "tools/release.py": [
+      "C-FILE-TOOLS-RELEASE-PY"
+    ],
+    "VERSION": [
+      "C-FILE-VERSION"
+    ]
+  },
+  "claimToDocuments": {
+    "C-FILE-AGENTS-MD": [
+      "docs/documenter/README.md",
+      "docs/documenter/coverage.md"
+    ],
+    "C-FILE-DASHBOARD-INDEX-HTML": [
+      "docs/documenter/04-architecture.md",
+      "docs/documenter/06-reference.md"
+    ],
+    "C-FILE-DOCUMENTER": [
+      "docs/documenter/README.md",
+      "docs/documenter/coverage.md"
+    ],
+    "C-FILE-GITHUB-WORKFLOWS-TEST-YML": [
+      "docs/documenter/README.md",
+      "docs/documenter/coverage.md"
+    ],
+    "C-FILE-GITIGNORE": [
+      "docs/documenter/README.md",
+      "docs/documenter/coverage.md"
+    ],
+    "C-FILE-INSTALL-PY": [
+      "docs/documenter/README.md",
+      "docs/documenter/coverage.md"
+    ],
+    "C-FILE-LICENSE": [
+      "docs/documenter/README.md",
+      "docs/documenter/coverage.md"
+    ],
+    "C-FILE-README-MD": [
+      "docs/documenter/README.md",
+      "docs/documenter/coverage.md"
+    ],
+    "C-FILE-REFERENCES-AGENT-CACHES-MD": [
+      "docs/documenter/01-overview.md",
+      "docs/documenter/11-contributing.md"
+    ],
+    "C-FILE-REFERENCES-BUILD-CACHES-MD": [
+      "docs/documenter/01-overview.md",
+      "docs/documenter/11-contributing.md"
+    ],
+    "C-FILE-REFERENCES-EXTRA-CACHES-MD": [
+      "docs/documenter/01-overview.md",
+      "docs/documenter/11-contributing.md"
+    ],
+    "C-FILE-REFERENCES-INSTALL-TOOLING-MD": [
+      "docs/documenter/01-overview.md",
+      "docs/documenter/11-contributing.md"
+    ],
+    "C-FILE-REFERENCES-PACKAGE-CACHES-MD": [
+      "docs/documenter/01-overview.md",
+      "docs/documenter/11-contributing.md"
+    ],
+    "C-FILE-REFERENCES-TASK-CACHES-MD": [
+      "docs/documenter/01-overview.md",
+      "docs/documenter/11-contributing.md"
+    ],
+    "C-FILE-SCRIPTS-BENCHMARK-PY": [
+      "docs/documenter/04-architecture.md",
+      "docs/documenter/06-reference.md"
+    ],
+    "C-FILE-SCRIPTS-CACHECTL-PY": [
+      "docs/documenter/04-architecture.md",
+      "docs/documenter/06-reference.md"
+    ],
+    "C-FILE-SCRIPTS-CONFIG-PY": [
+      "docs/documenter/04-architecture.md",
+      "docs/documenter/06-reference.md"
+    ],
+    "C-FILE-SCRIPTS-CORRECTNESS-PY": [
+      "docs/documenter/04-architecture.md",
+      "docs/documenter/06-reference.md"
+    ],
+    "C-FILE-SCRIPTS-DASHBOARD-PY": [
+      "docs/documenter/04-architecture.md",
+      "docs/documenter/06-reference.md"
+    ],
+    "C-FILE-SCRIPTS-FINGERPRINT-PY": [
+      "docs/documenter/04-architecture.md",
+      "docs/documenter/06-reference.md"
+    ],
+    "C-FILE-SCRIPTS-GRAPH-PY": [
+      "docs/documenter/04-architecture.md",
+      "docs/documenter/06-reference.md"
+    ],
+    "C-FILE-SCRIPTS-MEMO-PY": [
+      "docs/documenter/04-architecture.md",
+      "docs/documenter/06-reference.md"
+    ],
+    "C-FILE-SCRIPTS-OMP-PY": [
+      "docs/documenter/04-architecture.md",
+      "docs/documenter/06-reference.md"
+    ],
+    "C-FILE-SCRIPTS-POLICY-PY": [
+      "docs/documenter/04-architecture.md",
+      "docs/documenter/06-reference.md"
+    ],
+    "C-FILE-SCRIPTS-REPORT-PY": [
+      "docs/documenter/04-architecture.md",
+      "docs/documenter/06-reference.md"
+    ],
+    "C-FILE-SCRIPTS-SHARE-PY": [
+      "docs/documenter/04-architecture.md",
+      "docs/documenter/06-reference.md"
+    ],
+    "C-FILE-SCRIPTS-STORE-PY": [
+      "docs/documenter/04-architecture.md",
+      "docs/documenter/06-reference.md"
+    ],
+    "C-FILE-SKILL-MD": [
+      "docs/documenter/README.md",
+      "docs/documenter/coverage.md"
+    ],
+    "C-FILE-TESTS-TEST-BENCHMARK-PY": [
+      "docs/documenter/10-testing.md"
+    ],
+    "C-FILE-TESTS-TEST-BUILD-PY": [
+      "docs/documenter/10-testing.md"
+    ],
+    "C-FILE-TESTS-TEST-CACHECTL-PY": [
+      "docs/documenter/10-testing.md"
+    ],
+    "C-FILE-TESTS-TEST-CONFIG-PY": [
+      "docs/documenter/10-testing.md"
+    ],
+    "C-FILE-TESTS-TEST-CORRECTNESS-PY": [
+      "docs/documenter/10-testing.md"
+    ],
+    "C-FILE-TESTS-TEST-DASHBOARD-PY": [
+      "docs/documenter/10-testing.md"
+    ],
+    "C-FILE-TESTS-TEST-DOCUMENTER-PY": [
+      "docs/documenter/10-testing.md"
+    ],
+    "C-FILE-TESTS-TEST-FINGERPRINT-PY": [
+      "docs/documenter/10-testing.md"
+    ],
+    "C-FILE-TESTS-TEST-GRAPH-PY": [
+      "docs/documenter/10-testing.md"
+    ],
+    "C-FILE-TESTS-TEST-INSTALL-PY": [
+      "docs/documenter/10-testing.md"
+    ],
+    "C-FILE-TESTS-TEST-MEMO-PY": [
+      "docs/documenter/10-testing.md"
+    ],
+    "C-FILE-TESTS-TEST-OMP-PY": [
+      "docs/documenter/10-testing.md"
+    ],
+    "C-FILE-TESTS-TEST-POLICY-PY": [
+      "docs/documenter/10-testing.md"
+    ],
+    "C-FILE-TESTS-TEST-RELEASE-PY": [
+      "docs/documenter/10-testing.md"
+    ],
+    "C-FILE-TESTS-TEST-REPORT-PY": [
+      "docs/documenter/10-testing.md"
+    ],
+    "C-FILE-TESTS-TEST-SHARE-PY": [
+      "docs/documenter/10-testing.md"
+    ],
+    "C-FILE-TESTS-TEST-STORE-PY": [
+      "docs/documenter/10-testing.md"
+    ],
+    "C-FILE-TOOLS-BUILD-INSTALLER-PY": [
+      "docs/documenter/04-architecture.md",
+      "docs/documenter/06-reference.md"
+    ],
+    "C-FILE-TOOLS-DOCUMENTER-PY": [
+      "docs/documenter/04-architecture.md",
+      "docs/documenter/06-reference.md"
+    ],
+    "C-FILE-TOOLS-RELEASE-PY": [
+      "docs/documenter/04-architecture.md",
+      "docs/documenter/06-reference.md"
+    ],
+    "C-FILE-VERSION": [
+      "docs/documenter/README.md",
+      "docs/documenter/coverage.md"
+    ]
+  },
+  "generatedAt": "2026-12-07T03:05:40.107Z"
+}

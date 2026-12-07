@@ -22,6 +22,10 @@ Version: **0.1.0**. Research reviewed **29 November 2026**. Python **3.10+** run
 The skill includes installation recipes for missing tools. It does not install every language ecosystem or automatically change a project. It preserves existing package managers, toolchain pins, compiler wrappers and security/correctness gates. It does not routinely purge caches or share mutable build/install directories across unrelated worktrees.
 
 Grounded Docs and configuration of Headroom already managed by Tersio are supplied separately in the `local-stack-setup` companion. Embercache can be published, built, installed and used without either component.
+## Current implementation documentation
+
+The source-grounded documentation library is in [`docs/documenter/README.md`](docs/documenter/README.md). It covers the current helper modules, setup, workflows, operations, security, testing, and contribution boundaries.
+
 
 ## Install into OMP
 
