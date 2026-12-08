@@ -29,7 +29,26 @@ The source-grounded documentation library is in [`docs/documenter/README.md`](do
 
 ## Install into OMP
 
-From this source checkout:
+### Install from GitHub
+
+Use Python 3.10 or newer, `curl`, `tar`, and `mktemp`. Each command needs network access and runs trusted code from the moving `main` branch.
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/Geeboh/embercache/main/install.sh | sh -s -- install
+curl -fsSL https://raw.githubusercontent.com/Geeboh/embercache/main/install.sh | sh -s -- update
+curl -fsSL https://raw.githubusercontent.com/Geeboh/embercache/main/install.sh | sh -s -- uninstall
+```
+
+`update` installs Embercache if it is absent and does nothing if the installed version is current. Add `--agent-dir "/path/to/agent"` to select an agent directory. Add `--dry-run` to preview changes. Uninstall retains backups, caches, and installed tools.
+
+For Bash automation, set `pipefail` before the pipeline so a `curl` failure is not hidden:
+
+```bash
+set -o pipefail
+curl -fsSL https://raw.githubusercontent.com/Geeboh/embercache/main/install.sh | sh -s -- install
+```
+
+### Install from a source checkout
 
 ```bash
 python3 install.py install --dry-run --agent-dir "$HOME/.omp/agent"
