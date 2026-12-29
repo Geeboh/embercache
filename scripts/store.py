@@ -9,6 +9,7 @@ import os
 from pathlib import Path, PurePosixPath
 import re
 import sys
+import stat
 import fcntl
 import tempfile
 SCHEMA_VERSION = "0.5"
@@ -25,7 +26,7 @@ def _root(path: Path) -> Path:
 @contextmanager
 def locked(root: Path):
     root = _root(root)
-    root.mkdir(parents=True, exist_ok=True)
+    root.mkdir(parents=True, exist_ok=True, mode=0o700)
     path = root / ".lock"
     with path.open("a+") as stream:
         fcntl.flock(stream.fileno(), fcntl.LOCK_EX)
@@ -92,6 +93,86 @@ def get(root: Path, digest: str) -> bytes:
     return content
 
 
+def _hash_file(path: Path, destination=None) -> tuple[str, int]:
+    """Hash a stable regular file in bounded chunks, optionally copying once."""
+    path = path.expanduser().absolute()
+    if path.resolve(strict=True) != path:
+        raise ValueError("Refusing aliased candidate path")
+    fd = os.open(path, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK)
+    with os.fdopen(fd, "rb") as source:
+        before = os.fstat(source.fileno())
+        if not stat.S_ISREG(before.st_mode):
+            raise ValueError("Expected a regular file")
+        h = hashlib.sha256()
+        count = 0
+        while block := source.read(1024 * 1024):
+            h.update(block)
+            count += len(block)
+            if destination is not None:
+                destination.write(block)
+        after = os.fstat(source.fileno())
+        def identity(st):
+            return (st.st_dev, st.st_ino, st.st_size, st.st_mtime_ns, st.st_ctime_ns)
+        if count != before.st_size or identity(before) != identity(after) or identity(after) != identity(path.lstat()):
+            raise ValueError("Candidate changed during verification")
+        return h.hexdigest(), count
+
+
+def resolve_file(root: Path, digest: str, candidates=()) -> dict:
+    """Return exactly verified content; never scan unrelated paths or copy it."""
+    digest = _valid_digest(digest)
+    for path in [_object_path(_root(root), digest), *map(Path, candidates)]:
+        try:
+            actual, size = _hash_file(path)
+        except FileNotFoundError:
+            continue
+        except (OSError, ValueError):
+            continue
+        if actual == digest:
+            return {"outcome": "hit", "digest": digest,
+                    "path": str(path.expanduser().absolute()), "bytes": size}
+    return {"outcome": "miss", "digest": digest}
+
+
+def put_file(root: Path, source: Path, expected: str, quota_bytes: int | None = None) -> str:
+    """Publish a large immutable object without loading it into memory or overwriting."""
+    expected = _valid_digest(expected)
+    root = _root(root)
+    with locked(root):
+        destination = _object_path(root, expected)
+        if destination.exists() or destination.is_symlink():
+            if _hash_file(destination)[0] != expected:
+                raise ValueError("existing object is corrupt; preserved")
+            return expected
+        (root / "objects").mkdir(exist_ok=True, mode=0o700)
+        destination.parent.mkdir(exist_ok=True, mode=0o700)
+        if destination.parent.resolve(strict=True) != destination.parent:
+            raise ValueError("Refusing aliased store directory")
+        if quota_bytes is not None and usage(root) + source.stat().st_size > quota_bytes:
+            raise ValueError("quota exceeded")
+        fd, name = tempfile.mkstemp(prefix=".incoming-", dir=destination.parent)
+        temporary = Path(name)
+        try:
+            with os.fdopen(fd, "wb") as out:
+                actual, size = _hash_file(source, out)
+                if actual != expected:
+                    raise ValueError("candidate digest mismatch")
+                if quota_bytes is not None and usage(root) > quota_bytes:
+                    raise ValueError("quota exceeded")
+                out.flush()
+                os.fchmod(out.fileno(), 0o400)
+                os.fsync(out.fileno())
+            os.link(temporary, destination, follow_symlinks=False)
+            dfd = os.open(destination.parent, os.O_RDONLY | os.O_DIRECTORY)
+            try:
+                os.fsync(dfd)
+            finally:
+                os.close(dfd)
+        finally:
+            temporary.unlink(missing_ok=True)
+    return expected
+
+
 def _manifest_path(root: Path, name: str) -> Path:
     path = PurePosixPath(name)
     if path.is_absolute() or len(path.parts) != 1 or path.parts[0] in ("", ".", "..") or not name.endswith(".json"):
@@ -141,6 +222,11 @@ def main(argv: list[str] | None = None) -> int:
     put_parser = sub.add_parser("put")
     put_parser.add_argument("--root", type=Path, required=True)
     put_parser.add_argument("--file", type=Path, required=True)
+    put_parser.add_argument("--expected-sha256")
+    resolve_parser = sub.add_parser("resolve")
+    resolve_parser.add_argument("--root", type=Path, required=True)
+    resolve_parser.add_argument("--digest", required=True)
+    resolve_parser.add_argument("--candidate", type=Path, action="append", default=[])
     get_parser = sub.add_parser("get")
     get_parser.add_argument("--root", type=Path, required=True)
     get_parser.add_argument("--digest", required=True)
@@ -149,7 +235,9 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
     try:
         if args.command == "put":
-            result = {"digest": put(args.root, args.file.read_bytes())}
+            result = {"digest": put_file(args.root, args.file, args.expected_sha256) if args.expected_sha256 else put(args.root, args.file.read_bytes())}
+        elif args.command == "resolve":
+            result = resolve_file(args.root, args.digest, args.candidate)
         elif args.command == "get":
             result = {"digest": args.digest, "bytes": len(get(args.root, args.digest))}
         else:
@@ -159,8 +247,9 @@ def main(argv: list[str] | None = None) -> int:
                           "outcome": "error", "error": str(exc)}), file=sys.stderr)
         return 2
     print(json.dumps(result, indent=2))
-    return 0
+    return 3 if result.get("outcome") == "miss" else 0
 
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

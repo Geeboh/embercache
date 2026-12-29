@@ -10,8 +10,10 @@ import os
 from pathlib import Path
 import subprocess
 import sys
+import tempfile
+import stat
 
-SCHEMA_VERSION = "0.7"
+SCHEMA_VERSION = "0.8-reuse"
 ENVIRONMENT_KEYS = ("CC", "CXX", "CFLAGS", "CXXFLAGS", "RUSTFLAGS", "PYTHONHASHSEED")
 
 
@@ -22,12 +24,36 @@ def _canonical(value: object) -> bytes:
 def _environment(values: dict[str, str]) -> dict[str, str]:
     return {key: values[key] for key in ENVIRONMENT_KEYS if key in values}
 
-def key(command: list[str], cwd: Path, environment: dict[str, str], tool_version: str) -> str:
+def input_identity(cwd: Path, inputs) -> list[dict]:
+    """Hash only the declared dependencies, never a whole repository or cache."""
+    result = []
+    for item in sorted(set(inputs)):
+        path = (cwd / item).absolute()
+        if path.resolve(strict=True) != path or not path.is_file():
+            raise ValueError("Memo input must be an unaliased regular file")
+        with path.open("rb") as stream:
+            before = os.fstat(stream.fileno())
+            if not stat.S_ISREG(before.st_mode):
+                raise ValueError("Memo input must be a regular file")
+            h = hashlib.sha256()
+            while chunk := stream.read(1024 * 1024):
+                h.update(chunk)
+            after = os.fstat(stream.fileno())
+            if (before.st_size, before.st_mtime_ns, before.st_ctime_ns) != (after.st_size, after.st_mtime_ns, after.st_ctime_ns):
+                raise ValueError("Memo input changed")
+        result.append({"path": str(path), "sha256": h.hexdigest(),
+                       "executable": bool(before.st_mode & 0o111)})
+    return result
+
+
+def key(command: list[str], cwd: Path, environment: dict[str, str], tool_version: str, inputs=()) -> str:
     payload = {
         "schema_version": SCHEMA_VERSION,
         "command": command,
         "cwd": str(cwd.expanduser().resolve()),
         "environment": _environment(environment),
+        "environment_digest": hashlib.sha256(_canonical(environment)).hexdigest(),
+        "inputs": list(inputs),
         "tool_version": tool_version,
     }
     return hashlib.sha256(_canonical(payload)).hexdigest()
@@ -42,7 +68,7 @@ def _valid_record(path: Path, expected: str) -> dict | None:
         return None
     try:
         record = json.loads(path.read_text(encoding="utf-8"))
-        if record.get("key") != expected:
+        if record.get("key") != expected or record.get("schema_version") != SCHEMA_VERSION or record.get("returncode") != 0:
             return None
         if hashlib.sha256(record["stdout"].encode()).hexdigest() != record["stdout_sha256"]:
             return None
@@ -53,7 +79,7 @@ def _valid_record(path: Path, expected: str) -> dict | None:
         return None
 
 
-def execute(root: Path, command: list[str], cwd: Path, environment: dict[str, str], tool_version: str, read_only: bool = False) -> dict:
+def execute(root: Path, command: list[str], cwd: Path, environment: dict[str, str], tool_version: str, read_only: bool = False, inputs=(), no_inputs=False) -> dict:
     if not read_only:
         raise PermissionError("memo requires an explicit read-only authorization")
     if not command or any(not isinstance(item, str) or not item for item in command):
@@ -63,9 +89,15 @@ def execute(root: Path, command: list[str], cwd: Path, environment: dict[str, st
         raise ValueError("cwd must identify a directory")
     child_environment = dict(os.environ)
     child_environment.update(_environment(environment))
-    digest = key(command, resolved_cwd, child_environment, tool_version)
+    if inputs and no_inputs:
+        raise ValueError("Declare either explicit input files or no inputs, not both")
+    # A read-only command is not necessarily deterministic. Without a complete
+    # caller-declared dependency contract, execute normally; do not memoize.
+    cacheable = bool(inputs) or no_inputs
+    identity = input_identity(resolved_cwd, inputs)
+    digest = key(command, resolved_cwd, child_environment, tool_version, identity)
     path = _record_path(root, digest)
-    cached = _valid_record(path, digest)
+    cached = _valid_record(path, digest) if cacheable else None
     if cached is not None:
         cached["hit"] = True
         return cached
@@ -75,6 +107,8 @@ def execute(root: Path, command: list[str], cwd: Path, environment: dict[str, st
         "schema_version": SCHEMA_VERSION,
         "key": digest,
         "hit": False,
+        "cacheable": cacheable,
+        "inputs": identity,
         "returncode": result.returncode,
         "stdout": result.stdout,
         "stderr": result.stderr,
@@ -88,11 +122,16 @@ def execute(root: Path, command: list[str], cwd: Path, environment: dict[str, st
             "captured_at": datetime.now(timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
         },
     }
-    if result.returncode == 0:
+    if cacheable and result.returncode == 0 and input_identity(resolved_cwd, inputs) == identity:
         path.parent.mkdir(parents=True, exist_ok=True)
-        temporary = path.with_name(f".{path.name}.tmp")
-        temporary.write_text(json.dumps(output, sort_keys=True) + "\n", encoding="utf-8")
-        temporary.replace(path)
+        fd, name = tempfile.mkstemp(prefix=".memo-", dir=path.parent)
+        temporary = Path(name)
+        try:
+            with os.fdopen(fd, "w", encoding="utf-8") as handle:
+                handle.write(json.dumps(output, sort_keys=True) + "\n")
+            temporary.replace(path)
+        finally:
+            temporary.unlink(missing_ok=True)
     return output
 
 
@@ -102,11 +141,13 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--cwd", type=Path, default=Path.cwd())
     parser.add_argument("--tool-version", required=True)
     parser.add_argument("--read-only", action="store_true")
+    parser.add_argument("--input", action="append", default=[], help="Complete immutable/deterministic file dependency list")
+    parser.add_argument("--no-inputs", action="store_true", help="Explicitly attest a deterministic command has no file or external state inputs")
     parser.add_argument("command", nargs=argparse.REMAINDER)
     args = parser.parse_args(argv)
     command = args.command[1:] if args.command[:1] == ["--"] else args.command
     try:
-        result = execute(args.root, command, args.cwd, _environment(dict(os.environ)), args.tool_version, args.read_only)
+        result = execute(args.root, command, args.cwd, _environment(dict(os.environ)), args.tool_version, args.read_only, args.input, args.no_inputs)
     except (OSError, ValueError, PermissionError) as exc:
         print(json.dumps({"schema_version": SCHEMA_VERSION, "outcome": "error", "error": str(exc)}), file=sys.stderr)
         return 2
@@ -116,3 +157,4 @@ def main(argv: list[str] | None = None) -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

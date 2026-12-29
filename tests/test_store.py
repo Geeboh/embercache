@@ -26,6 +26,30 @@ class StoreTests(unittest.TestCase):
         self.assertEqual(store.get(self.root, digest), content)
         self.assertTrue((self.root / "objects" / digest[:2] / digest).is_file())
 
+    def test_resource_lookup_verifies_only_requested_candidates_and_does_not_copy(self):
+        candidate = self.root.parent / "historical.tar"
+        candidate.write_bytes(b"asset" * 300000)
+        expected = hashlib.sha256(candidate.read_bytes()).hexdigest()
+        wrong = self.root.parent / "wrong.tar"
+        wrong.write_bytes(b"other")
+        self.assertEqual(store.resolve_file(self.root, expected, [wrong])["outcome"], "miss")
+        result = store.resolve_file(self.root, expected, [wrong, candidate])
+        self.assertEqual(result["path"], str(candidate))
+        self.assertFalse(self.root.exists())
+        self.assertEqual(store.put_file(self.root, candidate, expected), expected)
+        self.assertEqual(store.resolve_file(self.root, expected)["outcome"], "hit")
+        candidate.write_bytes(b"modified")
+        self.assertEqual(store.get(self.root, expected), b"asset" * 300000)
+
+    def test_streaming_put_rejects_wrong_digest_without_publication(self):
+        candidate = self.root.parent / "wrong.tar"
+        candidate.write_bytes(b"wrong")
+        expected = hashlib.sha256(b"expected").hexdigest()
+        with self.assertRaisesRegex(ValueError, "digest mismatch"):
+            store.put_file(self.root, candidate, expected)
+        self.assertEqual(store.resolve_file(self.root, expected)["outcome"], "miss")
+
+
     def test_corruption_fails_closed(self):
         digest = store.put(self.root, b"hello\n")
         (self.root / "objects" / digest[:2] / digest).write_bytes(b"bad")
@@ -81,3 +105,4 @@ class StoreTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
