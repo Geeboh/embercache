@@ -27,6 +27,20 @@ Grounded Docs and configuration of Headroom already managed by Tersio are suppli
 The source-grounded documentation library is in [`docs/documenter/README.md`](docs/documenter/README.md). It covers the current helper modules, setup, workflows, operations, security, testing, and contribution boundaries.
 
 
+
+## STD-REUSE-01 — executable reuse boundary
+
+Use the existing content-addressed store before a download or regeneration. Set `EMBERCACHE_RESOURCE_ROOT` to an approved private persistent directory (the shared runtime-bootstrap default is `${XDG_CACHE_HOME:-$HOME/.cache}/embercache/resources`). The object layout remains `objects/<first-two-hex>/<sha256>`. Resolve only the requested hash and explicitly discovered candidates, rather than scanning or hashing every historical archive:
+
+```sh
+python3 scripts/store.py resolve --root "$EMBERCACHE_RESOURCE_ROOT" --digest "$EXPECTED_SHA256" --candidate /path/to/retained/archive
+python3 scripts/store.py put --root "$EMBERCACHE_RESOURCE_ROOT" --file /path/to/verified/archive --expected-sha256 "$EXPECTED_SHA256"
+```
+
+Resolve returns a verified reference (exit 0 for hit, 3 for miss); the consumer must have a stable read-only input during use. Put streams and atomically publishes validated content. A cache hit is not release or functional acceptance evidence. Keep referenced assets pinned under existing manifest policy; do not run GC as routine preparation.
+
+Memoizing deterministic, read-only commands requires an explicit complete dependency contract: repeat `--input FILE` for every file dependency, or `--no-inputs` only for a deterministic command with no file or other external state. Missing input declarations run fresh without memoization. Network, time-dependent, hardware, deployment and required test/acceptance operations are not automatically cacheable. Old memo records remain untouched but cannot satisfy the new key. The full child environment is hashed in the key, not printed in provenance; changed content invalidates the evidence.
+
 ## Install into OMP
 
 ### Install from GitHub
@@ -145,3 +159,4 @@ Removal moves the managed skill to its backup and removes only its marked rule. 
 The standard-library tests exercise installation idempotence, existing-file preservation, local-edit refusal, failure rollback, removal, path checks, nonexecuting project detection and download-suppressed diagnostic probes. Compiler/package commands are source-checked recipes; no throughput claim is made for your hardware. A meaningful cache measurement compares repeated and edited builds, includes setup/warmup cost, and retains the task's acceptance checks.
 
 Primary sources are recorded in each reference. Upstream versions change; inspect installed capabilities before applying newer flags.
+
